@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pl" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kawaii Sitting</title><style>:root { color-scheme: light dark; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.7; }
+body { margin: auto; max-width: 70rem; padding: 1.5rem; overflow-wrap: anywhere; }
+nav { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; padding-block: 1rem; border-block-end: 1px solid #8887; }
+h1,h2,h3 { line-height: 1.4; } h2 { margin-block-start: 2.4rem; }
+table { border-collapse: collapse; width: 100%; } th,td { text-align: start; vertical-align: top; padding: .5rem; border: 1px solid #8887; }
+thead { background: #8882; } .table-scroll { overflow-x: auto; }
+code,pre { direction: ltr; unicode-bidi: isolate; } code { background: #8882; padding: .1em .25em; } pre { white-space: pre-wrap; }
+a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
+@media(prefers-color-scheme:dark) { a { color: #8ec5ff; } a:visited { color: #cfacff; } }
+@media print { nav { display: none; } body { max-width: none; padding: 0; } a { color: inherit; } }</style></head><body>
+<nav aria-label="Documentation"><a href="../index.html">Polski · 🌐</a><a href="README.html">README</a><a href="CHANGELOG.html">Historia zmian</a></nav>
+<main><h1>Kawaii Sitting</h1>
+<p>3.0.0 · Przed wydaniem</p>
+<p>Wybierz jedną z 26 póz do VRChat. Zestawy żeński i męski zawierają po 3 pozy na krześle i 6 na podłodze. Oba zestawy mają 8 wspólnych póz do leżenia i ukłonów.</p>
+<ul>
+<li><a href="https://yunisaki.booth.pm/items/3611536">Strona produktu w BOOTH</a></li>
+<li><a href="CHANGELOG.html">Historia zmian</a></li>
+</ul>
+<h2>Aktualizacja ze starszej wersji</h2>
+<p>Utwórz kopię zapasową całego projektu i pracuj na kopii. Usuń z awatara starą konfigurację. Przenieś stary folder <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> wraz z własnymi zmianami i jego plikiem .meta poza projekt.</p>
+<p><strong>Kawaii Posing ≥ 3.2.1</strong> — Jeżeli korzystasz z Kawaii Posing, najpierw zaktualizuj go do wersji bez starych prefabów integracji. Ich identyfikatory GUID pozostają bez zmian. Po migracji sprawdź istniejące instancje i ich odwołania, zanim dodasz kolejne.</p>
+<h2>Instalacja</h2>
+<ol>
+<li>Rozpakuj zakupiony plik ZIP i zaimportuj <code dir="ltr">可愛い座りツール.unitypackage</code> do Unity. Skonfiguruj licencję i pakiety zgodnie z instrukcjami.</li>
+<li>Kliknij awatar prawym przyciskiem myszy w oknie Hierarchy i w menu “Unisaki Studio” wybierz “Dodaj Kawaii Sitting (żeński)” lub “Dodaj Kawaii Sitting (męski)”. Przed przesłaniem awatara sprawdź podgląd póz w oknie Inspector.</li>
+</ol>
+<p>Aktualizuj ten produkt i Unisaki Posing System jednocześnie w ALCOM lub VCC.</p>
+<p>Unisaki Posing System <code dir="ltr">^3.3.4</code></p>
+<p>Wymagane są Unity 2022.3, VRChat Avatars SDK 3.10.4 lub nowszy, Modular Avatar 1.x w wersji co najmniej 1.16.2 i NDMF 1.x w wersji co najmniej 1.14.8. Zaktualizuj potrzebne pakiety razem w VCC lub ALCOM.</p>
+<h2>Podstawowe sterowanie w grze</h2>
+<p>W menu Expressions wybierz po jednej pozie do siedzenia na krześle, na podłodze i do leżenia. Zmieniaj wysokość głowy, aby je przełączać. Działają też krzesła bez akcji Sit.</p>
+<div class="table-scroll"><table><thead><tr><th>Menu</th><th>Pozy</th></tr></thead><tbody>
+<tr><td>[Krzesło] kobieta</td><td>Zwykły siad · Noga na nogę · Klęk prosty</td></tr>
+<tr><td>[Podłoga] kobieta</td><td>Po turecku · Siad na piętach · Nogi w przód · Kolana do piersi · Jedno kolano w górę · Siad W</td></tr>
+<tr><td>[Krzesło] mężczyzna</td><td>Zwykły siad · Noga na nogę · Klęk prosty</td></tr>
+<tr><td>[Podłoga] mężczyzna</td><td>Po turecku · Siad na piętach · Nogi w przód · Kolana do piersi · Jedno kolano w górę · Skrzyżowane kostki</td></tr>
+<tr><td>Pozy do snu</td><td>Pokłon do ziemi · Ukłon w klęku · Na plecach · Leżąc, noga na nogę · Na rozgwiazdę · Na brzuchu · Poduszka z prawej ręki · Poduszka z lewej ręki</td></tr>
+</tbody></table></div>
+<p>Przełączając blokady głowy, ramion i stóp, wybierasz, które części ciała mają podążać za śledzeniem. Po włączeniu „Blokuj stopy” możesz poruszać głową, a dolna część ciała zachowuje pozę. Jeśli chcesz odbijać pozę w poziomie lub zmieniać jej wysokość, włącz wcześniej odpowiednie funkcje w Unity.</p>
+<h2>Gdzie zmieniać ustawienia</h2>
+<div class="table-scroll"><table><thead><tr><th>Karta</th><th>Główne ustawienia</th></tr></thead><tbody>
+<tr><td>Funkcje</td><td>Dodawanie pozycji do menu w grze, tryb zdjęć, oddech, obrazy ikon, sprawdzanie zużycia parametrów</td></tr>
+<tr><td>Pozy</td><td>Używane pozy, wyszukiwanie, dodawanie, zmiana kolejności, podgląd, dostosowywanie animacji</td></tr>
+<tr><td>Konfiguracja awatara</td><td>Korekcja ciała, importowanie oryginalnej postawy i własnych ruchów, presety</td></tr>
+</tbody></table></div>
+<p>Przed przesłaniem awatara włącz potrzebne funkcje. Przy pozycjach z przyciskiem „Otwórz ustawienia” można wyświetlić poniżej szczegółowe ustawienia.</p>
+<h2>Język interfejsu i dokumentacja offline</h2>
+<p>Wybierz język w polu „Language / 言語” u góry Inspectora. Jeden wybór obejmuje Inspector i generowane menu VRChat. Aby zmienić język w grze, prześlij awatara ponownie.</p>
+<p>Jeżeli nie wybrano języka, używany jest język komputera, a dla nieobsługiwanego języka — angielski. Obsługiwane są Windows, macOS i Linux. Ostatni wybór jest zapisywany w EditorPrefs i używany także w innych projektach tego samego użytkownika systemu na tym komputerze. Wszystkie narzędzia do pozowania i awatary używają tego samego języka. Zmiana w Inspectorze dowolnego narzędzia aktualizuje wspólne ustawienie; wybory języka poszczególnych awatarów są ignorowane. Nie jest synchronizowany z innymi komputerami. Sposób przechowywania licencji nie zmienia się. Przycisk języka pojawia się tylko przy pierwszym potwierdzeniu instalacji, gdy nie zapisano języka. Późniejszych zmian dokonuje się w Inspectorze.</p>
+<p><a href="../index.html">🌐</a></p>
+<h2>Sprawdzanie i dostosowywanie póz</h2>
+<p>Przycisk „Podgląd” przy każdej pozie na karcie „Pozy” pokazuje postawę w Scene. Po otwarciu „Dostosowywanie animacji” można podczas podglądu dopasować kierunek ciała i stawy, a następnie zapisać wynik.</p>
+<p>Na karcie „Pozy” można też wyszukiwać nazwy póz, dodawać wiele animacji naraz i zmieniać kolejność. Niepotrzebne pozy wyłącz lub usuń.</p>
+<p>Szybki podgląd nie uruchamia procesu budowania MA i NDMF, dlatego stan końcowy, razem ze strojami i innymi mechanizmami, sprawdź także po zbudowaniu awatara.</p>
+<h3>Dopasowanie do budowy ciała</h3>
+<p>Można użyć dołączonej automatycznej korekcji kończyn, ale nie każda poza wymaga IK. Włącz automatyczną korekcję kończyn w oknie dostosowania animacji przełącza całą funkcję, a Włącz IK tej pozy — pojedynczą pozę.</p>
+<p>Wypal IK do korekcji zapisuje bieżący wynik automatyczny w nowej animacji korekcji i wyłącza IK docelowej pozy. Następnie można dopracować ją ręcznie. Funkcja jest dostępna, gdy korekcja ogólna i danej pozy są aktywne i istnieją odpowiednie ustawienia IK.</p>
+<h3>Obrazy ikon póz</h3>
+<p>Po włączeniu „Generuj ikony poz” na karcie „Funkcje” pozycje menu w grze otrzymują obrazy póz. Budowanie trwa dłużej o czas potrzebny na wygenerowanie obrazów. Aby ograniczyć rozmiar, włącz „Zmniejsz rozmiar ikon”. Na platformie Android ikony póz nie są generowane.</p>
+<h3>Wysokość stóp i wysokość ziemi</h3>
+<p>Pozycje włączone w Unity w „Funkcje &gt; Funkcje menu” są dodawane do menu „Ustawienia” w VRChat.</p>
+<ul>
+<li><strong>Wysokość stóp</strong>: zmienia wysokość po stronie stóp, zachowując położenie głowy. Przydaje się, gdy stopy zapadają się w podłogę lub unoszą nad nią albo gdy chcesz dopasować wysokość do drugiej osoby.</li>
+<li><strong>Wysokość ziemi</strong>: przesuwa całe ciało razem z głową w górę i w dół. 50% to pierwotna wysokość, 0% to 3m niżej, a 100% to 3m wyżej. Aby wrócić do stanu wyjściowego, ustaw wartość w pobliżu 50%.</li>
+</ul>
+<h3>Tryb zdjęć</h3>
+<p>Możesz przesunąć własnego awatara w miejsce, w którym go widzisz, ustawić jego kierunek i robić zdjęcia.</p>
+<ol>
+<li>W Unity włącz „Funkcje &gt; Funkcje menu &gt; Tryb zdjęć”.</li>
+<li>W VRChat otwórz „Tryb zdjęć” i wybierz pozę w „Wybierz pozę”.</li>
+<li>Suwakiem „Odległość” przesuń awatara do przodu, maksymalnie o 3m. Gdy odległość jest większa od 0, awatar zwraca się w twoją stronę.</li>
+<li>Obróć go suwakiem „Kierunek”, a po ustaleniu pozycji włącz w razie potrzeby „Blokuj stopy”. Na początku stopy nie są blokowane automatycznie, więc przed zablokowaniem można dopasować pozycję.</li>
+<li>Po zakończeniu zdjęć naciśnij „Zakończ zdjęcia”. Odległość i kierunek wracają do wartości początkowych, a blokada stóp zostaje zwolniona.</li>
+</ol>
+<p>Jeśli do menu dodano „Bez gestów”, kształt dłoni można przełączać także w trybie zdjęć.</p>
+<p>Jeśli zmieniasz położenie i kierunek tylko na własnym ekranie, tryb zdjęć nie używa synchronizowanych parametrów. Aby inne osoby widziały to samo położenie i kierunek, włącz w Unity „Funkcje &gt; Udogodnienia &gt; Synchronizuj tryb zdjęć”.</p>
+<p>Jeśli głowa własnego awatara znika z bliska i utrudnia robienie zdjęć, włącz „Pokazuj głowę w trybie zdjęć”. Ustawienie działa na twoim ekranie podczas zdjęć, a po ich zakończeniu wraca zwykły sposób wyświetlania.</p>
+<h3>Odbicie i Bez gestów</h3>
+<ul>
+<li><strong>Odbicie</strong>: włącz „Funkcje &gt; Funkcje menu &gt; Odbicie”, a potem przełączaj strony pozy w menu VRChat.</li>
+<li><strong>Bez gestów</strong>: włącz „Funkcje &gt; Funkcje menu &gt; Bez gestów”. Po włączeniu tej opcji w VRChat ułożenie palców ustawione w pozie jest zachowywane także wtedy, gdy ściskasz kontrolery.</li>
+</ul>
+<h3>Ograniczanie deformacji pozy przy obrocie głowy</h3>
+<p>Włącz „Funkcje &gt; Udogodnienia &gt; Ogranicz deformację pozy przy obrocie głowy”. Używaj tej opcji, gdy po zwolnieniu blokady głowy postawa ciała się deformuje, ponieważ kierunek głowy różni się od oryginalnej pozy.</p>
+<h2>Budowanie wstępne</h2>
+<p>„Aktualizuj budowanie wstępne” zapisuje wygenerowane menu i animacje, dzięki czemu podczas budowania awatara można je wykorzystać ponownie i przyspieszyć cały proces. Bez budowania wstępnego potrzebne dane są generowane podczas zwykłego budowania.</p>
+<p>Po zmianie póz lub funkcji zajrzyj do sekcji „Sprawdź ustawienia” w Inspectorze i, jeśli korzystasz z budowania wstępnego, zaktualizuj je. Ukrycie ostrzeżenia nie aktualizuje wygenerowanych danych.</p>
+<h2>Uwagi dotyczące używania</h2>
+<ul>
+<li>Blokada poz podczas pełnego śledzenia ciała nie jest obsługiwana.</li>
+<li>Budowa ciała, ubrania i modyfikacje awatara mogą wymagać dodatkowej korekcji.</li>
+<li>Szczególne warstwy Base i inne mechanizmy zmiany poz nie zawsze łączą się zgodnie z oczekiwaniami. Gdy blokada nie działa, sprawdź „Konfiguracja awatara &gt; Połącz blokady śledzenia z innymi narzędziami”.</li>
+<li>Ruch i obrót trybu zdjęć oraz wysokość ziemi korygują też standardowe i własne ruchy bez wybranej pozy. Sprawdź punkt widzenia i zachowanie zastąpionych standardowych ruchów w samym VRChat.</li>
+<li>Wyłącz kołysanie w spoczynku VRChat dotyczy standardowego ruchu spoczynkowego. Nie zatrzymuje wszelkiego kołysania wynikającego z innych przyczyn.</li>
+</ul>
+<p>Zgłaszając błąd, podaj wersje tego produktu i Unisaki Posing System, Unity, VRChat SDK, Modular Avatar i NDMF, używany awatar, kroki odtworzenia i treść błędu Console.</p>
+<p><a href="https://help.unisakistudio.jp/">https://help.unisakistudio.jp/</a></p>
+<h2>Warunki użytkowania</h2>
+<p>Z produktu można korzystać po zaakceptowaniu warunków użytkowania przygotowanych na podstawie licencji VN3.</p>
+<ul>
+<li><a href="../../../Documents/%E5%8F%AF%E6%84%9B%E3%81%84%E5%BA%A7%E3%82%8A%E3%83%84%E3%83%BC%E3%83%AB%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89.pdf">日本語 · PDF</a></li>
+<li><a href="../../../Documents/KawaiiSettingTermsOfUse%28English%29.pdf">English · PDF</a></li>
+</ul></main>
+</body></html>

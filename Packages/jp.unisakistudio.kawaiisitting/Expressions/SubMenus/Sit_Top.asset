@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: Sit_Top
+  m_EditorClassIdentifier: 
+  controls:
+  - name: "[\u4E2D\u8170]\u5973\u306E\u5B50"
+    icon: {fileID: 0}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 43ae21c275280ee4a9f1f1232f86851d, type: 2}
+    subParameters: []
+    labels: []
+  - name: "[\u4E2D\u8170]\u7537\u306E\u5B50"
+    icon: {fileID: 0}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 496a2d3831bab684a87f7149d1813deb, type: 2}
+    subParameters: []
+    labels: []
+  - name: "[\u5EA7]\u5973\u306E\u5B50"
+    icon: {fileID: 0}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 943abcebe5f147c40a45dc76073fa48c, type: 2}
+    subParameters: []
+    labels: []
+  - name: "[\u5EA7]\u7537\u306E\u5B50"
+    icon: {fileID: 0}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: ac72a0ddf3251d844a0d2bbcc4e6bcd4, type: 2}
+    subParameters: []
+    labels: []
+  - name: "[\u5BDD]\u5BDD\u683C\u597D"
+    icon: {fileID: 0}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: ee899938c8cae534b8229922e6c48130, type: 2}
+    subParameters: []
+    labels: []

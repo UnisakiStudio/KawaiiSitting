@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kawaii Sitting</title><style>:root { color-scheme: light dark; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.7; }
+body { margin: auto; max-width: 70rem; padding: 1.5rem; overflow-wrap: anywhere; }
+nav { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; padding-block: 1rem; border-block-end: 1px solid #8887; }
+h1,h2,h3 { line-height: 1.4; } h2 { margin-block-start: 2.4rem; }
+table { border-collapse: collapse; width: 100%; } th,td { text-align: start; vertical-align: top; padding: .5rem; border: 1px solid #8887; }
+thead { background: #8882; } .table-scroll { overflow-x: auto; }
+code,pre { direction: ltr; unicode-bidi: isolate; } code { background: #8882; padding: .1em .25em; } pre { white-space: pre-wrap; }
+a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
+@media(prefers-color-scheme:dark) { a { color: #8ec5ff; } a:visited { color: #cfacff; } }
+@media print { nav { display: none; } body { max-width: none; padding: 0; } a { color: inherit; } }</style></head><body>
+<nav aria-label="Documentation"><a href="../index.html">Français · 🌐</a><a href="README.html">README</a><a href="CHANGELOG.html">Historique des modifications</a></nav>
+<main><h1>Kawaii Sitting</h1>
+<p>3.0.0 · Non publié</p>
+<p>Choisissez parmi 26 poses dans VRChat. Les ensembles féminin et masculin comprennent chacun 3 poses sur chaise et 6 au sol. Ils partagent 8 poses pour s’allonger ou s’incliner.</p>
+<ul>
+<li><a href="https://yunisaki.booth.pm/items/3611536">Page du produit sur BOOTH</a></li>
+<li><a href="CHANGELOG.html">Historique des modifications</a></li>
+</ul>
+<h2>Mise à jour depuis une ancienne version</h2>
+<p>Sauvegardez le projet entier et travaillez sur une copie. Retirez l’ancienne configuration de l’avatar. Déplacez l’ancien dossier <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> et son fichier .meta hors du projet en conservant vos personnalisations.</p>
+<p><strong>Kawaii Posing ≥ 3.2.1</strong> — Si vous utilisez Kawaii Posing, passez d’abord à une version sans les anciens prefabs d’intégration. Ils conservent leurs GUID. Après migration, vérifiez les instances et leurs références avant d’en ajouter d’autres.</p>
+<h2>Installation</h2>
+<ol>
+<li>Décompressez le ZIP acheté et importez <code dir="ltr">可愛い座りツール.unitypackage</code> dans Unity. Suivez les indications pour configurer la licence et les paquets.</li>
+<li>Dans Hierarchy, faites un clic droit sur l’avatar. Dans “Unisaki Studio”, sélectionnez “Ajouter Kawaii Sitting (femme)” ou “Ajouter Kawaii Sitting (homme)”. Prévisualisez les poses dans l’Inspector avant d’envoyer votre avatar.</li>
+</ol>
+<p>Mettez à jour ce produit et Unisaki Posing System ensemble dans ALCOM ou VCC.</p>
+<p>Unisaki Posing System <code dir="ltr">^3.3.4</code></p>
+<p>Environnement requis : Unity 2022.3, VRChat Avatars SDK 3.10.4 ou ultérieur, Modular Avatar 1.x à partir de 1.16.2 et NDMF 1.x à partir de 1.14.8. Mettez également à jour les dépendances nécessaires dans VCC ou ALCOM.</p>
+<h2>Commandes de base dans le jeu</h2>
+<p>Dans Expressions, sélectionnez une pose pour chaque position (sur chaise, au sol et allongée). Changez la hauteur de votre tête pour passer de l’une à l’autre. Les chaises sans action Sit conviennent aussi.</p>
+<div class="table-scroll"><table><thead><tr><th>Menu</th><th>Poses</th></tr></thead><tbody>
+<tr><td>[Chaise] Femme</td><td>Assise simple · Jambes croisées · À genoux, buste droit</td></tr>
+<tr><td>[Sol] Femme</td><td>En tailleur · Assise sur les talons · Jambes tendues · Genoux serrés · Un genou levé · Assise en W</td></tr>
+<tr><td>[Chaise] Homme</td><td>Assise simple · Jambes croisées · À genoux, buste droit</td></tr>
+<tr><td>[Sol] Homme</td><td>En tailleur · Assise sur les talons · Jambes tendues · Genoux serrés · Un genou levé · Chevilles croisées</td></tr>
+<tr><td>Sommeil</td><td>Prosternation · Salut à genoux · Sur le dos · Allongé, jambes croisées · En étoile · Sur le ventre · Oreiller bras D · Oreiller bras G</td></tr>
+</tbody></table></div>
+<p>Activez ou désactivez les verrouillages de la tête, des bras et des pieds pour choisir les parties du corps qui suivent vos mouvements. Avec « Pieds fixes », vous pouvez bouger la tête tout en conservant la pose du bas du corps. Pour inverser une pose ou régler sa hauteur, activez au préalable les fonctions correspondantes dans Unity.</p>
+<h2>Où trouver les réglages</h2>
+<div class="table-scroll"><table><thead><tr><th>Onglet</th><th>Réglages principaux</th></tr></thead><tbody>
+<tr><td>Fonctions</td><td>Ajouts au menu du jeu, Mode photo, respiration, icônes et vérification de la consommation de paramètres</td></tr>
+<tr><td>Poses</td><td>Poses utilisées, recherche, ajout, réordonnancement, aperçu et ajustement de l’animation</td></tr>
+<tr><td>Configuration de l&#x27;avatar</td><td>Corrections du corps, importation des poses d’origine ou de mouvements personnels et préréglages</td></tr>
+</tbody></table></div>
+<p>Activez les fonctions nécessaires avant d’envoyer l’avatar. Les éléments dotés de « Ouvrir les réglages » peuvent afficher des réglages détaillés juste en dessous.</p>
+<h2>Langue d’affichage et documentation hors ligne</h2>
+<p>Choisissez la langue d’affichage dans « Language / 言語 », tout en haut de l’Inspector. Ce choix s’applique à la fois à l’Inspector et aux menus VRChat générés. Renvoyez l’avatar pour modifier l’affichage dans le jeu.</p>
+<p>Sans choix explicite, la langue de l’ordinateur est utilisée ; une langue non prise en charge est remplacée par l’anglais. Windows, macOS et Linux sont pris en charge. La dernière langue choisie est enregistrée dans EditorPrefs et réutilisée dans les autres projets du même utilisateur du système sur cet ordinateur. Tous les outils de poses et avatars utilisent la même langue. La modifier dans l’Inspector de n’importe quel outil met à jour le réglage commun ; les choix de langue propres aux avatars sont ignorés. Ce réglage n’est pas synchronisé avec d’autres ordinateurs. Le stockage de la licence reste inchangé. Le bouton de langue apparaît uniquement lors de la première confirmation d’installation si aucune langue n’est enregistrée. Les changements ultérieurs se font dans l’Inspector.</p>
+<p><a href="../index.html">🌐</a></p>
+<h2>Vérification et ajustement des poses</h2>
+<p>« Aperçu » sur chaque entrée de « Poses » affiche la posture dans la Scene. Ouvrez « Ajustement de l&#x27;animation » pour régler l’orientation du corps et les articulations tout en regardant l’aperçu, puis enregistrez le résultat.</p>
+<p>La recherche par nom de pose, l’ajout de plusieurs animations et le changement d’ordre s’effectuent également dans « Poses ». Désactivez ou supprimez les poses inutiles.</p>
+<p>L’aperçu simple n’exécute pas le build MA ou NDMF : vérifiez aussi l’état final, tenues et autres systèmes compris, après le build de l’avatar.</p>
+<h3>Ajustement à la morphologie</h3>
+<p>L’ajustement automatique des membres fourni est disponible, mais toutes les poses n’ont pas besoin d’IK. Dans la fenêtre d’ajustement de l’animation, « Activer l&#x27;ajustement automatique des membres » agit globalement et « Activer l&#x27;IK pour cette pose » agit individuellement.</p>
+<p>« Intégrer l&#x27;IK aux ajustements » enregistre le résultat automatique actuel dans une nouvelle animation d’ajustement et désactive l’IK de la pose concernée. Vous pouvez ensuite terminer à la main. Ce bouton nécessite l’ajustement automatique global et de la pose actifs, avec des réglages IK applicables.</p>
+<h3>Icônes des poses</h3>
+<p>Activez « Générer les icônes des poses » dans « Fonctions » pour ajouter des images des poses au menu du jeu. La génération des images allonge d’autant le temps de build. Pour limiter leur taille, activez « Réduire la taille des icônes ». Les icônes de poses ne sont pas générées pour Android.</p>
+<h3>Hauteur pieds et Hauteur sol</h3>
+<p>Activez les éléments voulus dans « Fonctions &gt; Fonctions du menu » dans Unity : ils sont ajoutés au menu « Réglages » de VRChat.</p>
+<ul>
+<li><strong>Hauteur pieds</strong> : règle la hauteur du côté des pieds tout en conservant la position de la tête. Utilisez cette option lorsque les pieds s’enfoncent dans le sol ou flottent au-dessus, ou pour vous mettre à la hauteur de votre partenaire.</li>
+<li><strong>Hauteur sol</strong> : déplace tout le corps verticalement, tête comprise. 50% correspond à la hauteur d’origine, 0% à 3m plus bas et 100% à 3m plus haut. Pour revenir à la hauteur d’origine, ramenez la valeur aux alentours de 50%.</li>
+</ul>
+<h3>Mode photo</h3>
+<p>Vous pouvez déplacer votre avatar à un endroit où vous le voyez, régler sa direction et prendre des photos.</p>
+<ol>
+<li>Dans Unity, activez « Fonctions &gt; Fonctions du menu &gt; Mode photo ».</li>
+<li>Dans VRChat, ouvrez « Mode photo », puis choisissez la pose voulue dans « Choisir pose ».</li>
+<li>« Distance » déplace l’avatar jusqu’à 3m vers l’avant. Lorsque la distance est supérieure à 0, l’avatar vous fait face.</li>
+<li>Faites-le pivoter avec « Direction » puis, une fois la position trouvée, activez « Pieds fixes » si nécessaire. Les pieds ne sont pas verrouillés automatiquement au démarrage : vous pouvez ajuster la position avant de les fixer.</li>
+<li>Une fois les photos terminées, appuyez sur « Quitter photo ». La distance et la direction sont réinitialisées et les pieds sont déverrouillés.</li>
+</ol>
+<p>Si « Sans gestes » a été ajouté au menu, vous pouvez aussi changer les gestes des mains en Mode photo.</p>
+<p>Si vous ne modifiez la position et la direction que dans votre propre vue, le Mode photo n’utilise aucun paramètre synchronisé. Pour montrer la même position et la même direction aux autres personnes, activez « Fonctions &gt; Fonctions pratiques &gt; Synchroniser le Mode photo » dans Unity.</p>
+<p>Si votre propre tête disparaît lorsqu’elle s’approche et gêne la prise de photos, activez « Garder la tête visible en Mode photo ». Cette option s’applique à votre propre vue pendant les photos ; l’affichage habituel revient à la sortie du mode.</p>
+<h3>Miroir et Sans gestes</h3>
+<ul>
+<li><strong>Miroir</strong> : activez « Fonctions &gt; Fonctions du menu &gt; Miroir », puis inversez la gauche et la droite de la pose depuis le menu de VRChat.</li>
+<li><strong>Sans gestes</strong> : activez « Fonctions &gt; Fonctions du menu &gt; Sans gestes ». Une fois l’option activée dans VRChat, la forme des doigts définie dans la pose est conservée même lorsque vous serrez les manettes.</li>
+</ul>
+<h3>Réduire les déformations liées à la rotation de la tête</h3>
+<p>Activez « Fonctions &gt; Fonctions pratiques &gt; Réduire les déformations liées à la rotation de la tête ». Utilisez cette option lorsque, une fois « Tête fixe » désactivé, le corps se déforme parce que l’orientation de la tête diffère de celle de la pose d’origine.</p>
+<h2>Précalcul</h2>
+<p>« Actualiser le précalcul » enregistre les menus et les animations générés afin de les réutiliser lors du build de l’avatar et de l’accélérer. Sans précalcul, le build ordinaire génère lui-même les données nécessaires.</p>
+<p>Après avoir modifié des poses ou des fonctions, consultez « Vérifier les réglages » dans l’Inspector et, si vous utilisez le précalcul, actualisez-le. Masquer un avertissement ne met pas à jour les données générées.</p>
+<h2>Précautions d’utilisation</h2>
+<ul>
+<li>Le verrouillage de pose avec suivi du corps entier n’est pas pris en charge.</li>
+<li>La morphologie, les vêtements et les modifications de l’avatar peuvent nécessiter des ajustements supplémentaires.</li>
+<li>L’intégration peut être incorrecte avec des couches Base particulières ou d’autres systèmes de posture. Si les verrouillages fonctionnent mal, vérifiez aussi « Configuration de l&#x27;avatar &gt; Intégrer les verrouillages de suivi aux autres outils ».</li>
+<li>Les corrections de déplacement et rotation du Mode photo et de hauteur du sol s’appliquent aussi aux mouvements standards ou personnels sans pose sélectionnée. Vérifiez dans le client VRChat le point de vue et le comportement après remplacement des mouvements standards.</li>
+<li>« Désactiver le balancement au repos de VRChat » agit sur l’attente standard. Cette fonction n’arrête pas les mouvements provenant de toutes les autres sources.</li>
+</ul>
+<p>Pour signaler un problème, fournissez les versions de ce produit et de Unisaki Posing System, celles de Unity, VRChat SDK, Modular Avatar et NDMF, l’avatar utilisé, les étapes de reproduction et les erreurs de la Console.</p>
+<p><a href="https://help.unisakistudio.jp/">https://help.unisakistudio.jp/</a></p>
+<h2>Conditions d’utilisation</h2>
+<p>N’utilisez ce produit qu’après avoir accepté ses conditions d’utilisation, rédigées avec la licence VN3.</p>
+<ul>
+<li><a href="../../../Documents/%E5%8F%AF%E6%84%9B%E3%81%84%E5%BA%A7%E3%82%8A%E3%83%84%E3%83%BC%E3%83%AB%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89.pdf">日本語 · PDF</a></li>
+<li><a href="../../../Documents/KawaiiSettingTermsOfUse%28English%29.pdf">English · PDF</a></li>
+</ul></main>
+</body></html>

@@ -1,0 +1,15 @@
+{
+  "product": "KawaiiSitting",
+  "displayName": "可愛い座りツール",
+  "config": {
+    "vpmDependencies": {
+      "jp.unisakistudio.kawaiisitting": "3.x.x",
+      "jp.unisakistudio.posingsystem": "^3.3.4"
+    },
+    "vpmRepositories": [
+      "https://UnisakiStudio.github.io/KawaiiSitting/index.json",
+      "https://vpm.nadena.dev/vpm.json"
+    ],
+    "includePrerelease": false
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "jp.unisakistudio.kawaiisitting",
+  "version": "3.0.0",
+  "displayName": "可愛い座りツール",
+  "description": "可愛い座りツールをゆにさきポーズシステムで使うためのパッケージです。",
+  "author": {
+    "name": "UnisakiStudio",
+    "email": "unisaki.studio@gmail.com",
+    "url": "https://yunisaki.booth.pm/"
+  },
+  "unity": "2022.3",
+  "documentationUrl": "https://yunisaki.booth.pm/items/3611536",
+  "keywords": [
+    "VRChat"
+  ],
+  "url": "https://github.com/UnisakiStudio/KawaiiSitting/releases/download/3.0.0/jp.unisakistudio.kawaiisitting-3.0.0.zip",
+  "repo": "https://github.com/UnisakiStudio/KawaiiSitting",
+  "dependencies": {
+    "jp.unisakistudio.posingsystem": "3.3.4"
+  },
+  "vpmDependencies": {
+    "jp.unisakistudio.posingsystem": "^3.3.4"
+  }
+}

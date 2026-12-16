@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="sv" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kawaii Sitting</title><style>:root { color-scheme: light dark; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.7; }
+body { margin: auto; max-width: 70rem; padding: 1.5rem; overflow-wrap: anywhere; }
+nav { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; padding-block: 1rem; border-block-end: 1px solid #8887; }
+h1,h2,h3 { line-height: 1.4; } h2 { margin-block-start: 2.4rem; }
+table { border-collapse: collapse; width: 100%; } th,td { text-align: start; vertical-align: top; padding: .5rem; border: 1px solid #8887; }
+thead { background: #8882; } .table-scroll { overflow-x: auto; }
+code,pre { direction: ltr; unicode-bidi: isolate; } code { background: #8882; padding: .1em .25em; } pre { white-space: pre-wrap; }
+a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
+@media(prefers-color-scheme:dark) { a { color: #8ec5ff; } a:visited { color: #cfacff; } }
+@media print { nav { display: none; } body { max-width: none; padding: 0; } a { color: inherit; } }</style></head><body>
+<nav aria-label="Documentation"><a href="../index.html">Svenska · 🌐</a><a href="README.html">README</a><a href="CHANGELOG.html">Ändringshistorik</a></nav>
+<main><h1>Kawaii Sitting</h1>
+<p>3.0.0 · Ännu inte utgiven</p>
+<p>Välj bland 26 poser för VRChat. De kvinnliga och manliga uppsättningarna har vardera 3 poser för stol och 6 för golv. De delar 8 poser för att ligga ner eller buga.</p>
+<ul>
+<li><a href="https://yunisaki.booth.pm/items/3611536">Produktsida på BOOTH</a></li>
+<li><a href="CHANGELOG.html">Ändringshistorik</a></li>
+</ul>
+<h2>Uppdatering från tidigare versioner</h2>
+<p>Säkerhetskopiera hela projektet och arbeta i en kopia. Ta bort de gamla inställningarna från avataren. Flytta den gamla mappen <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> med dina ändringar och tillhörande .meta-fil till en plats utanför projektet.</p>
+<p><strong>Kawaii Posing ≥ 3.2.1</strong> — Om du använder Kawaii Posing ska du först uppdatera till en version utan de gamla integrationsprefabarna. De behåller sina GUID. Kontrollera befintliga instanser och referenser efter flytten innan du lägger till nya.</p>
+<h2>Installation</h2>
+<ol>
+<li>Packa upp ZIP-filen du köpt och importera <code dir="ltr">可愛い座りツール.unitypackage</code> i Unity. Följ anvisningarna för att konfigurera licens och paket.</li>
+<li>Högerklicka på avataren i Hierarchy och välj “Lägg till Kawaii Sitting (kvinna)” eller “Lägg till Kawaii Sitting (man)” under “Unisaki Studio”. Förhandsgranska poserna i Inspector innan du laddar upp avataren.</li>
+</ol>
+<p>Uppdatera produkten och Unisaki Posing System tillsammans i ALCOM eller VCC.</p>
+<p>Unisaki Posing System <code dir="ltr">^3.3.4</code></p>
+<p>Kräver Unity 2022.3, VRChat Avatars SDK 3.10.4 eller senare, Modular Avatar 1.x från 1.16.2 och NDMF 1.x från 1.14.8. Uppdatera nödvändiga paket tillsammans i VCC eller ALCOM.</p>
+<h2>Grundkontroller i spelet</h2>
+<p>Välj en pose för varje läge (stol, golv och liggande) i Expressions. Växla mellan dem genom att ändra huvudets höjd. Även stolar utan åtgärden Sit fungerar.</p>
+<div class="table-scroll"><table><thead><tr><th>Meny</th><th>Poser</th></tr></thead><tbody>
+<tr><td>[Stol] kvinna</td><td>Vanligt sittande · Ben i kors · Stå på knä</td></tr>
+<tr><td>[Golv] kvinna</td><td>Skräddarsits · Sitta på hälarna · Ben utsträckta · Knän upp · Ett knä upp · W-sits</td></tr>
+<tr><td>[Stol] man</td><td>Vanligt sittande · Ben i kors · Stå på knä</td></tr>
+<tr><td>[Golv] man</td><td>Skräddarsits · Sitta på hälarna · Ben utsträckta · Knän upp · Ett knä upp · Korsade anklar</td></tr>
+<tr><td>Sovställningar</td><td>Liggande bugning · Buga på knä · På rygg · Ligga med benen i kors · Sjöstjärna · På mage · Armkudde H · Armkudde V</td></tr>
+</tbody></table></div>
+<p>Med låsen för huvud, armar och fötter väljer du vilka delar som följer din spårning. Med ”Lås fötter” kan du röra huvudet medan underkroppen behåller sin pose. Om du vill spegla en pose eller justera dess höjd aktiverar du motsvarande funktioner i Unity i förväg.</p>
+<h2>Var inställningarna finns</h2>
+<div class="table-scroll"><table><thead><tr><th>Flik</th><th>Viktigaste inställningar</th></tr></thead><tbody>
+<tr><td>Funktioner</td><td>Menyfunktioner i spelet, Fotoläge, andning, ikonbilder och kontroll av parameteranvändning</td></tr>
+<tr><td>Poser</td><td>Poser som används, sökning, tillägg, omordning, förhandsvisning och animationsjustering</td></tr>
+<tr><td>Avatarinställningar</td><td>Kroppskorrigering, import av ursprunglig hållning och egna rörelser samt förinställningar</td></tr>
+</tbody></table></div>
+<p>Slå på de funktioner du behöver innan du laddar upp. Poster med ”Öppna inställningar” kan visa detaljerade inställningar under sig.</p>
+<h2>Visningsspråk och offlinedokumentation</h2>
+<p>Välj språk under Language / 言語 överst i Inspector. Samma val styr Inspector och genererade VRChat-menyer. Ladda upp avataren igen för att ändra språk i spelet.</p>
+<p>Utan uttryckligt val används datorns språk, annars engelska om språket saknas. Windows, macOS och Linux stöds. Senaste val sparas i EditorPrefs för andra projekt med samma systemanvändare på denna dator. Alla posverktyg och avatarer använder samma språk. En ändring i något verktygs Inspector uppdaterar den gemensamma inställningen; språkval för enskilda avatarer ignoreras. Ingen synkronisering till andra datorer. Licenslagring ändras inte. Språkknappen visas bara vid den första installationsbekräftelsen om inget språk har sparats. Senare språkändringar görs i Inspector.</p>
+<p><a href="../index.html">🌐</a></p>
+<h2>Kontrollera och justera poser</h2>
+<p>Med ”Förhandsvisning” vid varje pose under ”Poser” visas hållningen i Scene. Öppna ”Animationsjustering” för att justera kroppens riktning och leder medan du förhandsvisar och sedan spara resultatet.</p>
+<p>Sökning på posenamn, tillägg av flera animationer och ändring av ordningen görs också under ”Poser”. Inaktivera eller ta bort poser du inte behöver.</p>
+<p>Snabbförhandsvisningen kör inte byggprocessen för MA och NDMF, så kontrollera även slutresultatet, inklusive kläder och andra system, efter att avataren har byggts.</p>
+<h3>Anpassning efter kroppsbyggnad</h3>
+<p>Medföljande automatisk lemanpassning kan användas, men alla poser behöver inte IK. ”Aktivera automatisk justering av lemmar” i animationsjusteringen styr helheten och ”Aktivera IK för den här posen” enskilda poser.</p>
+<p>”Baka in IK i justeringar” skriver det aktuella automatiska resultatet till en ny justeringsanimation och stänger av IK för posen, så att du kan fortsätta manuellt. Kräver att automatisk justering är aktiv övergripande och för posen samt att tillämpliga IK-inställningar finns.</p>
+<h3>Ikonbilder för poser</h3>
+<p>Slå på ”Generera poseikoner” under ”Funktioner” för att lägga till bilder av poserna i spelmenyn. Bygget tar längre tid eftersom bilderna ska genereras. Slå på ”Minska ikonstorlek” om du vill spara utrymme. Poseikoner genereras inte för Android.</p>
+<h3>Fothöjd och Golvhöjd</h3>
+<p>Slå på de poster du vill använda under ”Funktioner &gt; Menyfunktioner” i Unity, så läggs de till i menyn ”Inställningar” i VRChat.</p>
+<ul>
+<li><strong>Fothöjd</strong>: justerar höjden på fotsidan medan huvudets position behålls. Använd den när fötterna sjunker ner i golvet eller svävar, eller när du vill anpassa höjden efter din partner.</li>
+<li><strong>Golvhöjd</strong>: flyttar hela kroppen, inklusive huvudet, uppåt och nedåt. 50% är ursprunglig höjd, 0% är 3m lägre och 100% är 3m högre. Ställ tillbaka värdet till omkring 50% för att återgå.</li>
+</ul>
+<h3>Fotoläge</h3>
+<p>Du kan flytta avataren till en plats där du ser den, justera dess riktning och ta bilder.</p>
+<ol>
+<li>Slå på ”Funktioner &gt; Menyfunktioner &gt; Fotoläge” i Unity.</li>
+<li>Öppna ”Fotoläge” i VRChat och välj önskad pose under ”Välj pose”.</li>
+<li>Med ”Avstånd” flyttar du avataren upp till 3m framåt. När avståndet är större än 0 vänder sig avataren mot dig.</li>
+<li>Rotera den med ”Riktning” och slå vid behov på ”Lås fötter” när positionen är rätt. Fötterna låses inte automatiskt från början, så du kan justera positionen först.</li>
+<li>Tryck på ”Avsluta foto” när du är klar. Avstånd och riktning återställs och fotlåset släpps.</li>
+</ol>
+<p>Om du har lagt till ”Gester av” i menyn kan du byta handform även i Fotoläge.</p>
+<p>Om du bara ändrar position och riktning på din egen skärm används inga synkroniserade parametrar för Fotoläge. Om andra ska se samma position och riktning slår du på ”Funktioner &gt; Praktiska funktioner &gt; Synkronisera Fotoläge” i Unity.</p>
+<p>Om ditt eget huvud döljs när det kommer nära och gör det svårt att fotografera slår du på ”Håll huvudet synligt i Fotoläge”. Det gäller din egen vy medan du fotograferar, och efteråt återgår visningen till det normala.</p>
+<h3>Spegla och Gester av</h3>
+<ul>
+<li><strong>Spegla</strong>: slå på ”Funktioner &gt; Menyfunktioner &gt; Spegla” och växla posens vänster- och högersida i VRChat-menyn.</li>
+<li><strong>Gester av</strong>: slå på ”Funktioner &gt; Menyfunktioner &gt; Gester av”. När det är aktiverat i VRChat behålls fingerställningarna som är inställda i posen även när du greppar handkontrollerna.</li>
+</ul>
+<h3>Minska förvrängning från huvudrotation</h3>
+<p>Slå på ”Funktioner &gt; Praktiska funktioner &gt; Minska förvrängning från huvudrotation”. Använd det när kroppshållningen förvrängs efter att huvudlåset släppts, eftersom huvudets riktning skiljer sig från den ursprungliga posen.</p>
+<h2>Förberäkning</h2>
+<p>Med ”Uppdatera förberäkning” sparas de genererade menyerna och animationerna så att de kan återanvändas när avataren byggs, vilket går snabbare. Även utan förberäkning genereras nödvändiga data vid det vanliga bygget.</p>
+<p>När du har ändrat poser eller funktioner kontrollerar du ”Kontrollera inställningar” i Inspector och uppdaterar förberäkningen om du använder den. Att dölja en varning uppdaterar inte det genererade resultatet.</p>
+<h2>Att tänka på vid användning</h2>
+<ul>
+<li>Poslåsning med helkroppsspårning stöds inte.</li>
+<li>Kroppsform, kläder och avatarändringar kan kräva extra justering.</li>
+<li>Särskilda Base-lager och andra poseverktyg kan ge oväntad integration. Kontrollera även ”Avatarinställningar &gt; Integrera spårningslås med andra verktyg” om låsningen inte fungerar.</li>
+<li>Förflyttning/rotation i Fotoläge och Golvhöjd korrigerar även standardrörelser och egna rörelser när ingen pose är vald. Kontrollera synvinkel och ersatta standardrörelser i den faktiska VRChat-klienten.</li>
+<li>”Stäng av VRChats stillastående svajning” påverkar standardsvajningen; den stoppar inte all svajning från andra orsaker.</li>
+</ul>
+<p>Vid felrapportering: ange produktens och Unisaki Posing Systems versioner, versionerna av Unity, VRChat SDK, Modular Avatar och NDMF, använd avatar, steg för att återskapa felet och Console-fel.</p>
+<p><a href="https://help.unisakistudio.jp/">https://help.unisakistudio.jp/</a></p>
+<h2>Användarvillkor</h2>
+<p>Använd produkten först efter att du har godkänt användarvillkoren, som är upprättade med VN3-licensen.</p>
+<ul>
+<li><a href="../../../Documents/%E5%8F%AF%E6%84%9B%E3%81%84%E5%BA%A7%E3%82%8A%E3%83%84%E3%83%BC%E3%83%AB%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89.pdf">日本語 · PDF</a></li>
+<li><a href="../../../Documents/KawaiiSettingTermsOfUse%28English%29.pdf">English · PDF</a></li>
+</ul></main>
+</body></html>

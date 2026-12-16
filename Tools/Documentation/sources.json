@@ -1,0 +1,881 @@
+{
+  "schema": 1,
+  "locales": [
+    "ja",
+    "en",
+    "fr",
+    "it",
+    "zh-Hans",
+    "zh-Hant",
+    "ko",
+    "th",
+    "de",
+    "es",
+    "pt",
+    "pt-BR",
+    "ru",
+    "uk",
+    "pl",
+    "nl",
+    "sv",
+    "da",
+    "fi",
+    "nb",
+    "cs",
+    "tr",
+    "id",
+    "vi",
+    "hi",
+    "bn",
+    "ta",
+    "te",
+    "ar",
+    "he"
+  ],
+  "documents": {
+    "KawaiiSitting/repository": {
+      "product": "KawaiiSitting",
+      "kind": "repository",
+      "source": "KawaiiSitting/README.md",
+      "source_sha256": "eded170c8d3f24c90db2682da40db8f200ef82df88142847019ec363fe884d89",
+      "blocks": [
+        "9b2dc29face23e6b",
+        "0ed3c0e3f44c0565",
+        "7a7ea8fe585ee007",
+        "8d1a87061e3c580f",
+        "0fd9428ea358913e",
+        "c040aee682c09a53"
+      ]
+    },
+    "KawaiiSitting/readme": {
+      "product": "KawaiiSitting",
+      "kind": "readme",
+      "source": "KawaiiSitting/Packages/jp.unisakistudio.kawaiisitting/README.md",
+      "source_sha256": "312b485bd582cebf498ebe4e0e83053e52ecc8c440447c6f28febe570f4b1a7d",
+      "blocks": [
+        "9b2dc29face23e6b",
+        "0ed3c0e3f44c0565",
+        "7a7ea8fe585ee007",
+        "c9c13a70d5365847",
+        "014aae827a3bded4",
+        "fa573c71256d53c4",
+        "fe2e936a977e7061",
+        "e365c0379b008026",
+        "afd5a99391c0794f",
+        "3d4d118d42fa5344",
+        "14b56d29fefe53f4",
+        "d1bc753add231591",
+        "db02fc0d045f480f",
+        "c19491bc1527bf65",
+        "dee6071e63ea2262",
+        "8211f65260b7fc30",
+        "19e6f9b458d1faeb",
+        "8176da5ccac9f96c",
+        "6fc7e76cda2d6ed6",
+        "dddcc5e2fa2e62d6",
+        "f057ec94623ab83e",
+        "e949435434fc5e4d",
+        "3781189010b6b09d",
+        "0bfd376864825871",
+        "68cce40a8942c60c",
+        "20ff9f6776424c0a",
+        "787ae122a10f9b43",
+        "0329cc3d401cb095",
+        "0fd74bbc9d26400b",
+        "784d00cc1b3d2440",
+        "2977d03887fb0e45",
+        "53f2aa9f9d3170b4",
+        "0fd37a1adb661223",
+        "9245005a72fdbcf0",
+        "407ff4f073800d88",
+        "2579d2e4e1d5ded1",
+        "a3cca84311a1c800",
+        "7d50ae060c8194cb",
+        "c7293f95e715d87e",
+        "c3e5bdceb34c87d9",
+        "a8ce19a8de685817",
+        "2637a7e8783c259c",
+        "b6e2f855404146c6",
+        "b9ea89be242c1a97",
+        "a18fffca7e3c245a",
+        "81de3fc702dd772c",
+        "7933f870a80d0594",
+        "dc748ec76ec881ef",
+        "25f02b6adf903f3e",
+        "bca0bc4fddf6f3f5",
+        "2a0e551dedd4bf5a",
+        "9a781eb7f1766b08",
+        "d348b83f3263a191",
+        "b84d4589ddb0d9eb",
+        "722ecbf57e386e18"
+      ]
+    },
+    "KawaiiSitting/changelog": {
+      "product": "KawaiiSitting",
+      "kind": "changelog",
+      "source": "KawaiiSitting/Packages/jp.unisakistudio.kawaiisitting/CHANGELOG.md",
+      "source_sha256": "49065eb9b4907b0501b7759454e5eefc427acb1d2f3cd79aff50f8ebe12c00cf",
+      "blocks": [
+        "3e9e4ae5e303de21",
+        "caf8017ba08f7ce1",
+        "5eb8e3a53a8cce59",
+        "3be6832bb9b25b08",
+        "ea4f2e0697a8b4d4",
+        "16a457094bed09d3",
+        "f99921fa9967d5ef",
+        "d0c5fc763360b06d",
+        "bb797740510ea7ed",
+        "8bf63c9e8881ed6f",
+        "548f60b51c7eff34",
+        "d083212696e451f6",
+        "426e6d496f86fda1",
+        "4341bf7ec033af3c",
+        "4f84aeef5d27bf44",
+        "46ac3b7494ba1bb9",
+        "e8813f032a49b50a",
+        "c2a28fb8ce1f47a4",
+        "9cc3766cb0a4a37c"
+      ]
+    },
+    "KawaiiSitting/guide": {
+      "product": "KawaiiSitting",
+      "kind": "guide",
+      "source": "KawaiiSitting/Packages/jp.unisakistudio.kawaiisitting/README.md",
+      "source_sha256": "312b485bd582cebf498ebe4e0e83053e52ecc8c440447c6f28febe570f4b1a7d",
+      "blocks": [
+        "9b2dc29face23e6b",
+        "0ed3c0e3f44c0565",
+        "7a7ea8fe585ee007",
+        "c9c13a70d5365847",
+        "014aae827a3bded4",
+        "fa573c71256d53c4",
+        "fe2e936a977e7061",
+        "e365c0379b008026",
+        "afd5a99391c0794f",
+        "3d4d118d42fa5344",
+        "14b56d29fefe53f4",
+        "d1bc753add231591",
+        "db02fc0d045f480f",
+        "c19491bc1527bf65",
+        "dee6071e63ea2262",
+        "8211f65260b7fc30",
+        "19e6f9b458d1faeb",
+        "8176da5ccac9f96c",
+        "6fc7e76cda2d6ed6",
+        "dddcc5e2fa2e62d6",
+        "f057ec94623ab83e",
+        "e949435434fc5e4d",
+        "3781189010b6b09d",
+        "0bfd376864825871",
+        "68cce40a8942c60c",
+        "20ff9f6776424c0a",
+        "787ae122a10f9b43",
+        "0329cc3d401cb095",
+        "0fd74bbc9d26400b",
+        "784d00cc1b3d2440",
+        "2977d03887fb0e45",
+        "53f2aa9f9d3170b4",
+        "0fd37a1adb661223",
+        "9245005a72fdbcf0",
+        "407ff4f073800d88",
+        "2579d2e4e1d5ded1",
+        "a3cca84311a1c800",
+        "7d50ae060c8194cb",
+        "c7293f95e715d87e",
+        "c3e5bdceb34c87d9",
+        "a8ce19a8de685817",
+        "2637a7e8783c259c",
+        "b6e2f855404146c6",
+        "b9ea89be242c1a97",
+        "a18fffca7e3c245a",
+        "81de3fc702dd772c",
+        "7933f870a80d0594",
+        "dc748ec76ec881ef",
+        "25f02b6adf903f3e",
+        "bca0bc4fddf6f3f5",
+        "2a0e551dedd4bf5a",
+        "9a781eb7f1766b08",
+        "d348b83f3263a191",
+        "b84d4589ddb0d9eb",
+        "722ecbf57e386e18"
+      ]
+    }
+  },
+  "blocks": {
+    "9b2dc29face23e6b": {
+      "language": "ja",
+      "text": "# 可愛い座りツール",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/repository",
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "0ed3c0e3f44c0565": {
+      "language": "ja",
+      "text": "3.0.0 · 公開前",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/repository",
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "7a7ea8fe585ee007": {
+      "language": "ja",
+      "text": "VRChatで使える26種類の姿勢を収録しています。女性用と男性用の各セットに椅子用3種類、床用6種類があり、寝姿勢やお辞儀など8種類は共通です。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/repository",
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "8d1a87061e3c580f": {
+      "language": "ja",
+      "text": "## 使い方・変更履歴",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/repository"
+      ]
+    },
+    "0fd9428ea358913e": {
+      "language": "ja",
+      "text": "- [README：導入・更新・設定方法](Packages/jp.unisakistudio.kawaiisitting/README.md)\n- [変更履歴](Packages/jp.unisakistudio.kawaiisitting/CHANGELOG.md)\n- [BOOTH商品ページ](https://yunisaki.booth.pm/items/3611536)",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/repository"
+      ]
+    },
+    "c040aee682c09a53": {
+      "language": "ja",
+      "text": "導入済みのバージョンは、Unityでポーズツールを選んだときのInspector上部で確認できます。使い方はパッケージ内のREADMEにまとめています。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/repository"
+      ]
+    },
+    "c9c13a70d5365847": {
+      "language": "ja",
+      "text": "- [BOOTH商品ページ](https://yunisaki.booth.pm/items/3611536)\n- [変更履歴](CHANGELOG.md)",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "014aae827a3bded4": {
+      "language": "ja",
+      "text": "## 以前のバージョンから更新する場合",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "fa573c71256d53c4": {
+      "language": "ja",
+      "text": "プロジェクト全体をバックアップし、コピーで作業します。アバターから旧版の設定を外し、旧フォルダー`Assets/UniSakiStudio/KawaiiSitting`とその.metaを自作データごとプロジェクトの外へ退避します。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "fe2e936a977e7061": {
+      "language": "ja",
+      "text": "可愛いポーズツールを併用している場合は、本商品を導入する前に可愛いポーズツールを3.2.1以上に更新してください。旧連携用Prefabと移行先のPrefabは同じGUIDを使います。移行後はアバターに配置したPrefabとその参照先を確認し、すでに配置している場合は追加の操作を省いてください。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "e365c0379b008026": {
+      "language": "ja",
+      "text": "## 導入方法",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "afd5a99391c0794f": {
+      "language": "ja",
+      "text": "1. 購入したZIPを展開し、Unityに`可愛い座りツール.unitypackage`をインポートします。画面の案内に従ってライセンスとパッケージを設定します。\n2. Hierarchyでアバターを右クリックし、「ゆにさきスタジオ」から「可愛い座りツール追加（女）」または「可愛い座りツール追加（男）」を選びます。Inspectorで姿勢をプレビューしてからアバターをアップロードします。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "3d4d118d42fa5344": {
+      "language": "ja",
+      "text": "この商品とゆにさきポーズシステムをALCOMまたはVCCで一緒に更新してください。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "14b56d29fefe53f4": {
+      "language": "ja",
+      "text": "ゆにさきポーズシステム `^3.3.4`",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "d1bc753add231591": {
+      "language": "ja",
+      "text": "必要環境はUnity 2022.3、VRChat Avatars SDK 3.10.4以上、Modular Avatar 1.16.2以上の1.x系、NDMF 1.14.8以上の1.x系です。VCCやALCOMで必要なパッケージを併せて更新してください。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "db02fc0d045f480f": {
+      "language": "ja",
+      "text": "## ゲーム内での基本操作",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "c19491bc1527bf65": {
+      "language": "ja",
+      "text": "Expressionsで椅子用、床用、寝姿勢をそれぞれ選びます。頭の高さを変えると姿勢が切り替わります。椅子にSit判定がなくても使えます。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "dee6071e63ea2262": {
+      "language": "ja",
+      "text": "| メニュー | ポーズ一覧 |\n| --- | --- |\n| [中腰]女の子 | 通常座り · 足組み · 膝立ち |\n| [座]女の子 | あぐら · 正座 · 膝伸ばし · 体育座り · 立膝 · 女の子座り |\n| [中腰]男の子 | 通常座り · 足組み · 膝立ち |\n| [座]男の子 | あぐら · 正座 · 膝伸ばし · 体育座り · 立膝 · 足バッテン |\n| [寝]寝恰好 | 土下座 · 正座お辞儀 · あおむけ寝 · 足組み寝 · 大の字寝 · うつぶせ寝 · 右腕枕 · 左腕枕 |",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "8211f65260b7fc30": {
+      "language": "ja",
+      "text": "首・腕・足の固定を切り替えて、追従させたい部分を調整できます。足固定を使うと、足側の姿勢を保ちながら頭を動かせます。ポーズの左右や高さを調整したい場合は、Unityで対応する機能を有効にしておきます。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "19e6f9b458d1faeb": {
+      "language": "ja",
+      "text": "## 設定する場所",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "8176da5ccac9f96c": {
+      "language": "ja",
+      "text": "| タブ | 主な設定 |\n| --- | --- |\n| 機能 | ゲーム内メニューの追加、撮影モード、呼吸、アイコン画像、パラメーター使用量の確認 |\n| ポーズ一覧 | 使用するポーズ、検索、追加、並べ替え、プレビュー、アニメーション調整 |\n| アバター調整 | 身体の補正、元の姿勢や自作モーションの取り込み、プリセット |",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "6fc7e76cda2d6ed6": {
+      "language": "ja",
+      "text": "必要な機能をオンにしてからアップロードしてください。「設定を開く」がある項目は、その下に詳しい設定を表示できます。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "dddcc5e2fa2e62d6": {
+      "language": "ja",
+      "text": "## 表示言語とオフライン文書",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "f057ec94623ab83e": {
+      "language": "ja",
+      "text": "Inspector最上部の「Language / 言語」で表示言語を選びます。一つの選択がInspectorと生成するVRChatメニューの両方に適用されます。ゲーム内の表示を変更するにはアバターを再アップロードしてください。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "e949435434fc5e4d": {
+      "language": "ja",
+      "text": "未選択の場合はパソコンの言語を使い、対応していない言語では英語を使います。Windows・macOS・Linuxに対応します。最後に選んだ言語はEditorPrefsに保存し、このパソコンの同じOSユーザーの別プロジェクトでも使用します。すべてのポーズツールとアバターで同じ言語を使用します。どのツールのInspectorで変更しても共通で反映され、アバターごとの言語指定は使用しません。他のパソコンには同期しません。ライセンスの保存方法は変更しません。 言語ボタンは言語が未選択の場合の最初の導入確認だけに表示されます。以後の言語変更はInspectorで行います。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "3781189010b6b09d": {
+      "language": "ja",
+      "text": "[🌐](Documentation~/Localization/index.html)",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "0bfd376864825871": {
+      "language": "ja",
+      "text": "## ポーズの確認と調整",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "68cce40a8942c60c": {
+      "language": "ja",
+      "text": "「ポーズ一覧」の各ポーズにある「プレビュー」で、Sceneに姿勢を表示できます。「アニメーション調整」を開くと、プレビューしながら身体の向きや関節を調整して保存できます。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "20ff9f6776424c0a": {
+      "language": "ja",
+      "text": "ポーズ名の検索、複数アニメーションの追加、順番の変更も「ポーズ一覧」で行えます。不要なポーズは無効にするか削除してください。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "787ae122a10f9b43": {
+      "language": "ja",
+      "text": "簡易プレビューはMA・NDMFのビルド処理を実行しないため、衣装やほかのギミックを含めた最終状態はアバタービルド後にも確認してください。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "0329cc3d401cb095": {
+      "language": "ja",
+      "text": "### 体格に合わせた調整",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "0fd74bbc9d26400b": {
+      "language": "ja",
+      "text": "付属の手足の自動調整を使用できますが、全ポーズがIKを必要とするわけではありません。アニメーション調整画面の「手足の自動調整を使う」で全体を、「このポーズのIKを使う」で個別に切り替えられます。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "784d00cc1b3d2440": {
+      "language": "ja",
+      "text": "「IKを調整に反映」は、その時点の自動調整の結果を新しい調整アニメーションに書き込み、対象ポーズのIKをオフにします。その後に手作業で仕上げられます。全体と対象ポーズの自動調整が有効で、適用できるIK設定があるときに使用できます。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "2977d03887fb0e45": {
+      "language": "ja",
+      "text": "### ポーズのアイコン画像",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "53f2aa9f9d3170b4": {
+      "language": "ja",
+      "text": "「機能」の「ポーズアイコン生成」をオンにすると、ゲーム内メニューに姿勢の画像を付けられます。画像生成の分だけビルドに時間がかかります。容量を抑えたい場合は「アイコン画像の容量を減らす」をオンにしてください。Android向けではポーズアイコンを生成しません。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "0fd37a1adb661223": {
+      "language": "ja",
+      "text": "### 足の高さ・床の高さ",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "9245005a72fdbcf0": {
+      "language": "ja",
+      "text": "Unityの「機能 > メニュー追加」で使いたい項目をオンにすると、VRChatの「設定」メニューに追加されます。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "407ff4f073800d88": {
+      "language": "ja",
+      "text": "- **足の高さ**：頭の位置を保ちながら、足側の高さを調整します。足が床に埋まる・浮くときや、相手と高さを合わせたいときに使います。\n- **床の高さ**：頭を含む身体全体を上下に移動します。50%が元の高さ、0%が3m下、100%が3m上です。元に戻すときは50%付近へ戻してください。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "2579d2e4e1d5ded1": {
+      "language": "ja",
+      "text": "### 撮影モード",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "a3cca84311a1c800": {
+      "language": "ja",
+      "text": "自分のアバターを見える位置へ動かし、向きを調整して撮影できます。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "7d50ae060c8194cb": {
+      "language": "ja",
+      "text": "1. Unityの「機能 > メニュー追加 > 撮影モード」をオンにします。\n2. VRChatで「撮影モード」を開き、「姿勢選択」で使いたいポーズを選びます。\n3. 「距離」でアバターを前方へ最大3m移動させます。距離を0より大きくすると、アバターはこちらを向きます。\n4. 「向き」で回転させ、位置が決まったら必要に応じて「足固定」をオンにします。開始時には自動で足固定されないので、固定前に位置を調整できます。\n5. 撮影が終わったら「撮影モードを終了」を押します。距離と向きが戻り、足固定が解除されます。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "c7293f95e715d87e": {
+      "language": "ja",
+      "text": "「ジェスチャー無効」をメニューに追加している場合は、撮影モード内でも手の形を切り替えられます。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "c3e5bdceb34c87d9": {
+      "language": "ja",
+      "text": "自分の画面だけで位置と向きを変える場合、撮影モードの同期パラメーターは使いません。他の人にも同じ位置と向きを見せたい場合は、Unityの「機能 > 便利機能 > 撮影モードを同期する」をオンにします。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "a8ce19a8de685817": {
+      "language": "ja",
+      "text": "自分の頭が近づくと非表示になって撮影しづらい場合は、「撮影モード中は頭を非表示にしない」をオンにしてください。撮影中の自分の画面に適用され、終了後は通常の表示に戻ります。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "2637a7e8783c259c": {
+      "language": "ja",
+      "text": "### 左右反転・ジェスチャー無効",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "b6e2f855404146c6": {
+      "language": "ja",
+      "text": "- **左右反転**：「機能 > メニュー追加 > 左右反転」をオンにし、VRChatのメニューでポーズの左右を切り替えます。\n- **ジェスチャー無効**：「機能 > メニュー追加 > ジェスチャー無効」をオンにします。VRChatで有効にすると、コントローラーを握ったときもポーズに設定された指の形を保てます。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "b9ea89be242c1a97": {
+      "language": "ja",
+      "text": "### 首の向きによる姿勢崩れを抑える",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "a18fffca7e3c245a": {
+      "language": "ja",
+      "text": "「機能 > 便利機能 > 首の向きの違いによる姿勢崩れを抑制」をオンにします。首固定を解除したときに、元のポーズと首の向きが違うことで身体の姿勢が崩れる場合に使います。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "81de3fc702dd772c": {
+      "language": "ja",
+      "text": "## プレビルド",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "7933f870a80d0594": {
+      "language": "ja",
+      "text": "「プレビルドを更新」でメニューやアニメーションの生成結果を保存すると、アバタービルド時に再利用して処理を速くできます。プレビルドなしでも、通常のビルド時に必要なデータを生成します。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "dc748ec76ec881ef": {
+      "language": "ja",
+      "text": "ポーズや機能を変更したら、Inspectorの「設定の確認」を確認し、プレビルドを使用している場合は更新してください。警告の表示を消しても、生成結果は更新されません。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "25f02b6adf903f3e": {
+      "language": "ja",
+      "text": "## 使用上の注意",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "bca0bc4fddf6f3f5": {
+      "language": "ja",
+      "text": "- フルボディトラッキング中の姿勢固定には対応していません。\n- 体格、衣装、アバターの改変内容によって追加調整が必要になることがあります。\n- 特殊なBaseレイヤーやほかの姿勢変更ギミックとは、意図どおりに統合できない場合があります。固定がうまく動かない場合は「アバター調整 > 各固定機能の他ギミックとの統合」も確認してください。\n- 撮影モードの移動・回転と床の高さは、未選択時の標準・独自モーションも補正対象です。VRChat内の視点や標準モーション置換後の挙動は、実機で確認してください。\n- 「VRChat標準の揺れを止める」は標準の待機動作が対象です。ほかの原因による揺れをすべて止める機能ではありません。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "2a0e551dedd4bf5a": {
+      "language": "ja",
+      "text": "不具合の報告には、本商品とゆにさきポーズシステムのバージョン、Unity・VRChat SDK・Modular Avatar・NDMFの各バージョン、使用アバター、再現手順、Consoleのエラー内容を添えてください。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "9a781eb7f1766b08": {
+      "language": "ja",
+      "text": "[https://help.unisakistudio.jp/](https://help.unisakistudio.jp/)",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "d348b83f3263a191": {
+      "language": "ja",
+      "text": "## 利用規約",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "b84d4589ddb0d9eb": {
+      "language": "ja",
+      "text": "本商品はVN3ライセンスで作成された利用規約に同意のうえご利用ください。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "722ecbf57e386e18": {
+      "language": "ja",
+      "text": "- [日本語 · PDF](Documents/%E5%8F%AF%E6%84%9B%E3%81%84%E5%BA%A7%E3%82%8A%E3%83%84%E3%83%BC%E3%83%AB%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89.pdf)\n- [English · PDF](Documents/KawaiiSettingTermsOfUse%28English%29.pdf)",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "3e9e4ae5e303de21": {
+      "language": "ja",
+      "text": "# 変更履歴",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "caf8017ba08f7ce1": {
+      "language": "ja",
+      "text": "## [3.0.0] - 公開前",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "5eb8e3a53a8cce59": {
+      "language": "ja",
+      "text": "- VPMとゆにさきポーズシステムに対応しました。旧連携用PrefabのGUIDを引き継ぎ、30言語の表示と説明書を用意しました。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "3be6832bb9b25b08": {
+      "language": "ja",
+      "text": "## [2.1] - 2022-11-10",
+      "invariant": true,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "ea4f2e0697a8b4d4": {
+      "language": "ja",
+      "text": "- VRChatの規約に合わせ、独自のAnimatorControllerを基にBaseレイヤーを作り直しました。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "16a457094bed09d3": {
+      "language": "ja",
+      "text": "## [2.0] - 2022-08-10",
+      "invariant": true,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "f99921fa9967d5ef": {
+      "language": "ja",
+      "text": "- アニメーションを更新し、初期設定のダイアログを追加しました。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "d0c5fc763360b06d": {
+      "language": "ja",
+      "text": "## [1.5] - 2022-03-08",
+      "invariant": true,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "bb797740510ea7ed": {
+      "language": "ja",
+      "text": "- 一部のアニメーションで視線が動く問題を修正しました。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "8bf63c9e8881ed6f": {
+      "language": "ja",
+      "text": "## [1.4] - 2022-02-26",
+      "invariant": true,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "548f60b51c7eff34": {
+      "language": "ja",
+      "text": "- ファイルの不足による動作不良を修正しました。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "d083212696e451f6": {
+      "language": "ja",
+      "text": "## [1.3] - 2022-02-26",
+      "invariant": true,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "426e6d496f86fda1": {
+      "language": "ja",
+      "text": "- 足の高さを調整できるようにしました。Unityの終了時にデータの一部が消える問題と、アバターの変更後に固定状態が復元されない問題を修正しました。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "4341bf7ec033af3c": {
+      "language": "ja",
+      "text": "## [1.2] - 2022-02-05",
+      "invariant": true,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "4f84aeef5d27bf44": {
+      "language": "ja",
+      "text": "- 寝姿勢を追加しました。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "46ac3b7494ba1bb9": {
+      "language": "ja",
+      "text": "## [1.1] - 2022-02-02",
+      "invariant": true,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "e8813f032a49b50a": {
+      "language": "ja",
+      "text": "- 手のアニメーションと手を固定する機能を追加しました。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "c2a28fb8ce1f47a4": {
+      "language": "ja",
+      "text": "## [1.0] - 2022-01-26",
+      "invariant": true,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    },
+    "9cc3766cb0a4a37c": {
+      "language": "ja",
+      "text": "- 初版を公開しました。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/changelog"
+      ]
+    }
+  },
+  "source_sha256": "e29beeb19eeb7def4d0bd66315408debfa018bafdce40e1b377fb88665439aa0"
+}

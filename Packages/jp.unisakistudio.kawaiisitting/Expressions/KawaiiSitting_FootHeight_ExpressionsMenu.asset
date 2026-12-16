@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: KawaiiSitting_FootHeight_ExpressionsMenu
+  m_EditorClassIdentifier: 
+  controls:
+  - name: "\u59FF\u52E2\u8A2D\u5B9A"
+    icon: {fileID: 0}
+    type: 103
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 11400000, guid: 17d0830345084744592bdab2666a3126, type: 2}
+    subParameters: []
+    labels: []
+  - name: "\u8DB3\u306E\u9AD8\u3055"
+    icon: {fileID: 2800000, guid: 83c9532b565a741458c34e4e53c89fea, type: 3}
+    type: 203
+    parameter:
+      name: 
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters:
+    - name: FootHeight
+    labels: []
+  - name: "\u8DB3\u56FA\u5B9A"
+    icon: {fileID: 2800000, guid: ec2e5bf9c8f212f40bbe3bd30be5d4fa, type: 3}
+    type: 102
+    parameter:
+      name: LocomotionLock
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: "\u9996\u56FA\u5B9A"
+    icon: {fileID: 2800000, guid: c80dc5c50c795ee43b53024f4c3f2943, type: 3}
+    type: 102
+    parameter:
+      name: HeadTrackingLock
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: "\u8155\u56FA\u5B9A"
+    icon: {fileID: 2800000, guid: c223a562db47adb4fb7474af612557ab, type: 3}
+    type: 102
+    parameter:
+      name: HandTrackingLock
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []

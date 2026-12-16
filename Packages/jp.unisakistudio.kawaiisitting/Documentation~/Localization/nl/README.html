@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="nl" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kawaii Sitting</title><style>:root { color-scheme: light dark; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.7; }
+body { margin: auto; max-width: 70rem; padding: 1.5rem; overflow-wrap: anywhere; }
+nav { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; padding-block: 1rem; border-block-end: 1px solid #8887; }
+h1,h2,h3 { line-height: 1.4; } h2 { margin-block-start: 2.4rem; }
+table { border-collapse: collapse; width: 100%; } th,td { text-align: start; vertical-align: top; padding: .5rem; border: 1px solid #8887; }
+thead { background: #8882; } .table-scroll { overflow-x: auto; }
+code,pre { direction: ltr; unicode-bidi: isolate; } code { background: #8882; padding: .1em .25em; } pre { white-space: pre-wrap; }
+a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
+@media(prefers-color-scheme:dark) { a { color: #8ec5ff; } a:visited { color: #cfacff; } }
+@media print { nav { display: none; } body { max-width: none; padding: 0; } a { color: inherit; } }</style></head><body>
+<nav aria-label="Documentation"><a href="../index.html">Nederlands · 🌐</a><a href="README.html">README</a><a href="CHANGELOG.html">Wijzigingsgeschiedenis</a></nav>
+<main><h1>Kawaii Sitting</h1>
+<p>3.0.0 · Nog niet uitgebracht</p>
+<p>Kies uit 26 houdingen voor VRChat. De vrouwelijke en mannelijke sets bevatten elk 3 stoelhoudingen en 6 houdingen op de grond. Ze delen 8 houdingen om te liggen of te buigen.</p>
+<ul>
+<li><a href="https://yunisaki.booth.pm/items/3611536">BOOTH-productpagina</a></li>
+<li><a href="CHANGELOG.html">Wijzigingsgeschiedenis</a></li>
+</ul>
+<h2>Bijwerken vanaf oudere versies</h2>
+<p>Maak een back-up van het hele project en werk in een kopie. Verwijder de oude instellingen van de avatar. Verplaats de oude map <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> met je eigen aanpassingen en het bijbehorende .meta-bestand naar een locatie buiten het project.</p>
+<p><strong>Kawaii Posing ≥ 3.2.1</strong> — Gebruik je Kawaii Posing, werk het dan eerst bij naar een versie zonder de oude integratieprefabs. Deze behouden hun GUID&#x27;s. Controleer na de migratie eerst de bestaande exemplaren en hun verwijzingen voordat je nieuwe toevoegt.</p>
+<h2>Installatie</h2>
+<ol>
+<li>Pak het gekochte ZIP-bestand uit en importeer <code dir="ltr">可愛い座りツール.unitypackage</code> in Unity. Volg de instructies om de licentie en pakketten in te stellen.</li>
+<li>Klik in de Hierarchy met de rechtermuisknop op de avatar en kies “Kawaii Sitting (vrouw) toevoegen” of “Kawaii Sitting (man) toevoegen” onder “Unisaki Studio”. Bekijk de houdingen in de Inspector voordat je de avatar uploadt.</li>
+</ol>
+<p>Werk dit product en Unisaki Posing System samen bij in ALCOM of VCC.</p>
+<p>Unisaki Posing System <code dir="ltr">^3.3.4</code></p>
+<p>Vereist: Unity 2022.3, VRChat Avatars SDK 3.10.4+, Modular Avatar 1.x vanaf 1.16.2 en NDMF 1.x vanaf 1.14.8. Werk benodigde pakketten samen bij met VCC/ALCOM.</p>
+<h2>Basisbediening in het spel</h2>
+<p>Kies in Expressions een houding voor op een stoel, op de grond en voor het liggen. Verander de hoogte van je hoofd om te wisselen. Ook stoelen zonder Sit-actie werken.</p>
+<div class="table-scroll"><table><thead><tr><th>Menu</th><th>Poses</th></tr></thead><tbody>
+<tr><td>[Stoel] Vrouw</td><td>Gewoon zitten · Benen gekruist · Rechtop knielen</td></tr>
+<tr><td>[Vloer] Vrouw</td><td>Kleermakerszit · Op de hielen zitten · Benen gestrekt · Knieën omhoog · Eén knie omhoog · W-zit</td></tr>
+<tr><td>[Stoel] Man</td><td>Gewoon zitten · Benen gekruist · Rechtop knielen</td></tr>
+<tr><td>[Vloer] Man</td><td>Kleermakerszit · Op de hielen zitten · Benen gestrekt · Knieën omhoog · Eén knie omhoog · Enkels gekruist</td></tr>
+<tr><td>Slaaphoudingen</td><td>Ter aarde · Knielend buigen · Op de rug · Liggen, benen gekruist · Zeester · Op de buik · Armkussen R · Armkussen L</td></tr>
+</tbody></table></div>
+<p>Schakel de vergrendeling van hoofd, armen en voeten om en bepaal zo welke lichaamsdelen je tracking volgen. Met Voeten vast kun je je hoofd bewegen terwijl de voetkant de pose behoudt. Wil je een pose spiegelen of de hoogte ervan aanpassen, schakel dan vooraf de bijbehorende functies in Unity in.</p>
+<h2>Waar instellen</h2>
+<div class="table-scroll"><table><thead><tr><th>Tabblad</th><th>Belangrijkste instellingen</th></tr></thead><tbody>
+<tr><td>Functies</td><td>Menufuncties voor in het spel, Fotomodus, ademhaling, pictogramafbeeldingen en controle van het parameterverbruik</td></tr>
+<tr><td>Poses</td><td>Te gebruiken poses, zoeken, toevoegen, volgorde wijzigen, voorbeeld en animatieaanpassing</td></tr>
+<tr><td>Avatarinstellingen</td><td>Lichaamscorrectie, overnemen van de oorspronkelijke houding en eigen bewegingen, voorinstellingen</td></tr>
+</tbody></table></div>
+<p>Schakel de functies die je nodig hebt in voordat je uploadt. Bij onderdelen met Instellingen openen kun je daaronder gedetailleerde instellingen tonen.</p>
+<h2>Weergavetaal en offline documentatie</h2>
+<p>Kies de taal bij Language / 言語 boven in de Inspector. Eén keuze geldt voor de Inspector en de gegenereerde VRChat-menu’s. Upload de avatar opnieuw om de taal in het spel te veranderen.</p>
+<p>Zonder expliciete keuze wordt de computertaal gebruikt; niet-ondersteunde talen gebruiken Engels. Windows, macOS en Linux worden ondersteund. De laatste keuze wordt in EditorPrefs bewaard voor andere projecten van dezelfde systeemgebruiker op deze computer. Alle posehulpmiddelen en avatars gebruiken dezelfde taal. Een wijziging in de Inspector van een hulpmiddel werkt de gedeelde voorkeur bij; taalkeuzes per avatar worden genegeerd. Er is geen synchronisatie met andere computers. Licenties blijven op dezelfde manier opgeslagen. De taalknop verschijnt alleen bij de eerste installatiebevestiging als er nog geen taal is opgeslagen. Latere taalwijzigingen gebeuren in de Inspector.</p>
+<p><a href="../index.html">🌐</a></p>
+<h2>Poses controleren en aanpassen</h2>
+<p>Met Voorbeeld bij elke pose in Poses toon je de houding in de Scene. Open Animatieaanpassing om tijdens het voorbeeld de lichaamsrichting en de gewrichten aan te passen en het resultaat op te slaan.</p>
+<p>Zoeken op posenaam, meerdere animaties toevoegen en de volgorde wijzigen doe je ook in Poses. Schakel poses die je niet nodig hebt uit of verwijder ze.</p>
+<p>Het snelle voorbeeld voert de build van MA en NDMF niet uit; controleer het eindresultaat, inclusief kleding en andere systemen, daarom ook na de avatarbuild.</p>
+<h3>Aanpassen aan lichaamsbouw</h3>
+<p>Automatische aanpassing is meegeleverd, maar niet elke pose heeft IK nodig. Globaal schakel je Automatische ledemaataanpassing inschakelen, individueel IK voor deze pose inschakelen.</p>
+<p>IK in aanpassingen vastleggen maakt een nieuwe animatie van het resultaat en zet IK uit voor handmatige afwerking. Globale en pose-aanpassing moeten actief zijn met toepasbare regels.</p>
+<h3>Pictogramafbeeldingen van poses</h3>
+<p>Zet Posepictogrammen genereren onder Functies aan om afbeeldingen van de poses aan het menu in het spel toe te voegen. De build duurt langer door het genereren van de afbeeldingen. Zet Pictogramgrootte verminderen aan om ruimte te besparen. Voor Android worden geen posepictogrammen gegenereerd.</p>
+<h3>Voethoogte en Vloerhoogte</h3>
+<p>Zet in Unity onder Functies &gt; Menufuncties de gewenste onderdelen aan om ze aan het menu Instellingen in VRChat toe te voegen.</p>
+<ul>
+<li><strong>Voethoogte</strong>: past de hoogte van de voetkant aan met behoud van de hoofdpositie. Gebruik dit als de voeten in de vloer zakken of erboven zweven, of om de hoogte op je partner af te stemmen.</li>
+<li><strong>Vloerhoogte</strong>: verplaatst het hele lichaam, inclusief het hoofd, omhoog en omlaag. 50% is de oorspronkelijke hoogte, 0% is 3m lager en 100% is 3m hoger. Zet de waarde terug rond 50% om de oorspronkelijke hoogte te herstellen.</li>
+</ul>
+<h3>Fotomodus</h3>
+<p>Verplaats je avatar naar een plek waar je hem kunt zien, pas de richting aan en maak foto’s.</p>
+<ol>
+<li>Zet in Unity Functies &gt; Menufuncties &gt; Fotomodus aan.</li>
+<li>Open in VRChat Fotomodus en kies bij Pose kiezen de gewenste pose.</li>
+<li>Verplaats de avatar met Afstand tot maximaal 3m naar voren. Is de afstand groter dan 0, dan kijkt de avatar naar je toe.</li>
+<li>Draai de avatar met Richting en zet, zodra de positie goed is, indien nodig Voeten vast aan. De voeten worden bij de start niet automatisch vastgezet, zodat je eerst de positie kunt aanpassen.</li>
+<li>Druk op Foto afsluiten als je klaar bent met fotograferen. Afstand en richting worden hersteld en de voeten worden weer losgelaten.</li>
+</ol>
+<p>Als je Gebaren uit aan het menu hebt toegevoegd, kun je ook in Fotomodus van handvorm wisselen.</p>
+<p>Als je positie en richting alleen op je eigen scherm wijzigt, worden er geen gesynchroniseerde parameters voor Fotomodus gebruikt. Wil je dat anderen dezelfde positie en richting zien, zet dan in Unity Functies &gt; Gemaksfuncties &gt; Fotomodus synchroniseren aan.</p>
+<p>Verdwijnt je eigen hoofd wanneer het dichtbij komt en maakt dat fotograferen lastig, zet dan Hoofd zichtbaar houden in Fotomodus aan. Dit geldt voor je eigen scherm tijdens het fotograferen; daarna keert de normale weergave terug.</p>
+<h3>Spiegelen en Gebaren uit</h3>
+<ul>
+<li><strong>Spiegelen</strong>: zet Functies &gt; Menufuncties &gt; Spiegelen aan en wissel in het VRChat-menu links en rechts van de pose om.</li>
+<li><strong>Gebaren uit</strong>: zet Functies &gt; Menufuncties &gt; Gebaren uit aan. Als je dit in VRChat inschakelt, blijven de vingerstanden van de pose behouden, ook wanneer je de controllers vastpakt.</li>
+</ul>
+<h3>Vervorming van de pose door hoofdrotatie beperken</h3>
+<p>Zet Functies &gt; Gemaksfuncties &gt; Vervorming door hoofdrotatie verminderen aan. Gebruik dit wanneer de lichaamshouding bij het uitschakelen van Hoofd vast vervormt doordat de nekrichting afwijkt van de oorspronkelijke pose.</p>
+<h2>Voorberekening</h2>
+<p>Met Voorberekening bijwerken sla je de gegenereerde menu’s en animaties op, zodat de avatarbuild ze kan hergebruiken en sneller klaar is. Ook zonder voorberekening worden de benodigde gegevens tijdens de gewone build gegenereerd.</p>
+<p>Bekijk na het wijzigen van poses of functies Instellingen controleren in de Inspector en werk de voorberekening bij als je die gebruikt. Een waarschuwing verbergen werkt het gegenereerde resultaat niet bij.</p>
+<h2>Gebruiksnotities</h2>
+<ul>
+<li>Geen vergrendeling met volledige lichaamstracking.</li>
+<li>Bouw, kleding en wijzigingen kunnen meer aanpassing vragen.</li>
+<li>Speciale Base en andere systemen kunnen conflicteren; controleer Avatarinstellingen &gt; Trackingvergrendelingen met andere gereedschappen integreren.</li>
+<li>Fotomodus/vloer corrigeren ook normale/eigen beweging zonder pose. Controleer blik en vervangingen in VRChat.</li>
+<li>Standaardwiegen uitschakelen betreft alleen standaardrust, niet iedere oorzaak.</li>
+</ul>
+<p>Geef product/systeem, Unity, SDK, Modular Avatar, NDMF, avatar, stappen en Console-fout bij meldingen.</p>
+<p><a href="https://help.unisakistudio.jp/">https://help.unisakistudio.jp/</a></p>
+<h2>Gebruiksvoorwaarden</h2>
+<p>Gebruik dit product alleen als je akkoord gaat met de gebruiksvoorwaarden, die met de VN3-licentie zijn opgesteld.</p>
+<ul>
+<li><a href="../../../Documents/%E5%8F%AF%E6%84%9B%E3%81%84%E5%BA%A7%E3%82%8A%E3%83%84%E3%83%BC%E3%83%AB%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89.pdf">日本語 · PDF</a></li>
+<li><a href="../../../Documents/KawaiiSettingTermsOfUse%28English%29.pdf">English · PDF</a></li>
+</ul></main>
+</body></html>

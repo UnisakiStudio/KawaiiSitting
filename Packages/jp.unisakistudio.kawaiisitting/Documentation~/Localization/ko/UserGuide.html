@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kawaii Sitting</title><style>:root { color-scheme: light dark; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.7; }
+body { margin: auto; max-width: 70rem; padding: 1.5rem; overflow-wrap: anywhere; }
+nav { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; padding-block: 1rem; border-block-end: 1px solid #8887; }
+h1,h2,h3 { line-height: 1.4; } h2 { margin-block-start: 2.4rem; }
+table { border-collapse: collapse; width: 100%; } th,td { text-align: start; vertical-align: top; padding: .5rem; border: 1px solid #8887; }
+thead { background: #8882; } .table-scroll { overflow-x: auto; }
+code,pre { direction: ltr; unicode-bidi: isolate; } code { background: #8882; padding: .1em .25em; } pre { white-space: pre-wrap; }
+a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
+@media(prefers-color-scheme:dark) { a { color: #8ec5ff; } a:visited { color: #cfacff; } }
+@media print { nav { display: none; } body { max-width: none; padding: 0; } a { color: inherit; } }</style></head><body>
+<nav aria-label="Documentation"><a href="../index.html">한국어 · 🌐</a><a href="README.html">README</a><a href="CHANGELOG.html">변경 내역</a></nav>
+<main><h1>Kawaii Sitting</h1>
+<p>3.0.0 · 출시 예정</p>
+<p>VRChat에서 사용할 수 있는 자세 26종을 제공합니다. 여성용과 남성용 세트에는 각각 의자 자세 3종과 바닥 자세 6종이 있으며, 눕거나 절하는 자세 8종은 공통입니다.</p>
+<ul>
+<li><a href="https://yunisaki.booth.pm/items/3611536">BOOTH 상품 페이지</a></li>
+<li><a href="CHANGELOG.html">변경 내역</a></li>
+</ul>
+<h2>이전 버전에서 업데이트할 때</h2>
+<p>프로젝트 전체를 백업하고 복사본에서 작업합니다. 아바타에서 구버전 설정을 제거한 다음, 직접 만든 데이터를 보존하도록 구버전 <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> 폴더와 해당 .meta 파일을 함께 프로젝트 밖으로 옮깁니다.</p>
+<p><strong>Kawaii Posing ≥ 3.2.1</strong> — Kawaii Posing을 함께 쓴다면 기존 연동 프리팹이 없는 버전으로 먼저 업데이트하세요. 연동 프리팹의 GUID는 유지됩니다. 이전 후 다시 추가하기 전에 기존 배치와 참조를 확인하세요.</p>
+<h2>설치 방법</h2>
+<ol>
+<li>구매한 ZIP 파일을 풀고 <code dir="ltr">可愛い座りツール.unitypackage</code> 파일을 Unity로 가져옵니다. 안내에 따라 라이선스와 패키지를 설정합니다.</li>
+<li>Hierarchy에서 아바타를 마우스 오른쪽 버튼으로 클릭하고 “Unisaki Studio”에서 “Kawaii Sitting 추가(여성)” 또는 “Kawaii Sitting 추가(남성)”를 선택합니다. Inspector에서 자세를 미리 본 다음 아바타를 업로드합니다.</li>
+</ol>
+<p>ALCOM 또는 VCC에서 이 제품과 Unisaki Posing System을 함께 업데이트하세요.</p>
+<p>Unisaki Posing System <code dir="ltr">^3.3.4</code></p>
+<p>필요 환경은 Unity 2022.3, VRChat Avatars SDK 3.10.4 이상, Modular Avatar 1.x의 1.16.2 이상, NDMF 1.x의 1.14.8 이상입니다. VCC·ALCOM에서 필요한 패키지도 함께 업데이트하세요.</p>
+<h2>게임 내 기본 조작</h2>
+<p>Expressions에서 의자에 앉는 자세, 바닥에 앉는 자세, 눕는 자세를 하나씩 고릅니다. 머리 높이를 바꾸면 자세가 전환됩니다. Sit 기능이 없는 의자도 사용할 수 있습니다.</p>
+<div class="table-scroll"><table><thead><tr><th>메뉴</th><th>포즈</th></tr></thead><tbody>
+<tr><td>[의자] 여성</td><td>기본 앉기 · 다리 꼬기 · 무릎으로 서기</td></tr>
+<tr><td>[바닥] 여성</td><td>책상다리 · 정좌 · 다리 뻗기 · 무릎 안고 앉기 · 한쪽 무릎 세우기 · W자 앉기</td></tr>
+<tr><td>[의자] 남성</td><td>기본 앉기 · 다리 꼬기 · 무릎으로 서기</td></tr>
+<tr><td>[바닥] 남성</td><td>책상다리 · 정좌 · 다리 뻗기 · 무릎 안고 앉기 · 한쪽 무릎 세우기 · 발목 교차</td></tr>
+<tr><td>잠자는 자세</td><td>오체투지 · 정좌하고 인사 · 바로 눕기 · 다리 꼬고 눕기 · 팔다리 펴고 자기 · 엎드려 눕기 · 오른팔 베개 · 왼팔 베개</td></tr>
+</tbody></table></div>
+<p>머리·팔·발 고정을 전환하여 트래킹을 따라가게 할 부위를 조절할 수 있습니다. 발 고정을 사용하면 발 쪽 자세를 유지한 채 머리를 움직일 수 있습니다. 포즈의 좌우나 높이를 조절하려면 Unity에서 해당 기능을 미리 켜 두세요.</p>
+<h2>설정 위치</h2>
+<div class="table-scroll"><table><thead><tr><th>탭</th><th>주요 설정</th></tr></thead><tbody>
+<tr><td>기능</td><td>게임 내 메뉴 추가, 촬영 모드, 호흡, 아이콘 이미지, 파라미터 사용량 확인</td></tr>
+<tr><td>포즈</td><td>사용할 포즈, 검색, 추가, 정렬, 미리보기, 애니메이션 조정</td></tr>
+<tr><td>아바타 설정</td><td>신체 보정, 원래 포즈·자체 모션 가져오기, 프리셋</td></tr>
+</tbody></table></div>
+<p>필요한 기능을 켠 뒤 업로드하세요. 설정 열기가 있는 항목은 그 아래에 상세 설정을 표시할 수 있습니다.</p>
+<h2>표시 언어와 오프라인 문서</h2>
+<p>Inspector 최상단의 Language / 言語에서 표시 언어를 선택합니다. 하나의 선택이 Inspector와 생성되는 VRChat 메뉴에 모두 적용됩니다. 게임 내 표시 언어를 바꾸려면 아바타를 다시 업로드하세요.</p>
+<p>선택한 언어가 없으면 컴퓨터의 언어를 사용하고, 지원하지 않는 언어이면 영어를 사용합니다. Windows·macOS·Linux를 지원합니다. 마지막으로 선택한 언어를 EditorPrefs에 저장하여 이 컴퓨터의 같은 OS 사용자에 속한 다른 프로젝트에서도 사용합니다. 모든 포즈 도구와 아바타는 같은 언어를 사용합니다. 어느 도구의 Inspector에서 변경하든 공통 설정에 반영되며, 아바타별 언어 선택은 사용하지 않습니다. 다른 컴퓨터에는 동기화하지 않습니다. 라이선스 저장 방식은 변경하지 않습니다. 저장된 언어가 없을 때 최초 설치 확인에만 언어 버튼을 표시합니다. 이후에는 Inspector에서 언어를 변경합니다.</p>
+<p><a href="../index.html">🌐</a></p>
+<h2>포즈 확인과 조정</h2>
+<p>포즈 탭의 각 포즈에 있는 미리보기로 Scene에 자세를 표시할 수 있습니다. 애니메이션 조정을 열면 미리 보면서 몸의 방향과 관절을 조정하고 저장할 수 있습니다.</p>
+<p>포즈 이름 검색, 여러 애니메이션 추가, 순서 변경도 포즈 탭에서 할 수 있습니다. 필요 없는 포즈는 비활성화하거나 삭제하세요.</p>
+<p>간단 미리보기는 MA·NDMF 빌드를 실행하지 않으므로, 의상과 다른 기믹을 포함한 최종 상태는 아바타 빌드 후에도 확인하세요.</p>
+<h3>체형에 맞춘 조정</h3>
+<p>기본 제공 팔다리 자동 조정을 사용할 수 있지만 모든 포즈가 IK를 필요로 하는 것은 아닙니다. 애니메이션 조정 화면의 팔다리 자동 조정 사용으로 전체를, 이 포즈에 IK 사용으로 개별 포즈를 전환합니다.</p>
+<p>IK 결과를 조정에 저장은 현재 자동 조정 결과를 새 조정 애니메이션에 기록하고 해당 포즈의 IK를 끕니다. 이후 수동으로 마무리할 수 있습니다. 전체와 해당 포즈의 자동 조정이 켜져 있고 적용 가능한 IK 설정이 있어야 사용할 수 있습니다.</p>
+<h3>포즈 아이콘 이미지</h3>
+<p>기능의 포즈 아이콘 생성을 켜면 게임 내 메뉴에 자세 이미지를 넣을 수 있습니다. 이미지 생성만큼 빌드 시간이 늘어납니다. 용량을 줄이려면 아이콘 용량 줄이기를 켜세요. Android에서는 포즈 아이콘을 생성하지 않습니다.</p>
+<h3>발 높이와 바닥 높이</h3>
+<p>Unity의 기능 &gt; 메뉴 기능에서 사용할 항목을 켜면 VRChat의 설정 메뉴에 추가됩니다.</p>
+<ul>
+<li><strong>발 높이</strong>: 머리 위치를 유지하면서 발 쪽 높이를 조절합니다. 발이 바닥에 묻히거나 뜰 때, 상대와 높이를 맞추고 싶을 때 사용합니다.</li>
+<li><strong>바닥 높이</strong>: 머리를 포함한 몸 전체를 위아래로 이동합니다. 50%가 원래 높이, 0%가 3m 아래, 100%가 3m 위입니다. 원래대로 되돌리려면 50% 부근으로 맞추세요.</li>
+</ul>
+<h3>촬영 모드</h3>
+<p>자신의 아바타를 보이는 위치로 옮기고 방향을 조절하여 촬영할 수 있습니다.</p>
+<ol>
+<li>Unity에서 기능 &gt; 메뉴 기능 &gt; 촬영 모드를 켭니다.</li>
+<li>VRChat에서 촬영 모드를 열고 자세 선택에서 사용할 포즈를 고릅니다.</li>
+<li>거리로 아바타를 앞쪽 최대 3m까지 이동합니다. 거리가 0보다 크면 아바타가 자신을 바라봅니다.</li>
+<li>방향으로 회전하고, 위치가 정해지면 필요에 따라 발 고정을 켭니다. 시작할 때 자동으로 발이 고정되지 않으므로 고정 전에 위치를 조절할 수 있습니다.</li>
+<li>촬영이 끝나면 촬영 종료를 누릅니다. 거리와 방향이 원래대로 돌아가고 발 고정이 해제됩니다.</li>
+</ol>
+<p>메뉴에 제스처 끄기를 추가했다면 촬영 모드 안에서도 손 모양을 바꿀 수 있습니다.</p>
+<p>자신의 화면에서만 위치와 방향을 바꿀 때는 촬영 모드의 동기화 파라미터를 사용하지 않습니다. 다른 사람에게도 같은 위치와 방향을 보이려면 Unity에서 기능 &gt; 편의 기능 &gt; 촬영 모드 동기화를 켜세요.</p>
+<p>자신의 머리가 가까워지면 사라져 촬영하기 어렵다면 촬영 모드에서 머리 표시 유지를 켜세요. 촬영 중 자신의 화면에 적용되며 종료하면 평소 표시로 돌아갑니다.</p>
+<h3>좌우 반전과 제스처 끄기</h3>
+<ul>
+<li><strong>좌우 반전</strong>: 기능 &gt; 메뉴 기능 &gt; 좌우 반전을 켜고 VRChat 메뉴에서 포즈의 좌우를 바꿉니다.</li>
+<li><strong>제스처 끄기</strong>: 기능 &gt; 메뉴 기능 &gt; 제스처 끄기를 켭니다. VRChat에서 활성화하면 컨트롤러를 쥐어도 포즈에 설정된 손가락 모양을 유지할 수 있습니다.</li>
+</ul>
+<h3>머리 방향에 의한 포즈 변형 줄이기</h3>
+<p>기능 &gt; 편의 기능 &gt; 머리 회전에 의한 포즈 변형 줄이기를 켭니다. 머리 고정을 해제했을 때 원래 포즈와 머리 방향이 달라 몸의 자세가 무너지는 경우에 사용합니다.</p>
+<h2>프리빌드</h2>
+<p>프리빌드 업데이트로 메뉴와 애니메이션의 생성 결과를 저장하면 아바타 빌드 시 재사용하여 처리를 빠르게 할 수 있습니다. 프리빌드를 하지 않아도 일반 빌드 시 필요한 데이터를 생성합니다.</p>
+<p>포즈나 기능을 변경했다면 Inspector의 설정 확인을 살펴보고, 프리빌드를 사용 중이라면 업데이트하세요. 경고 표시를 숨겨도 생성 결과는 업데이트되지 않습니다.</p>
+<h2>사용 시 주의 사항</h2>
+<ul>
+<li>풀 바디 트래킹 중의 자세 고정은 지원하지 않습니다.</li>
+<li>체형·의상·아바타 개조 내용에 따라 추가 조정이 필요할 수 있습니다.</li>
+<li>특수한 Base 레이어나 다른 자세 변경 기믹과 의도대로 통합되지 않을 수 있습니다. 고정이 잘 작동하지 않으면 아바타 설정 &gt; 다른 도구와 트래킹 고정 통합도 확인하세요.</li>
+<li>촬영 모드의 이동·회전과 바닥 높이는 포즈 미선택 시의 기본·자체 모션도 보정합니다. VRChat 시점과 기본 모션 교체 후 동작은 실제 클라이언트에서 확인하세요.</li>
+<li>VRChat 기본 대기 흔들림 끄기는 기본 대기 동작이 대상이며 다른 원인의 흔들림까지 모두 멈추지는 않습니다.</li>
+</ul>
+<p>문제 제보 시 상품과 Unisaki Posing System의 버전, Unity·VRChat SDK·Modular Avatar·NDMF의 각 버전, 사용 아바타, 재현 절차, Console 오류를 함께 보내 주세요.</p>
+<p><a href="https://help.unisakistudio.jp/">https://help.unisakistudio.jp/</a></p>
+<h2>이용 약관</h2>
+<p>이 상품은 VN3 라이선스로 작성한 이용 약관에 동의한 뒤 이용해 주세요.</p>
+<ul>
+<li><a href="../../../Documents/%E5%8F%AF%E6%84%9B%E3%81%84%E5%BA%A7%E3%82%8A%E3%83%84%E3%83%BC%E3%83%AB%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89.pdf">日本語 · PDF</a></li>
+<li><a href="../../../Documents/KawaiiSettingTermsOfUse%28English%29.pdf">English · PDF</a></li>
+</ul></main>
+</body></html>

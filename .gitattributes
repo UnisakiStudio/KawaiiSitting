@@ -1,0 +1,9 @@
+* text=auto eol=lf
+Packages/jp.unisakistudio.*/** -text
+*.anim -text
+*.meta -text
+*.prefab -text
+*.controller -text
+*.asset -text
+*.pdf binary
+*.png binary

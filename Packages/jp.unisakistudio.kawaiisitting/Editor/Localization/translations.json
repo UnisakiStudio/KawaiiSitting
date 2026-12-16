@@ -1,0 +1,5632 @@
+{
+  "product": "jp.unisakistudio.kawaiisitting",
+  "displayNames": [
+    "[中腰]女の子",
+    "[中腰]男の子",
+    "[寝]寝恰好",
+    "[寝]寝格好",
+    "[座]女の子",
+    "[座]男の子",
+    "あおむけ寝",
+    "あぐら",
+    "うつぶせ寝",
+    "体育座り",
+    "可愛い座り",
+    "可愛い座り[女]",
+    "可愛い座り[男]",
+    "右腕枕",
+    "土下座",
+    "大の字寝",
+    "女の子座り",
+    "姿勢設定",
+    "左腕枕",
+    "正座",
+    "正座お辞儀",
+    "立膝",
+    "膝伸ばし",
+    "膝立ち",
+    "足バッテン",
+    "足組み",
+    "足組み寝",
+    "通常座り"
+  ],
+  "languages": [
+    {
+      "code": "ar",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[كرسي] أنثى"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[كرسي] ذكر"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "وضعيات النوم"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "وضعيات النوم"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[أرض] أنثى"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[أرض] ذكر"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "على الظهر"
+        },
+        {
+          "key": "あぐら",
+          "value": "تربع"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "على البطن"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "لم يُعثر على ترخيص Kawaii Sitting لمستخدم نظام التشغيل هذا. استورد المثبّت من تنزيل الشراء الرسمي إلى مشروع Unity هذا. ثبّت الترخيص مرة لكل مستخدم نظام تشغيل على كل حاسوب."
+        },
+        {
+          "key": "体育座り",
+          "value": "رفع الركبتين"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [أنثى]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [ذكر]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Kawaii Sitting غير مرخص على هذا الحاسوب."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "أُزيل ترخيص Kawaii Sitting."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "إزالة ترخيص Kawaii Sitting؟"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "تثبيت ترخيص Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "إزالة ترخيص Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "حالة ترخيص Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "إعدادات Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "إعدادات Kawaii Sitting (أنثى)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "إعدادات Kawaii Sitting (ذكر)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "إضافة Kawaii Sitting (أنثى)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "إضافة Kawaii Sitting (ذكر)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "وسادة الذراع اليمنى"
+        },
+        {
+          "key": "土下座",
+          "value": "سجود"
+        },
+        {
+          "key": "大の字寝",
+          "value": "نوم بشكل نجمة"
+        },
+        {
+          "key": "女の子座り",
+          "value": "جلوس بشكل W"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "إعدادات الوضعية"
+        },
+        {
+          "key": "左腕枕",
+          "value": "وسادة الذراع اليسرى"
+        },
+        {
+          "key": "正座",
+          "value": "جلوس على الكعبين"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "انحناء على الركبتين"
+        },
+        {
+          "key": "立膝",
+          "value": "رفع ركبة واحدة"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "مد الساقين"
+        },
+        {
+          "key": "膝立ち",
+          "value": "جثو مستقيم"
+        },
+        {
+          "key": "足バッテン",
+          "value": "تقاطع الكاحلين"
+        },
+        {
+          "key": "足組み",
+          "value": "تقاطع الساقين"
+        },
+        {
+          "key": "足組み寝",
+          "value": "نوم بساقين متقاطعتين"
+        },
+        {
+          "key": "通常座り",
+          "value": "جلوس عادي"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(بارتفاع الاستلقاء على الظهر تقريبًا)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(بارتفاع الجلوس على الأرض تقريبًا)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(بارتفاع الجلوس على كرسي تقريبًا)"
+        }
+      ]
+    },
+    {
+      "code": "bn",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[চেয়ার] নারী"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[চেয়ার] পুরুষ"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "ঘুমের ভঙ্গি"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "ঘুমের ভঙ্গি"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[মেঝে] নারী"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[মেঝে] পুরুষ"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "চিত হয়ে"
+        },
+        {
+          "key": "あぐら",
+          "value": "পা মুড়ে বসা"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "উপুড় হয়ে"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "এই OS ব্যবহারকারীর Kawaii Sitting লাইসেন্স পাওয়া যায়নি। অফিশিয়াল ক্রয়ের ডাউনলোডের ইনস্টলার এই Unity প্রজেক্টে আমদানি করুন। প্রতি কম্পিউটারের প্রতিটি OS ব্যবহারকারীর জন্য একবার লাইসেন্স ইনস্টল করুন।"
+        },
+        {
+          "key": "体育座り",
+          "value": "হাঁটু তুলে"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [নারী]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [পুরুষ]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "এই কম্পিউটারে Kawaii Sitting-এর লাইসেন্স নেই।"
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Kawaii Sitting-এর লাইসেন্স সরানো হয়েছে।"
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Kawaii Sitting-এর লাইসেন্স সরাবেন?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Kawaii Sitting লাইসেন্স ইনস্টল করুন"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Kawaii Sitting লাইসেন্স সরান"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Kawaii Sitting লাইসেন্সের অবস্থা"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Kawaii Sitting সেটিংস"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Kawaii Sitting সেটিংস (নারী)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Kawaii Sitting সেটিংস (পুরুষ)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Kawaii Sitting (নারী) যোগ করুন"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Kawaii Sitting (পুরুষ) যোগ করুন"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "ডান হাতের বালিশ"
+        },
+        {
+          "key": "土下座",
+          "value": "সাষ্টাঙ্গ"
+        },
+        {
+          "key": "大の字寝",
+          "value": "হাত-পা ছড়িয়ে"
+        },
+        {
+          "key": "女の子座り",
+          "value": "ডব্লিউ ভঙ্গিতে বসা"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "ভঙ্গির সেটিংস"
+        },
+        {
+          "key": "左腕枕",
+          "value": "বাঁ হাতের বালিশ"
+        },
+        {
+          "key": "正座",
+          "value": "গোড়ালিতে বসা"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "হাঁটু গেড়ে নত হওয়া"
+        },
+        {
+          "key": "立膝",
+          "value": "এক হাঁটু তুলে"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "পা ছড়িয়ে"
+        },
+        {
+          "key": "膝立ち",
+          "value": "হাঁটু গেড়ে সোজা"
+        },
+        {
+          "key": "足バッテン",
+          "value": "গোড়ালি আড়াআড়ি"
+        },
+        {
+          "key": "足組み",
+          "value": "পা আড়াআড়ি"
+        },
+        {
+          "key": "足組み寝",
+          "value": "পায়ের ওপর পা রেখে শোয়া"
+        },
+        {
+          "key": "通常座り",
+          "value": "স্বাভাবিক বসা"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(চিত হয়ে শোয়ার মতো উচ্চতা)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(মেঝেতে বসার মতো উচ্চতা)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(চেয়ারে বসার মতো উচ্চতা)"
+        }
+      ]
+    },
+    {
+      "code": "cs",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Židle] žena"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Židle] muž"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Polohy při spánku"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Polohy při spánku"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Podlaha] žena"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Podlaha] muž"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "Na zádech"
+        },
+        {
+          "key": "あぐら",
+          "value": "Turecký sed"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "Na břiše"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Pro tohoto uživatele OS nebyla nalezena licence Kawaii Sitting. Importujte do projektu Unity instalátor z oficiálního nákupu. Licenci instalujte jednou pro každého uživatele OS na každém počítači."
+        },
+        {
+          "key": "体育座り",
+          "value": "Kolena k hrudi"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [žena]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [muž]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Tento počítač nemá licenci Kawaii Sitting."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Licence Kawaii Sitting byla odstraněna."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Odstranit licenci Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Nainstalovat licenci Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Odstranit licenci Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Stav licence Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Nastavení Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Nastavení Kawaii Sitting (žena)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Nastavení Kawaii Sitting (muž)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Přidat Kawaii Sitting (žena)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Přidat Kawaii Sitting (muž)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "Pravá paže pod hlavou"
+        },
+        {
+          "key": "土下座",
+          "value": "Poklona k zemi"
+        },
+        {
+          "key": "大の字寝",
+          "value": "Hvězdice"
+        },
+        {
+          "key": "女の子座り",
+          "value": "Sed W"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Nastavení póz"
+        },
+        {
+          "key": "左腕枕",
+          "value": "Levá paže pod hlavou"
+        },
+        {
+          "key": "正座",
+          "value": "Sed na patách"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Úklona vkleče"
+        },
+        {
+          "key": "立膝",
+          "value": "Jedno koleno vzhůru"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Nohy vpřed"
+        },
+        {
+          "key": "膝立ち",
+          "value": "Vysoký klek"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Zkřížené kotníky"
+        },
+        {
+          "key": "足組み",
+          "value": "Noha přes nohu"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Vleže, noha přes nohu"
+        },
+        {
+          "key": "通常座り",
+          "value": "Běžný sed"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(Zhruba ve výšce při ležení na zádech)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(Zhruba ve výšce při sezení na zemi)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(Zhruba ve výšce při sezení na židli)"
+        }
+      ]
+    },
+    {
+      "code": "da",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Stol] kvinde"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Stol] mand"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Sovestillinger"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Sovestillinger"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Gulv] kvinde"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Gulv] mand"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "På ryggen"
+        },
+        {
+          "key": "あぐら",
+          "value": "Skrædderstilling"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "På maven"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Ingen Kawaii Sitting-licens blev fundet til denne systembruger. Importér installationspakken fra din officielle købsdownload til Unity-projektet. Installér licensen én gang pr. systembruger og computer."
+        },
+        {
+          "key": "体育座り",
+          "value": "Knæ op"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [kvinde]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [mand]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Kawaii Sitting mangler licens på computeren."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Licensen til Kawaii Sitting blev fjernet."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Fjern licensen til Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Installér Kawaii Sitting-licens"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Fjern Kawaii Sitting-licens"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Kawaii Sitting-licensstatus"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Kawaii Sitting-indstillinger"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Kawaii Sitting-indstillinger (kvinde)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Kawaii Sitting-indstillinger (mand)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Tilføj Kawaii Sitting (kvinde)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Tilføj Kawaii Sitting (mand)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "Armpude H"
+        },
+        {
+          "key": "土下座",
+          "value": "Næsegrus"
+        },
+        {
+          "key": "大の字寝",
+          "value": "Søstjerne"
+        },
+        {
+          "key": "女の子座り",
+          "value": "W-sæde"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Indstil positurer"
+        },
+        {
+          "key": "左腕枕",
+          "value": "Armpude V"
+        },
+        {
+          "key": "正座",
+          "value": "Sidde på hælene"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Buk på knæ"
+        },
+        {
+          "key": "立膝",
+          "value": "Ét knæ op"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Ben strakt ud"
+        },
+        {
+          "key": "膝立ち",
+          "value": "Stå på knæ"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Krydsede ankler"
+        },
+        {
+          "key": "足組み",
+          "value": "Ben over kors"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Ligge med krydsede ben"
+        },
+        {
+          "key": "通常座り",
+          "value": "Almindelig siddestilling"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(Omtrent som når du ligger på ryggen)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(Omtrent som når du sidder på gulvet)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(Omtrent som når du sidder på en stol)"
+        }
+      ]
+    },
+    {
+      "code": "de",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Stuhl] Frau"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Stuhl] Mann"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Schlafposen"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Schlafposen"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Boden] Frau"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Boden] Mann"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "Rückenlage"
+        },
+        {
+          "key": "あぐら",
+          "value": "Schneidersitz"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "Bauchlage"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Für diesen Betriebssystembenutzer wurde keine Kawaii Sitting-Lizenz gefunden. Importiere das Installationspaket aus deinem offiziellen Kaufdownload in dieses Unity-Projekt. Installiere die Lizenz einmal pro Betriebssystembenutzer und Computer."
+        },
+        {
+          "key": "体育座り",
+          "value": "Knie angezogen"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [Frau]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [Mann]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Kawaii Sitting ist auf diesem Computer nicht lizenziert."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Die Lizenz für Kawaii Sitting wurde entfernt."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Lizenz für Kawaii Sitting entfernen?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Kawaii Sitting-Lizenz installieren"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Kawaii Sitting-Lizenz entfernen"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Kawaii Sitting-Lizenzstatus"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Kawaii Sitting-Einstellungen"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Kawaii Sitting-Einstellungen (Frau)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Kawaii Sitting-Einstellungen (Mann)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Kawaii Sitting (weiblich) hinzufügen"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Kawaii Sitting (männlich) hinzufügen"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "Armkissen R"
+        },
+        {
+          "key": "土下座",
+          "value": "Niederwerfung"
+        },
+        {
+          "key": "大の字寝",
+          "value": "Seestern"
+        },
+        {
+          "key": "女の子座り",
+          "value": "W-Sitz"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Poseneinstellungen"
+        },
+        {
+          "key": "左腕枕",
+          "value": "Armkissen L"
+        },
+        {
+          "key": "正座",
+          "value": "Fersensitz"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Kniende Verbeugung"
+        },
+        {
+          "key": "立膝",
+          "value": "Ein Knie hoch"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Beine ausgestreckt"
+        },
+        {
+          "key": "膝立ち",
+          "value": "Aufrecht knien"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Knöchel gekreuzt"
+        },
+        {
+          "key": "足組み",
+          "value": "Beine überschlagen"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Liegen, Beine gekreuzt"
+        },
+        {
+          "key": "通常座り",
+          "value": "Einfach sitzen"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(Etwa so hoch wie in Rückenlage)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(Etwa so hoch wie beim Sitzen auf dem Boden)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(Etwa so hoch wie beim Sitzen auf einem Stuhl)"
+        }
+      ]
+    },
+    {
+      "code": "en",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Chair] Female"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Chair] Male"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Sleeping Poses"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Sleeping Poses"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Floor] Female"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Floor] Male"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "Supine"
+        },
+        {
+          "key": "あぐら",
+          "value": "Cross-legged"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "Prone"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "No Kawaii Sitting license was found for this OS user. Import the installer from your official purchase download into this Unity project. Install the license once for each OS user on each computer."
+        },
+        {
+          "key": "体育座り",
+          "value": "Knees Up"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [Female]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [Male]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Kawaii Sitting is not licensed on this computer."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "The license for Kawaii Sitting was removed."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Remove the license for Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Install Kawaii Sitting license"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Remove Kawaii Sitting license"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Kawaii Sitting license status"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Kawaii Sitting Settings"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Kawaii Sitting Settings (Female)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Kawaii Sitting Settings (Male)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Add Kawaii Sitting (Female)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Add Kawaii Sitting (Male)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "Arm Pillow R"
+        },
+        {
+          "key": "土下座",
+          "value": "Prostration"
+        },
+        {
+          "key": "大の字寝",
+          "value": "Starfish Sleep"
+        },
+        {
+          "key": "女の子座り",
+          "value": "W-sit"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Pose Settings"
+        },
+        {
+          "key": "左腕枕",
+          "value": "Arm Pillow L"
+        },
+        {
+          "key": "正座",
+          "value": "Seiza"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Kneeling Bow"
+        },
+        {
+          "key": "立膝",
+          "value": "One Knee Up"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Legs Out"
+        },
+        {
+          "key": "膝立ち",
+          "value": "Tall Kneel"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Ankles Crossed"
+        },
+        {
+          "key": "足組み",
+          "value": "Legs Crossed"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Legs Crossed in Bed"
+        },
+        {
+          "key": "通常座り",
+          "value": "Basic Sit"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(Lying on your back)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(Sitting on the floor)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(Sitting on a chair)"
+        }
+      ]
+    },
+    {
+      "code": "es",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Silla] Mujer"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Silla] Hombre"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Posturas para dormir"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Posturas para dormir"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Suelo] Mujer"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Suelo] Hombre"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "Boca arriba"
+        },
+        {
+          "key": "あぐら",
+          "value": "Piernas cruzadas"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "Boca abajo"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "No se encontró una licencia Kawaii Sitting para este usuario del sistema. Importa en este proyecto Unity el instalador de la descarga oficial de tu compra. Instala la licencia una vez por usuario del sistema y por ordenador."
+        },
+        {
+          "key": "体育座り",
+          "value": "Rodillas arriba"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [Mujer]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [Hombre]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Kawaii Sitting no tiene licencia en este ordenador."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Se eliminó la licencia Kawaii Sitting."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "¿Eliminar la licencia Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Instalar licencia Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Eliminar licencia Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Estado de licencia Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Ajustes de Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Ajustes de Kawaii Sitting (Mujer)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Ajustes de Kawaii Sitting (Hombre)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Añadir Kawaii Sitting (mujer)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Añadir Kawaii Sitting (hombre)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "Almohada de brazo D"
+        },
+        {
+          "key": "土下座",
+          "value": "Postración"
+        },
+        {
+          "key": "大の字寝",
+          "value": "En estrella"
+        },
+        {
+          "key": "女の子座り",
+          "value": "Sentado en W"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Ajustes de poses"
+        },
+        {
+          "key": "左腕枕",
+          "value": "Almohada de brazo I"
+        },
+        {
+          "key": "正座",
+          "value": "Sobre los talones"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Reverencia de rodillas"
+        },
+        {
+          "key": "立膝",
+          "value": "Una rodilla arriba"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Piernas extendidas"
+        },
+        {
+          "key": "膝立ち",
+          "value": "De rodillas"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Tobillos cruzados"
+        },
+        {
+          "key": "足組み",
+          "value": "Cruce de piernas"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Tumbado, piernas cruzadas"
+        },
+        {
+          "key": "通常座り",
+          "value": "Sentado normal"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(A la altura de alguien tumbado boca arriba)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(A la altura de alguien sentado en el suelo)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(A la altura de alguien sentado en una silla)"
+        }
+      ]
+    },
+    {
+      "code": "fi",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Tuoli] nainen"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Tuoli] mies"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Nukkuma-asennot"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Nukkuma-asennot"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Lattia] nainen"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Lattia] mies"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "Selällään"
+        },
+        {
+          "key": "あぐら",
+          "value": "Risti-istunta"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "Vatsallaan"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Tälle käyttöjärjestelmän käyttäjälle ei löytynyt Kawaii Sitting -lisenssiä. Tuo virallisesta ostoslatauksestasi saatu asennuspaketti tähän Unity-projektiin. Asenna lisenssi kerran kutakin käyttöjärjestelmän käyttäjää ja tietokonetta kohti."
+        },
+        {
+          "key": "体育座り",
+          "value": "Polvet ylös"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [nainen]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [mies]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Tällä tietokoneella ei ole Kawaii Sitting -lisenssiä."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Kawaii Sitting -lisenssi poistettiin."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Poistetaanko Kawaii Sitting -lisenssi?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Asenna Kawaii Sitting -lisenssi"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Poista Kawaii Sitting -lisenssi"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Kawaii Sitting -lisenssin tila"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Kawaii Sitting -asetukset"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Kawaii Sitting -asetukset (nainen)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Kawaii Sitting -asetukset (mies)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Lisää Kawaii Sitting (nainen)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Lisää Kawaii Sitting (mies)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "Käsivarsityyny O"
+        },
+        {
+          "key": "土下座",
+          "value": "Kumarrus maahan"
+        },
+        {
+          "key": "大の字寝",
+          "value": "Meritähti"
+        },
+        {
+          "key": "女の子座り",
+          "value": "W-istunta"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Asentoasetukset"
+        },
+        {
+          "key": "左腕枕",
+          "value": "Käsivarsityyny V"
+        },
+        {
+          "key": "正座",
+          "value": "Kantapäillä istuen"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Kumarrus polvillaan"
+        },
+        {
+          "key": "立膝",
+          "value": "Yksi polvi ylös"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Jalat ojossa"
+        },
+        {
+          "key": "膝立ち",
+          "value": "Polviseisonta"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Nilkat ristissä"
+        },
+        {
+          "key": "足組み",
+          "value": "Jalat ristissä"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Maate jalat ristissä"
+        },
+        {
+          "key": "通常座り",
+          "value": "Tavallinen istunta"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(Suunnilleen samalla korkeudella kuin selällään maatessa)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(Suunnilleen samalla korkeudella kuin lattialla istuessa)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(Suunnilleen samalla korkeudella kuin tuolilla istuessa)"
+        }
+      ]
+    },
+    {
+      "code": "fr",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Chaise] Femme"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Chaise] Homme"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Sommeil"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Sommeil"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Sol] Femme"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Sol] Homme"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "Sur le dos"
+        },
+        {
+          "key": "あぐら",
+          "value": "En tailleur"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "Sur le ventre"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Aucune licence Kawaii Sitting trouvée pour cet utilisateur du système. Importez dans ce projet Unity l'installateur issu de votre téléchargement d'achat officiel. Installez la licence une fois par utilisateur du système et par ordinateur."
+        },
+        {
+          "key": "体育座り",
+          "value": "Genoux serrés"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [Femme]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [Homme]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Cet ordinateur ne possède pas de licence Kawaii Sitting."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "La licence Kawaii Sitting a été retirée."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Retirer la licence Kawaii Sitting ?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Installer la licence Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Retirer la licence Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "État de la licence Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Réglages de Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Réglages de Kawaii Sitting (Femme)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Réglages de Kawaii Sitting (Homme)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Ajouter Kawaii Sitting (femme)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Ajouter Kawaii Sitting (homme)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "Oreiller bras D"
+        },
+        {
+          "key": "土下座",
+          "value": "Prosternation"
+        },
+        {
+          "key": "大の字寝",
+          "value": "En étoile"
+        },
+        {
+          "key": "女の子座り",
+          "value": "Assise en W"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Réglages des poses"
+        },
+        {
+          "key": "左腕枕",
+          "value": "Oreiller bras G"
+        },
+        {
+          "key": "正座",
+          "value": "Assise sur les talons"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Salut à genoux"
+        },
+        {
+          "key": "立膝",
+          "value": "Un genou levé"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Jambes tendues"
+        },
+        {
+          "key": "膝立ち",
+          "value": "À genoux, buste droit"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Chevilles croisées"
+        },
+        {
+          "key": "足組み",
+          "value": "Jambes croisées"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Allongé, jambes croisées"
+        },
+        {
+          "key": "通常座り",
+          "value": "Assise simple"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(À la hauteur d’une personne allongée sur le dos)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(À la hauteur d’une personne assise par terre)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(À la hauteur d’une personne assise sur une chaise)"
+        }
+      ]
+    },
+    {
+      "code": "he",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[כיסא] אישה"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[כיסא] גבר"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "תנוחות שינה"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "תנוחות שינה"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[רצפה] אישה"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[רצפה] גבר"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "על הגב"
+        },
+        {
+          "key": "あぐら",
+          "value": "ישיבה מזרחית"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "על הבטן"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "לא נמצא רישיון Kawaii Sitting למשתמש מערכת ההפעלה הזה. ייבאו לפרויקט Unity את ההתקנה מההורדה הרשמית של הרכישה שלכם. התקינו את הרישיון פעם אחת לכל משתמש מערכת הפעלה ולכל מחשב."
+        },
+        {
+          "key": "体育座り",
+          "value": "ברכיים למעלה"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [אישה]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [גבר]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "למחשב הזה אין רישיון Kawaii Sitting."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "רישיון Kawaii Sitting הוסר."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "להסיר את רישיון Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "התקנת רישיון Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "הסרת רישיון Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "מצב רישיון Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "הגדרות Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "הגדרות Kawaii Sitting (אישה)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "הגדרות Kawaii Sitting (גבר)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "הוספת Kawaii Sitting (אישה)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "הוספת Kawaii Sitting (גבר)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "כרית זרוע ימין"
+        },
+        {
+          "key": "土下座",
+          "value": "השתטחות"
+        },
+        {
+          "key": "大の字寝",
+          "value": "שכיבה בצורת כוכב"
+        },
+        {
+          "key": "女の子座り",
+          "value": "ישיבת W"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "הגדרות תנוחה"
+        },
+        {
+          "key": "左腕枕",
+          "value": "כרית זרוע שמאל"
+        },
+        {
+          "key": "正座",
+          "value": "ישיבה על העקבים"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "קידה על הברכיים"
+        },
+        {
+          "key": "立膝",
+          "value": "ברך אחת למעלה"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "רגליים ישרות"
+        },
+        {
+          "key": "膝立ち",
+          "value": "עמידה על הברכיים"
+        },
+        {
+          "key": "足バッテン",
+          "value": "קרסוליים משוכלים"
+        },
+        {
+          "key": "足組み",
+          "value": "רגליים משוכלות"
+        },
+        {
+          "key": "足組み寝",
+          "value": "שכיבה ברגליים משוכלות"
+        },
+        {
+          "key": "通常座り",
+          "value": "ישיבה רגילה"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(בערך בגובה של שכיבה על הגב)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(בערך בגובה של ישיבה על הרצפה)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(בערך בגובה של ישיבה על כיסא)"
+        }
+      ]
+    },
+    {
+      "code": "hi",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[कुर्सी] महिला"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[कुर्सी] पुरुष"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "सोने की मुद्राएँ"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "सोने की मुद्राएँ"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[फ़र्श] महिला"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[फ़र्श] पुरुष"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "पीठ के बल"
+        },
+        {
+          "key": "あぐら",
+          "value": "पालथी"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "पेट के बल"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "इस OS उपयोगकर्ता के लिए Kawaii Sitting लाइसेंस नहीं मिला। अपनी आधिकारिक खरीद के डाउनलोड वाला इंस्टॉलर इस Unity प्रोजेक्ट में आयात करें। हर कंप्यूटर के हर OS उपयोगकर्ता के लिए एक बार लाइसेंस स्थापित करें।"
+        },
+        {
+          "key": "体育座り",
+          "value": "घुटने पकड़कर"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [महिला]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [पुरुष]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "इस कंप्यूटर पर Kawaii Sitting का लाइसेंस नहीं है।"
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Kawaii Sitting का लाइसेंस हटा दिया।"
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Kawaii Sitting का लाइसेंस हटाएँ?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Kawaii Sitting लाइसेंस स्थापित करें"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Kawaii Sitting लाइसेंस हटाएँ"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Kawaii Sitting लाइसेंस की स्थिति"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Kawaii Sitting सेटिंग"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Kawaii Sitting सेटिंग (महिला)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Kawaii Sitting सेटिंग (पुरुष)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Kawaii Sitting (महिला) जोड़ें"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Kawaii Sitting (पुरुष) जोड़ें"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "दाईं बाँह तकिया"
+        },
+        {
+          "key": "土下座",
+          "value": "साष्टांग"
+        },
+        {
+          "key": "大の字寝",
+          "value": "हाथ-पैर फैलाकर"
+        },
+        {
+          "key": "女の子座り",
+          "value": "W बैठक"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "मुद्रा सेटिंग"
+        },
+        {
+          "key": "左腕枕",
+          "value": "बाईं बाँह तकिया"
+        },
+        {
+          "key": "正座",
+          "value": "एड़ियों पर बैठना"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "घुटनों पर झुकना"
+        },
+        {
+          "key": "立膝",
+          "value": "एक घुटना ऊपर"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "पैर फैलाना"
+        },
+        {
+          "key": "膝立ち",
+          "value": "घुटनों पर सीधे"
+        },
+        {
+          "key": "足バッテン",
+          "value": "टखने क्रॉस करके"
+        },
+        {
+          "key": "足組み",
+          "value": "पैर पर पैर"
+        },
+        {
+          "key": "足組み寝",
+          "value": "पैर पर पैर रखकर लेटना"
+        },
+        {
+          "key": "通常座り",
+          "value": "सामान्य बैठक"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(पीठ के बल लेटने जितनी ऊँचाई)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(फ़र्श पर बैठने जितनी ऊँचाई)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(कुर्सी पर बैठने जितनी ऊँचाई)"
+        }
+      ]
+    },
+    {
+      "code": "id",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Kursi] Wanita"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Kursi] Pria"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Pose Tidur"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Pose Tidur"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Lantai] Wanita"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Lantai] Pria"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "Telentang"
+        },
+        {
+          "key": "あぐら",
+          "value": "Bersila"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "Tengkurap"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Tidak ditemukan lisensi Kawaii Sitting untuk pengguna OS ini. Impor penginstal dari unduhan pembelian resmi ke proyek Unity ini. Pasang lisensi sekali untuk setiap pengguna OS pada setiap komputer."
+        },
+        {
+          "key": "体育座り",
+          "value": "Lutut ke Dada"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [Wanita]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [Pria]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Komputer ini tidak memiliki lisensi Kawaii Sitting."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Lisensi Kawaii Sitting dihapus."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Hapus lisensi Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Pasang lisensi Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Hapus lisensi Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Status lisensi Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Pengaturan Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Pengaturan Kawaii Sitting (Wanita)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Pengaturan Kawaii Sitting (Pria)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Tambahkan Kawaii Sitting (Wanita)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Tambahkan Kawaii Sitting (Pria)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "Bantal Lengan Kanan"
+        },
+        {
+          "key": "土下座",
+          "value": "Bersujud"
+        },
+        {
+          "key": "大の字寝",
+          "value": "Tidur Merentang"
+        },
+        {
+          "key": "女の子座り",
+          "value": "Duduk W"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Pengaturan Pose"
+        },
+        {
+          "key": "左腕枕",
+          "value": "Bantal Lengan Kiri"
+        },
+        {
+          "key": "正座",
+          "value": "Duduk di Atas Tumit"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Membungkuk Berlutut"
+        },
+        {
+          "key": "立膝",
+          "value": "Satu Lutut Naik"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Kaki Lurus"
+        },
+        {
+          "key": "膝立ち",
+          "value": "Berlutut Tegak"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Pergelangan Kaki Silang"
+        },
+        {
+          "key": "足組み",
+          "value": "Kaki Menyilang"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Tidur Kaki Menyilang"
+        },
+        {
+          "key": "通常座り",
+          "value": "Duduk Biasa"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(Kira-kira setinggi saat berbaring telentang)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(Kira-kira setinggi saat duduk di lantai)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(Kira-kira setinggi saat duduk di kursi)"
+        }
+      ]
+    },
+    {
+      "code": "it",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Sedia] Donna"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Sedia] Uomo"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Pose per dormire"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Pose per dormire"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[A terra] Donna"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[A terra] Uomo"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "Supino"
+        },
+        {
+          "key": "あぐら",
+          "value": "A gambe incrociate"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "Prono"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Nessuna licenza Kawaii Sitting trovata per questo utente del sistema. Importa in questo progetto Unity l'installer dal download ufficiale del tuo acquisto. Installa la licenza una volta per utente del sistema e per computer."
+        },
+        {
+          "key": "体育座り",
+          "value": "Ginocchia al petto"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [Donna]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [Uomo]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Kawaii Sitting non dispone di licenza su questo computer."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "La licenza Kawaii Sitting è stata rimossa."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Rimuovere la licenza Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Installa licenza Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Rimuovi licenza Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Stato licenza Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Impostazioni Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Impostazioni Kawaii Sitting (Donna)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Impostazioni Kawaii Sitting (Uomo)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Aggiungi Kawaii Sitting (donna)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Aggiungi Kawaii Sitting (uomo)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "Cuscino braccio D"
+        },
+        {
+          "key": "土下座",
+          "value": "Prostrazione"
+        },
+        {
+          "key": "大の字寝",
+          "value": "A stella"
+        },
+        {
+          "key": "女の子座り",
+          "value": "Seduta a W"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Impostazioni pose"
+        },
+        {
+          "key": "左腕枕",
+          "value": "Cuscino braccio S"
+        },
+        {
+          "key": "正座",
+          "value": "Seduta sui talloni"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Inchino in ginocchio"
+        },
+        {
+          "key": "立膝",
+          "value": "Un ginocchio alzato"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Gambe distese"
+        },
+        {
+          "key": "膝立ち",
+          "value": "In ginocchio"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Caviglie incrociate"
+        },
+        {
+          "key": "足組み",
+          "value": "Gambe accavallate"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Distesi a gambe incrociate"
+        },
+        {
+          "key": "通常座り",
+          "value": "Seduta semplice"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(All’altezza di chi è sdraiato sulla schiena)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(All’altezza di chi è seduto a terra)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(All’altezza di chi è seduto su una sedia)"
+        }
+      ]
+    },
+    {
+      "code": "ko",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[의자] 여성"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[의자] 남성"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "잠자는 자세"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "잠자는 자세"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[바닥] 여성"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[바닥] 남성"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "바로 눕기"
+        },
+        {
+          "key": "あぐら",
+          "value": "책상다리"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "엎드려 눕기"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "이 OS 사용자에 대한 Kawaii Sitting 라이선스를 찾지 못했습니다. 공식 구매 다운로드의 설치 파일을 이 Unity 프로젝트에 가져와 주세요. 컴퓨터마다 OS 사용자별로 한 번씩 라이선스를 설치해야 합니다."
+        },
+        {
+          "key": "体育座り",
+          "value": "무릎 안고 앉기"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting[여성]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting[남성]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "이 컴퓨터에 Kawaii Sitting 라이선스가 없습니다."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Kawaii Sitting 라이선스를 제거했습니다."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Kawaii Sitting 라이선스를 제거할까요?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Kawaii Sitting 라이선스 설치"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Kawaii Sitting 라이선스 제거"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Kawaii Sitting 라이선스 상태"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Kawaii Sitting 설정"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Kawaii Sitting 설정(여성)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Kawaii Sitting 설정(남성)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Kawaii Sitting 추가(여성)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Kawaii Sitting 추가(남성)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "오른팔 베개"
+        },
+        {
+          "key": "土下座",
+          "value": "오체투지"
+        },
+        {
+          "key": "大の字寝",
+          "value": "팔다리 펴고 자기"
+        },
+        {
+          "key": "女の子座り",
+          "value": "W자 앉기"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "자세 설정"
+        },
+        {
+          "key": "左腕枕",
+          "value": "왼팔 베개"
+        },
+        {
+          "key": "正座",
+          "value": "정좌"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "정좌하고 인사"
+        },
+        {
+          "key": "立膝",
+          "value": "한쪽 무릎 세우기"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "다리 뻗기"
+        },
+        {
+          "key": "膝立ち",
+          "value": "무릎으로 서기"
+        },
+        {
+          "key": "足バッテン",
+          "value": "발목 교차"
+        },
+        {
+          "key": "足組み",
+          "value": "다리 꼬기"
+        },
+        {
+          "key": "足組み寝",
+          "value": "다리 꼬고 눕기"
+        },
+        {
+          "key": "通常座り",
+          "value": "기본 앉기"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(등을 대고 누웠을 때 정도의 높이)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(바닥에 앉았을 때 정도의 높이)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(의자에 앉았을 때 정도의 높이)"
+        }
+      ]
+    },
+    {
+      "code": "nb",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Stol] kvinne"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Stol] mann"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Sovestillinger"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Sovestillinger"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Gulv] kvinne"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Gulv] mann"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "På ryggen"
+        },
+        {
+          "key": "あぐら",
+          "value": "Skredderstilling"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "På magen"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Ingen Kawaii Sitting-lisens ble funnet for denne OS-brukeren. Importer installasjonsfilen fra den offisielle kjøpsnedlastingen til dette Unity-prosjektet. Installer lisensen én gang per OS-bruker på hver datamaskin."
+        },
+        {
+          "key": "体育座り",
+          "value": "Knærne opp"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [kvinne]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [mann]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Kawaii Sitting har ingen lisens på denne datamaskinen."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Lisensen for Kawaii Sitting ble fjernet."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Fjerne lisensen for Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Installer Kawaii Sitting-lisens"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Fjern Kawaii Sitting-lisens"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Lisensstatus for Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Innstillinger for Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Innstillinger for Kawaii Sitting (kvinne)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Innstillinger for Kawaii Sitting (mann)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Legg til Kawaii Sitting (kvinnelig)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Legg til Kawaii Sitting (mannlig)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "Armpute H"
+        },
+        {
+          "key": "土下座",
+          "value": "Kaster seg ned"
+        },
+        {
+          "key": "大の字寝",
+          "value": "Sjøstjerne"
+        },
+        {
+          "key": "女の子座り",
+          "value": "W-sitting"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Positurinnstillinger"
+        },
+        {
+          "key": "左腕枕",
+          "value": "Armpute V"
+        },
+        {
+          "key": "正座",
+          "value": "Sitte på hælene"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Bukke på kne"
+        },
+        {
+          "key": "立膝",
+          "value": "Ett kne opp"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Bena ut"
+        },
+        {
+          "key": "膝立ち",
+          "value": "Stå på knærne"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Kryssede ankler"
+        },
+        {
+          "key": "足組み",
+          "value": "Kryssede ben"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Ligge med bena i kors"
+        },
+        {
+          "key": "通常座り",
+          "value": "Vanlig sittestilling"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(Omtrent som når du ligger på ryggen)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(Omtrent som når du sitter på gulvet)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(Omtrent som når du sitter på en stol)"
+        }
+      ]
+    },
+    {
+      "code": "nl",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Stoel] Vrouw"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Stoel] Man"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Slaaphoudingen"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Slaaphoudingen"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Vloer] Vrouw"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Vloer] Man"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "Op de rug"
+        },
+        {
+          "key": "あぐら",
+          "value": "Kleermakerszit"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "Op de buik"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Geen Kawaii Sitting-licentie gevonden voor deze systeemgebruiker. Importeer het installatiepakket uit je officiële aankoopdownload in dit Unity-project. Installeer de licentie eenmaal per systeemgebruiker en computer."
+        },
+        {
+          "key": "体育座り",
+          "value": "Knieën omhoog"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [Vrouw]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [Man]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Kawaii Sitting heeft geen licentie op deze computer."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "De licentie voor Kawaii Sitting is verwijderd."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "De licentie voor Kawaii Sitting verwijderen?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Kawaii Sitting-licentie installeren"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Kawaii Sitting-licentie verwijderen"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Kawaii Sitting-licentiestatus"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Kawaii Sitting-instellingen"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Kawaii Sitting-instellingen (Vrouw)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Kawaii Sitting-instellingen (Man)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Kawaii Sitting (vrouw) toevoegen"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Kawaii Sitting (man) toevoegen"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "Armkussen R"
+        },
+        {
+          "key": "土下座",
+          "value": "Ter aarde"
+        },
+        {
+          "key": "大の字寝",
+          "value": "Zeester"
+        },
+        {
+          "key": "女の子座り",
+          "value": "W-zit"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Pose-instellingen"
+        },
+        {
+          "key": "左腕枕",
+          "value": "Armkussen L"
+        },
+        {
+          "key": "正座",
+          "value": "Op de hielen zitten"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Knielend buigen"
+        },
+        {
+          "key": "立膝",
+          "value": "Eén knie omhoog"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Benen gestrekt"
+        },
+        {
+          "key": "膝立ち",
+          "value": "Rechtop knielen"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Enkels gekruist"
+        },
+        {
+          "key": "足組み",
+          "value": "Benen gekruist"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Liggen, benen gekruist"
+        },
+        {
+          "key": "通常座り",
+          "value": "Gewoon zitten"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(Ongeveer zo hoog als liggend op de rug)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(Ongeveer zo hoog als zittend op de vloer)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(Ongeveer zo hoog als zittend op een stoel)"
+        }
+      ]
+    },
+    {
+      "code": "pl",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Krzesło] kobieta"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Krzesło] mężczyzna"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Pozy do snu"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Pozy do snu"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Podłoga] kobieta"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Podłoga] mężczyzna"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "Na plecach"
+        },
+        {
+          "key": "あぐら",
+          "value": "Po turecku"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "Na brzuchu"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Nie znaleziono licencji Kawaii Sitting dla tego użytkownika systemu. Zaimportuj do projektu Unity instalator z oficjalnego zakupu. Licencję instaluje się raz dla każdego użytkownika systemu na każdym komputerze."
+        },
+        {
+          "key": "体育座り",
+          "value": "Kolana do piersi"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [kobieta]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [mężczyzna]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Kawaii Sitting nie ma licencji na tym komputerze."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Licencja Kawaii Sitting została usunięta."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Usunąć licencję Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Zainstaluj licencję Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Usuń licencję Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Stan licencji Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Ustawienia Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Ustawienia Kawaii Sitting (kobieta)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Ustawienia Kawaii Sitting (mężczyzna)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Dodaj Kawaii Sitting (żeński)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Dodaj Kawaii Sitting (męski)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "Poduszka z prawej ręki"
+        },
+        {
+          "key": "土下座",
+          "value": "Pokłon do ziemi"
+        },
+        {
+          "key": "大の字寝",
+          "value": "Na rozgwiazdę"
+        },
+        {
+          "key": "女の子座り",
+          "value": "Siad W"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Ustawienia póz"
+        },
+        {
+          "key": "左腕枕",
+          "value": "Poduszka z lewej ręki"
+        },
+        {
+          "key": "正座",
+          "value": "Siad na piętach"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Ukłon w klęku"
+        },
+        {
+          "key": "立膝",
+          "value": "Jedno kolano w górę"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Nogi w przód"
+        },
+        {
+          "key": "膝立ち",
+          "value": "Klęk prosty"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Skrzyżowane kostki"
+        },
+        {
+          "key": "足組み",
+          "value": "Noga na nogę"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Leżąc, noga na nogę"
+        },
+        {
+          "key": "通常座り",
+          "value": "Zwykły siad"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(Na wysokości osoby leżącej na plecach)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(Na wysokości osoby siedzącej na podłodze)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(Na wysokości osoby siedzącej na krześle)"
+        }
+      ]
+    },
+    {
+      "code": "pt",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Cadeira] Feminino"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Cadeira] Masculino"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Poses para dormir"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Poses para dormir"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Chão] Feminino"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Chão] Masculino"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "De costas"
+        },
+        {
+          "key": "あぐら",
+          "value": "Pernas cruzadas"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "De bruços"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Nenhuma licença Kawaii Sitting foi encontrada para este utilizador do sistema. Importe neste projeto Unity o instalador do download oficial da sua compra. Instale a licença uma vez por utilizador do sistema e por computador."
+        },
+        {
+          "key": "体育座り",
+          "value": "Joelhos ao alto"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [Feminino]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [Masculino]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Kawaii Sitting não tem licença neste computador."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "A licença Kawaii Sitting foi removida."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Remover a licença Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Instalar licença Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Remover licença Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Estado da licença Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Configurações de Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Configurações de Kawaii Sitting (Feminino)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Configurações de Kawaii Sitting (Masculino)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Adicionar Kawaii Sitting (feminino)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Adicionar Kawaii Sitting (masculino)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "Braço como travesseiro D"
+        },
+        {
+          "key": "土下座",
+          "value": "Prostração"
+        },
+        {
+          "key": "大の字寝",
+          "value": "Em estrela"
+        },
+        {
+          "key": "女の子座り",
+          "value": "Sentado em W"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Definições de poses"
+        },
+        {
+          "key": "左腕枕",
+          "value": "Braço como travesseiro E"
+        },
+        {
+          "key": "正座",
+          "value": "Sobre os calcanhares"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Vénia de joelhos"
+        },
+        {
+          "key": "立膝",
+          "value": "Um joelho levantado"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Pernas esticadas"
+        },
+        {
+          "key": "膝立ち",
+          "value": "De joelhos"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Tornozelos cruzados"
+        },
+        {
+          "key": "足組み",
+          "value": "Cruzar as pernas"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Deitado, pernas cruzadas"
+        },
+        {
+          "key": "通常座り",
+          "value": "Sentado normal"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(À altura de quem está deitado de costas)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(À altura de quem está sentado no chão)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(À altura de quem está sentado numa cadeira)"
+        }
+      ]
+    },
+    {
+      "code": "pt-BR",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Cadeira] Feminino"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Cadeira] Masculino"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Poses para dormir"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Poses para dormir"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Chão] Feminino"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Chão] Masculino"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "De costas"
+        },
+        {
+          "key": "あぐら",
+          "value": "Pernas cruzadas"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "De bruços"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Nenhuma licença Kawaii Sitting foi encontrada para este usuário do sistema. Importe neste projeto Unity o instalador do download oficial da sua compra. Instale a licença uma vez por usuário do sistema e por computador."
+        },
+        {
+          "key": "体育座り",
+          "value": "Joelhos ao alto"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [Feminino]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [Masculino]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Kawaii Sitting não tem licença neste computador."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "A licença Kawaii Sitting foi removida."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Remover a licença Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Instalar licença Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Remover licença Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Estado da licença Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Configurações de Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Configurações de Kawaii Sitting (Feminino)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Configurações de Kawaii Sitting (Masculino)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Adicionar Kawaii Sitting (feminino)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Adicionar Kawaii Sitting (masculino)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "Braço como travesseiro D"
+        },
+        {
+          "key": "土下座",
+          "value": "Prostração"
+        },
+        {
+          "key": "大の字寝",
+          "value": "Em estrela"
+        },
+        {
+          "key": "女の子座り",
+          "value": "Sentado em W"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Configurações de poses"
+        },
+        {
+          "key": "左腕枕",
+          "value": "Braço como travesseiro E"
+        },
+        {
+          "key": "正座",
+          "value": "Sobre os calcanhares"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Reverência de joelhos"
+        },
+        {
+          "key": "立膝",
+          "value": "Um joelho levantado"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Pernas esticadas"
+        },
+        {
+          "key": "膝立ち",
+          "value": "De joelhos"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Tornozelos cruzados"
+        },
+        {
+          "key": "足組み",
+          "value": "Cruzar as pernas"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Deitado, pernas cruzadas"
+        },
+        {
+          "key": "通常座り",
+          "value": "Sentado normal"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(Na altura de quem está deitado de costas)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(Na altura de quem está sentado no chão)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(Na altura de quem está sentado em uma cadeira)"
+        }
+      ]
+    },
+    {
+      "code": "ru",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Стул] женщина"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Стул] мужчина"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Позы для сна"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Позы для сна"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Пол] женщина"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Пол] мужчина"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "На спине"
+        },
+        {
+          "key": "あぐら",
+          "value": "По-турецки"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "На животе"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Для этого пользователя ОС не найдена лицензия Kawaii Sitting. Импортируйте в проект Unity установщик из официальной покупки. Лицензия устанавливается один раз для каждого пользователя ОС на каждом компьютере."
+        },
+        {
+          "key": "体育座り",
+          "value": "Колени к груди"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [женщина]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [мужчина]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "На этом компьютере нет лицензии Kawaii Sitting."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Лицензия Kawaii Sitting удалена."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Удалить лицензию Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Установить лицензию Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Удалить лицензию Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Статус лицензии Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Настройки Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Настройки Kawaii Sitting (женщина)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Настройки Kawaii Sitting (мужчина)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Добавить Kawaii Sitting (жен.)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Добавить Kawaii Sitting (муж.)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "На руке справа"
+        },
+        {
+          "key": "土下座",
+          "value": "Земной поклон"
+        },
+        {
+          "key": "大の字寝",
+          "value": "Сон звёздочкой"
+        },
+        {
+          "key": "女の子座り",
+          "value": "Сидя буквой W"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Настройки поз"
+        },
+        {
+          "key": "左腕枕",
+          "value": "На руке слева"
+        },
+        {
+          "key": "正座",
+          "value": "Сидя на пятках"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Поклон на коленях"
+        },
+        {
+          "key": "立膝",
+          "value": "Одно колено вверх"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Ноги вперёд"
+        },
+        {
+          "key": "膝立ち",
+          "value": "Стоя на коленях"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Щиколотки крестом"
+        },
+        {
+          "key": "足組み",
+          "value": "Нога на ногу"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Лёжа, нога на ногу"
+        },
+        {
+          "key": "通常座り",
+          "value": "Обычная посадка"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(Примерно как в положении лёжа на спине)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(Примерно как при сидении на полу)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(Примерно как при сидении на стуле)"
+        }
+      ]
+    },
+    {
+      "code": "sv",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Stol] kvinna"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Stol] man"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Sovställningar"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Sovställningar"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Golv] kvinna"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Golv] man"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "På rygg"
+        },
+        {
+          "key": "あぐら",
+          "value": "Skräddarsits"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "På mage"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Ingen Kawaii Sitting-licens hittades för den här systemanvändaren. Importera installationspaketet från din officiella köpfil till Unity-projektet. Installera licensen en gång per systemanvändare och dator."
+        },
+        {
+          "key": "体育座り",
+          "value": "Knän upp"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [kvinna]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [man]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Kawaii Sitting saknar licens på datorn."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Licensen för Kawaii Sitting har tagits bort."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Ta bort licensen för Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Installera Kawaii Sitting-licens"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Ta bort Kawaii Sitting-licens"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Kawaii Sitting-licensstatus"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Kawaii Sitting-inställningar"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Kawaii Sitting-inställningar (kvinna)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Kawaii Sitting-inställningar (man)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Lägg till Kawaii Sitting (kvinna)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Lägg till Kawaii Sitting (man)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "Armkudde H"
+        },
+        {
+          "key": "土下座",
+          "value": "Liggande bugning"
+        },
+        {
+          "key": "大の字寝",
+          "value": "Sjöstjärna"
+        },
+        {
+          "key": "女の子座り",
+          "value": "W-sits"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Posinställningar"
+        },
+        {
+          "key": "左腕枕",
+          "value": "Armkudde V"
+        },
+        {
+          "key": "正座",
+          "value": "Sitta på hälarna"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Buga på knä"
+        },
+        {
+          "key": "立膝",
+          "value": "Ett knä upp"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Ben utsträckta"
+        },
+        {
+          "key": "膝立ち",
+          "value": "Stå på knä"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Korsade anklar"
+        },
+        {
+          "key": "足組み",
+          "value": "Ben i kors"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Ligga med benen i kors"
+        },
+        {
+          "key": "通常座り",
+          "value": "Vanligt sittande"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(Ungefär som när du ligger på rygg)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(Ungefär som när du sitter på golvet)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(Ungefär som när du sitter på en stol)"
+        }
+      ]
+    },
+    {
+      "code": "ta",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[நாற்காலி] பெண்"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[நாற்காலி] ஆண்"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "தூங்கும் நிலைகள்"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "தூங்கும் நிலைகள்"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[தரை] பெண்"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[தரை] ஆண்"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "மல்லாந்து"
+        },
+        {
+          "key": "あぐら",
+          "value": "சம்மணம்"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "குப்புற"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "இந்த OS பயனருக்கான Kawaii Sitting உரிமம் இல்லை. அதிகாரப்பூர்வமாக வாங்கிய பதிவிறக்கத்தில் உள்ள நிறுவியை இந்த Unity திட்டத்தில் இறக்குமதி செய்யவும். ஒவ்வொரு கணினியிலும் ஒவ்வொரு OS பயனருக்கும் ஒருமுறை உரிமம் நிறுவவும்."
+        },
+        {
+          "key": "体育座り",
+          "value": "முழங்கால்கள் மேலே"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [பெண்]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [ஆண்]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "இந்தக் கணினியில் Kawaii Sitting உரிமம் இல்லை."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Kawaii Sitting உரிமம் அகற்றப்பட்டது."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Kawaii Sitting உரிமத்தை அகற்றவா?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Kawaii Sitting உரிமத்தை நிறுவு"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Kawaii Sitting உரிமத்தை அகற்று"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Kawaii Sitting உரிம நிலை"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Kawaii Sitting அமைப்புகள்"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Kawaii Sitting அமைப்புகள் (பெண்)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Kawaii Sitting அமைப்புகள் (ஆண்)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Kawaii Sitting (பெண்) சேர்"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Kawaii Sitting (ஆண்) சேர்"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "வலது கைத் தலையணை"
+        },
+        {
+          "key": "土下座",
+          "value": "நெடுஞ்சாண்கிடை"
+        },
+        {
+          "key": "大の字寝",
+          "value": "கைகால் விரித்தல்"
+        },
+        {
+          "key": "女の子座り",
+          "value": "W அமர்வு"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "போஸ் அமைப்புகள்"
+        },
+        {
+          "key": "左腕枕",
+          "value": "இடது கைத் தலையணை"
+        },
+        {
+          "key": "正座",
+          "value": "குதிகாலில் அமர்வு"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "மண்டியிட்டு வணங்குதல்"
+        },
+        {
+          "key": "立膝",
+          "value": "ஒரு முழங்கால் மேலே"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "கால்கள் நீட்டி"
+        },
+        {
+          "key": "膝立ち",
+          "value": "நிமிர்ந்து மண்டியிடல்"
+        },
+        {
+          "key": "足バッテン",
+          "value": "கணுக்கால்கள் குறுக்காக"
+        },
+        {
+          "key": "足組み",
+          "value": "கால்கள் குறுக்கிட்டு"
+        },
+        {
+          "key": "足組み寝",
+          "value": "கால்களைக் குறுக்கிப் படுத்தல்"
+        },
+        {
+          "key": "通常座り",
+          "value": "இயல்பான அமர்வு"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(மல்லாந்து படுக்கும் உயரம்)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(தரையில் அமரும் உயரம்)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(நாற்காலியில் அமரும் உயரம்)"
+        }
+      ]
+    },
+    {
+      "code": "te",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[కుర్చీ] స్త్రీ"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[కుర్చీ] పురుష"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "నిద్ర భంగిమలు"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "నిద్ర భంగిమలు"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[నేల] స్త్రీ"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[నేల] పురుష"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "వెల్లకిలా"
+        },
+        {
+          "key": "あぐら",
+          "value": "కాళ్లు ముడుచుకుని"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "బోర్లా"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "ఈ OS వినియోగదారుకు Kawaii Sitting లైసెన్స్ లేదు. అధికారికంగా కొనుగోలు చేసిన డౌన్‌లోడ్‌లోని ఇన్‌స్టాలర్‌ను ఈ Unity ప్రాజెక్ట్‌లో దిగుమతి చేయండి. ప్రతి కంప్యూటర్‌లో ప్రతి OS వినియోగదారుకు ఒకసారి లైసెన్స్ ఇన్‌స్టాల్ చేయండి."
+        },
+        {
+          "key": "体育座り",
+          "value": "మోకాళ్లు పైకి"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [స్త్రీ]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [పురుష]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "ఈ కంప్యూటర్‌లో Kawaii Sitting లైసెన్స్ లేదు."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Kawaii Sitting లైసెన్స్ తొలగించబడింది."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Kawaii Sitting లైసెన్స్ తొలగించాలా?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Kawaii Sitting లైసెన్స్ ఇన్‌స్టాల్ చేయి"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Kawaii Sitting లైసెన్స్ తొలగించు"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Kawaii Sitting లైసెన్స్ స్థితి"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Kawaii Sitting సెట్టింగ్‌లు"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Kawaii Sitting సెట్టింగ్‌లు (స్త్రీ)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Kawaii Sitting సెట్టింగ్‌లు (పురుష)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Kawaii Sitting (స్త్రీ) జోడించు"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Kawaii Sitting (పురుషుడు) జోడించు"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "కుడి చేయి దిండు"
+        },
+        {
+          "key": "土下座",
+          "value": "సాష్టాంగం"
+        },
+        {
+          "key": "大の字寝",
+          "value": "కాళ్లూ చేతులూ చాచి"
+        },
+        {
+          "key": "女の子座り",
+          "value": "W ఆకారంలో కూర్చుని"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "భంగిమ సెట్టింగ్‌లు"
+        },
+        {
+          "key": "左腕枕",
+          "value": "ఎడమ చేయి దిండు"
+        },
+        {
+          "key": "正座",
+          "value": "మడమలపై కూర్చోవడం"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "మోకాళ్లపై వంగి నమస్కారం"
+        },
+        {
+          "key": "立膝",
+          "value": "ఒక మోకాలు పైకి"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "కాళ్లు చాపి"
+        },
+        {
+          "key": "膝立ち",
+          "value": "మోకాళ్లపై నిటారుగా"
+        },
+        {
+          "key": "足バッテン",
+          "value": "చీలమండలు అడ్డంగా"
+        },
+        {
+          "key": "足組み",
+          "value": "కాళ్లు దాటి"
+        },
+        {
+          "key": "足組み寝",
+          "value": "కాలు మీద కాలు వేసి పడుకోవడం"
+        },
+        {
+          "key": "通常座り",
+          "value": "సాధారణంగా కూర్చోవడం"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(వెల్లకిలా పడుకున్నప్పటి ఎత్తు)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(నేలపై కూర్చున్నప్పటి ఎత్తు)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(కుర్చీపై కూర్చున్నప్పటి ఎత్తు)"
+        }
+      ]
+    },
+    {
+      "code": "th",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[เก้าอี้] หญิง"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[เก้าอี้] ชาย"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "ท่านอน"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "ท่านอน"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[พื้น] หญิง"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[พื้น] ชาย"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "นอนหงาย"
+        },
+        {
+          "key": "あぐら",
+          "value": "นั่งขัดสมาธิ"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "นอนคว่ำ"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "ไม่พบสิทธิ์ใช้งาน Kawaii Sitting สำหรับผู้ใช้ระบบปฏิบัติการนี้ ให้นำเข้าโปรแกรมติดตั้งจากไฟล์ที่ซื้ออย่างเป็นทางการสู่โปรเจกต์ Unity นี้ ติดตั้งสิทธิ์ใช้งานหนึ่งครั้งต่อผู้ใช้ระบบปฏิบัติการต่อคอมพิวเตอร์"
+        },
+        {
+          "key": "体育座り",
+          "value": "นั่งกอดเข่า"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [หญิง]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [ชาย]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "คอมพิวเตอร์นี้ไม่มีสิทธิ์ใช้งาน Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "ลบสิทธิ์ใช้งาน Kawaii Sitting แล้ว"
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "ลบสิทธิ์ใช้งาน Kawaii Sitting หรือไม่?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "ติดตั้งสิทธิ์ใช้งาน Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "ลบสิทธิ์ใช้งาน Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "สถานะสิทธิ์ใช้งาน Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "การตั้งค่า Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "การตั้งค่า Kawaii Sitting (หญิง)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "การตั้งค่า Kawaii Sitting (ชาย)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "เพิ่ม Kawaii Sitting (หญิง)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "เพิ่ม Kawaii Sitting (ชาย)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "หนุนแขนขวา"
+        },
+        {
+          "key": "土下座",
+          "value": "กราบราบ"
+        },
+        {
+          "key": "大の字寝",
+          "value": "นอนกางแขนขา"
+        },
+        {
+          "key": "女の子座り",
+          "value": "นั่งตัว W"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "ตั้งค่าท่าทาง"
+        },
+        {
+          "key": "左腕枕",
+          "value": "หนุนแขนซ้าย"
+        },
+        {
+          "key": "正座",
+          "value": "นั่งทับส้นเท้า"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "คำนับท่าคุกเข่า"
+        },
+        {
+          "key": "立膝",
+          "value": "ชันเข่าข้างเดียว"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "เหยียดขา"
+        },
+        {
+          "key": "膝立ち",
+          "value": "คุกเข่าตัวตรง"
+        },
+        {
+          "key": "足バッテン",
+          "value": "ไขว้ข้อเท้า"
+        },
+        {
+          "key": "足組み",
+          "value": "ไขว่ห้าง"
+        },
+        {
+          "key": "足組み寝",
+          "value": "นอนไขว่ห้าง"
+        },
+        {
+          "key": "通常座り",
+          "value": "นั่งปกติ"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(ระดับความสูงเมื่อนอนหงาย)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(ระดับความสูงเมื่อนั่งพื้น)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(ระดับความสูงเมื่อนั่งเก้าอี้)"
+        }
+      ]
+    },
+    {
+      "code": "tr",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Sandalye] Kadın"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Sandalye] Erkek"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Uyku Pozları"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Uyku Pozları"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Yer] Kadın"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Yer] Erkek"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "Sırtüstü"
+        },
+        {
+          "key": "あぐら",
+          "value": "Bağdaş"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "Yüzüstü"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Bu işletim sistemi kullanıcısı için Kawaii Sitting lisansı bulunamadı. Resmî satın alma indirmenizdeki yükleyiciyi bu Unity projesine aktarın. Her bilgisayarda her işletim sistemi kullanıcısı için lisansı bir kez kurun."
+        },
+        {
+          "key": "体育座り",
+          "value": "Dizler Yukarı"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [Kadın]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [Erkek]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Bu bilgisayarda Kawaii Sitting lisansı yok."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Kawaii Sitting lisansı kaldırıldı."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Kawaii Sitting lisansı kaldırılsın mı?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Kawaii Sitting lisansını kur"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Kawaii Sitting lisansını kaldır"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Kawaii Sitting lisans durumu"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Kawaii Sitting Ayarları"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Kawaii Sitting Ayarları (Kadın)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Kawaii Sitting Ayarları (Erkek)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Kawaii Sitting (Kadın) ekle"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Kawaii Sitting (Erkek) ekle"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "Sağ Kol Yastık"
+        },
+        {
+          "key": "土下座",
+          "value": "Yere Kapanma"
+        },
+        {
+          "key": "大の字寝",
+          "value": "Yıldız Gibi"
+        },
+        {
+          "key": "女の子座り",
+          "value": "W Oturuşu"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Poz Ayarları"
+        },
+        {
+          "key": "左腕枕",
+          "value": "Sol Kol Yastık"
+        },
+        {
+          "key": "正座",
+          "value": "Topuklar Üzerinde"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Diz Üstü Selam"
+        },
+        {
+          "key": "立膝",
+          "value": "Bir Diz Yukarı"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Bacaklar Uzun"
+        },
+        {
+          "key": "膝立ち",
+          "value": "Dik Diz Çöküş"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Bilekler Çapraz"
+        },
+        {
+          "key": "足組み",
+          "value": "Bacak Bacak Üstüne"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Bacak Bacak Üstüne Yatış"
+        },
+        {
+          "key": "通常座り",
+          "value": "Normal Oturuş"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(Sırtüstü yatarkenki yükseklik civarı)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(Yerde otururkenki yükseklik civarı)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(Sandalyede otururkenki yükseklik civarı)"
+        }
+      ]
+    },
+    {
+      "code": "uk",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Стілець] жінка"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Стілець] чоловік"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Пози для сну"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Пози для сну"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Підлога] жінка"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Підлога] чоловік"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "На спині"
+        },
+        {
+          "key": "あぐら",
+          "value": "По-турецьки"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "На животі"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Для цього користувача ОС не знайдено ліцензію Kawaii Sitting. Імпортуйте до проєкту Unity інсталятор з офіційної покупки. Ліцензія встановлюється один раз для кожного користувача ОС на кожному комп'ютері."
+        },
+        {
+          "key": "体育座り",
+          "value": "Коліна до грудей"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [жінка]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [чоловік]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "На цьому комп'ютері немає ліцензії Kawaii Sitting."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Ліцензію Kawaii Sitting видалено."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Видалити ліцензію Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Установити ліцензію Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Видалити ліцензію Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Статус ліцензії Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Налаштування Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Налаштування Kawaii Sitting (жінка)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Налаштування Kawaii Sitting (чоловік)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Додати Kawaii Sitting (жін.)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Додати Kawaii Sitting (чол.)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "На руці праворуч"
+        },
+        {
+          "key": "土下座",
+          "value": "Земний уклін"
+        },
+        {
+          "key": "大の字寝",
+          "value": "Сон зірочкою"
+        },
+        {
+          "key": "女の子座り",
+          "value": "Сидячи літерою W"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Налаштування поз"
+        },
+        {
+          "key": "左腕枕",
+          "value": "На руці ліворуч"
+        },
+        {
+          "key": "正座",
+          "value": "Сидячи на п’ятах"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Уклін на колінах"
+        },
+        {
+          "key": "立膝",
+          "value": "Одне коліно вгору"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Ноги вперед"
+        },
+        {
+          "key": "膝立ち",
+          "value": "Стоячи на колінах"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Схрещені щиколотки"
+        },
+        {
+          "key": "足組み",
+          "value": "Нога на ногу"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Лежачи, нога на ногу"
+        },
+        {
+          "key": "通常座り",
+          "value": "Звичайне сидіння"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(Приблизно на висоті лежання на спині)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(Приблизно на висоті сидіння на підлозі)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(Приблизно на висоті сидіння на стільці)"
+        }
+      ]
+    },
+    {
+      "code": "vi",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[Ghế] Nữ"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[Ghế] Nam"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "Tư thế ngủ"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "Tư thế ngủ"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[Sàn] Nữ"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[Sàn] Nam"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "Nằm ngửa"
+        },
+        {
+          "key": "あぐら",
+          "value": "Ngồi xếp bằng"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "Nằm sấp"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Không tìm thấy giấy phép Kawaii Sitting cho người dùng hệ điều hành này. Nhập trình cài đặt từ bản tải mua chính thức vào dự án Unity này. Cài giấy phép một lần cho mỗi người dùng hệ điều hành trên mỗi máy tính."
+        },
+        {
+          "key": "体育座り",
+          "value": "Co gối"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting [Nữ]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting [Nam]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "Máy tính này chưa có giấy phép Kawaii Sitting."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "Đã gỡ giấy phép Kawaii Sitting."
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "Gỡ giấy phép Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "Cài giấy phép Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "Gỡ giấy phép Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Trạng thái giấy phép Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Thiết lập Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Thiết lập Kawaii Sitting (Nữ)"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Thiết lập Kawaii Sitting (Nam)"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "Thêm Kawaii Sitting (Nữ)"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "Thêm Kawaii Sitting (Nam)"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting (BOOTH)"
+        },
+        {
+          "key": "右腕枕",
+          "value": "Gối tay phải"
+        },
+        {
+          "key": "土下座",
+          "value": "Phủ phục"
+        },
+        {
+          "key": "大の字寝",
+          "value": "Nằm dang tay chân"
+        },
+        {
+          "key": "女の子座り",
+          "value": "Ngồi chữ W"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Cài đặt tư thế"
+        },
+        {
+          "key": "左腕枕",
+          "value": "Gối tay trái"
+        },
+        {
+          "key": "正座",
+          "value": "Ngồi trên gót chân"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "Cúi chào khi quỳ"
+        },
+        {
+          "key": "立膝",
+          "value": "Co một gối"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "Duỗi chân"
+        },
+        {
+          "key": "膝立ち",
+          "value": "Quỳ thẳng"
+        },
+        {
+          "key": "足バッテン",
+          "value": "Bắt chéo cổ chân"
+        },
+        {
+          "key": "足組み",
+          "value": "Vắt chéo chân"
+        },
+        {
+          "key": "足組み寝",
+          "value": "Nằm vắt chéo chân"
+        },
+        {
+          "key": "通常座り",
+          "value": "Ngồi bình thường"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "(Gần bằng độ cao khi nằm ngửa)"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "(Gần bằng độ cao khi ngồi trên sàn)"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "(Gần bằng độ cao khi ngồi trên ghế)"
+        }
+      ]
+    },
+    {
+      "code": "zh-Hans",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[椅子]女性"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[椅子]男性"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "睡姿"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "睡姿"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[地面]女性"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[地面]男性"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "仰卧"
+        },
+        {
+          "key": "あぐら",
+          "value": "盘腿坐"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "俯卧"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "未找到此操作系统用户的Kawaii Sitting许可证。请将从官方购买页面下载的安装程序导入此Unity项目。每台电脑的每个系统用户均需安装一次许可证。"
+        },
+        {
+          "key": "体育座り",
+          "value": "抱膝坐"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting[女性]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting[男性]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting（BOOTH）"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting（BOOTH）"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "此电脑未获授权使用Kawaii Sitting。"
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "已移除Kawaii Sitting的许可证。"
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "移除Kawaii Sitting的许可证？"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "安装Kawaii Sitting许可证"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "移除Kawaii Sitting许可证"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Kawaii Sitting许可证状态"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Kawaii Sitting设置"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Kawaii Sitting设置（女性）"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Kawaii Sitting设置（男性）"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "添加Kawaii Sitting（女）"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "添加Kawaii Sitting（男）"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting（BOOTH）"
+        },
+        {
+          "key": "右腕枕",
+          "value": "右臂枕"
+        },
+        {
+          "key": "土下座",
+          "value": "五体投地"
+        },
+        {
+          "key": "大の字寝",
+          "value": "大字睡姿"
+        },
+        {
+          "key": "女の子座り",
+          "value": "W坐姿"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "姿势设置"
+        },
+        {
+          "key": "左腕枕",
+          "value": "左臂枕"
+        },
+        {
+          "key": "正座",
+          "value": "正坐"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "跪坐鞠躬"
+        },
+        {
+          "key": "立膝",
+          "value": "支起单膝"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "伸腿坐"
+        },
+        {
+          "key": "膝立ち",
+          "value": "直跪"
+        },
+        {
+          "key": "足バッテン",
+          "value": "脚踝交叉"
+        },
+        {
+          "key": "足組み",
+          "value": "翘腿"
+        },
+        {
+          "key": "足組み寝",
+          "value": "交腿躺卧"
+        },
+        {
+          "key": "通常座り",
+          "value": "普通坐姿"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "（约为仰卧时的高度）"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "（约为坐在地上的高度）"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "（约为坐在椅子上的高度）"
+        }
+      ]
+    },
+    {
+      "code": "zh-Hant",
+      "entries": [
+        {
+          "key": "[中腰]女の子",
+          "value": "[椅子]女性"
+        },
+        {
+          "key": "[中腰]男の子",
+          "value": "[椅子]男性"
+        },
+        {
+          "key": "[寝]寝恰好",
+          "value": "睡姿"
+        },
+        {
+          "key": "[寝]寝格好",
+          "value": "睡姿"
+        },
+        {
+          "key": "[座]女の子",
+          "value": "[地面]女性"
+        },
+        {
+          "key": "[座]男の子",
+          "value": "[地面]男性"
+        },
+        {
+          "key": "あおむけ寝",
+          "value": "仰臥"
+        },
+        {
+          "key": "あぐら",
+          "value": "盤腿坐"
+        },
+        {
+          "key": "うつぶせ寝",
+          "value": "俯臥"
+        },
+        {
+          "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "找不到此作業系統使用者的Kawaii Sitting授權。請將從官方購買頁面下載的安裝程式匯入此Unity專案。每台電腦的每個系統使用者均需安裝一次授權。"
+        },
+        {
+          "key": "体育座り",
+          "value": "抱膝坐"
+        },
+        {
+          "key": "可愛い座り",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座り[女]",
+          "value": "Kawaii Sitting[女性]"
+        },
+        {
+          "key": "可愛い座り[男]",
+          "value": "Kawaii Sitting[男性]"
+        },
+        {
+          "key": "可愛い座りツール",
+          "value": "Kawaii Sitting"
+        },
+        {
+          "key": "可愛い座りツール(BOOTH)",
+          "value": "Kawaii Sitting（BOOTH）"
+        },
+        {
+          "key": "可愛い座りツール(Booth)",
+          "value": "Kawaii Sitting（BOOTH）"
+        },
+        {
+          "key": "可愛い座りツールのライセンスはインストールされていません。",
+          "value": "此電腦尚未獲授權使用Kawaii Sitting。"
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しました。",
+          "value": "已移除Kawaii Sitting的授權。"
+        },
+        {
+          "key": "可愛い座りツールのライセンスを削除しますか？",
+          "value": "移除Kawaii Sitting的授權？"
+        },
+        {
+          "key": "可愛い座りツールライセンスインストール",
+          "value": "安裝Kawaii Sitting授權"
+        },
+        {
+          "key": "可愛い座りツールライセンス削除",
+          "value": "移除Kawaii Sitting授權"
+        },
+        {
+          "key": "可愛い座りツールライセンス状態確認",
+          "value": "Kawaii Sitting授權狀態"
+        },
+        {
+          "key": "可愛い座りツール設定",
+          "value": "Kawaii Sitting設定"
+        },
+        {
+          "key": "可愛い座りツール設定（女）",
+          "value": "Kawaii Sitting設定（女性）"
+        },
+        {
+          "key": "可愛い座りツール設定（男）",
+          "value": "Kawaii Sitting設定（男性）"
+        },
+        {
+          "key": "可愛い座りツール追加（女）",
+          "value": "加入Kawaii Sitting（女）"
+        },
+        {
+          "key": "可愛い座りツール追加（男）",
+          "value": "加入Kawaii Sitting（男）"
+        },
+        {
+          "key": "可愛い座りツール（BOOTH）",
+          "value": "Kawaii Sitting（BOOTH）"
+        },
+        {
+          "key": "右腕枕",
+          "value": "右臂枕"
+        },
+        {
+          "key": "土下座",
+          "value": "五體投地"
+        },
+        {
+          "key": "大の字寝",
+          "value": "大字睡姿"
+        },
+        {
+          "key": "女の子座り",
+          "value": "W坐姿"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "姿勢設定"
+        },
+        {
+          "key": "左腕枕",
+          "value": "左臂枕"
+        },
+        {
+          "key": "正座",
+          "value": "正坐"
+        },
+        {
+          "key": "正座お辞儀",
+          "value": "跪坐鞠躬"
+        },
+        {
+          "key": "立膝",
+          "value": "支起單膝"
+        },
+        {
+          "key": "膝伸ばし",
+          "value": "伸腿坐"
+        },
+        {
+          "key": "膝立ち",
+          "value": "直跪"
+        },
+        {
+          "key": "足バッテン",
+          "value": "腳踝交叉"
+        },
+        {
+          "key": "足組み",
+          "value": "翹腿"
+        },
+        {
+          "key": "足組み寝",
+          "value": "交腿躺臥"
+        },
+        {
+          "key": "通常座り",
+          "value": "普通坐姿"
+        },
+        {
+          "key": "（上を向いて寝ている時くらいの高さ）",
+          "value": "（約為仰臥時的高度）"
+        },
+        {
+          "key": "（床に座っている時くらいの高さ）",
+          "value": "（約為坐在地上的高度）"
+        },
+        {
+          "key": "（椅子に座っている時くらいの高さ）",
+          "value": "（約為坐在椅子上的高度）"
+        }
+      ]
+    }
+  ]
+}

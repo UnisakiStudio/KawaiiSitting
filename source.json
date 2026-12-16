@@ -1,0 +1,20 @@
+{
+  "name": "可愛い座りツール",
+  "id": "jp.unisakistudio.kawaiisitting",
+  "url": "https://UnisakiStudio.github.io/KawaiiSitting/index.json",
+  "author": {
+    "email": "unisaki.studio@gmail.com",
+    "name": "UnisakiStudio",
+    "url": "https://yunisaki.booth.pm/"
+  },
+  "description": "可愛い座りツールをゆにさきポーズシステムで使うためのパッケージです。",
+  "infoLink": {
+    "url": "https://github.com/UnisakiStudio/KawaiiSitting",
+    "text": "View on GitHub"
+  },
+  "githubRepos": [
+    "UnisakiStudio/KawaiiSitting",
+    "UnisakiStudio/PosingSystem"
+  ],
+  "bannerUrl": "banner.png"
+}

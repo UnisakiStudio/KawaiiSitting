@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="cs" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kawaii Sitting</title><style>:root { color-scheme: light dark; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.7; }
+body { margin: auto; max-width: 70rem; padding: 1.5rem; overflow-wrap: anywhere; }
+nav { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; padding-block: 1rem; border-block-end: 1px solid #8887; }
+h1,h2,h3 { line-height: 1.4; } h2 { margin-block-start: 2.4rem; }
+table { border-collapse: collapse; width: 100%; } th,td { text-align: start; vertical-align: top; padding: .5rem; border: 1px solid #8887; }
+thead { background: #8882; } .table-scroll { overflow-x: auto; }
+code,pre { direction: ltr; unicode-bidi: isolate; } code { background: #8882; padding: .1em .25em; } pre { white-space: pre-wrap; }
+a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
+@media(prefers-color-scheme:dark) { a { color: #8ec5ff; } a:visited { color: #cfacff; } }
+@media print { nav { display: none; } body { max-width: none; padding: 0; } a { color: inherit; } }</style></head><body>
+<nav aria-label="Documentation"><a href="../index.html">Čeština · 🌐</a><a href="README.html">README</a><a href="CHANGELOG.html">Historie změn</a></nav>
+<main><h1>Kawaii Sitting</h1>
+<p>3.0.0 · Dosud nevydáno</p>
+<p>Vyberte si z 26 póz pro VRChat. Ženská i mužská sada obsahují po 3 pózách na židli a 6 na podlaze. Sdílejí dalších 8 póz pro ležení a úklony.</p>
+<ul>
+<li><a href="https://yunisaki.booth.pm/items/3611536">Stránka produktu na BOOTH</a></li>
+<li><a href="CHANGELOG.html">Historie změn</a></li>
+</ul>
+<h2>Aktualizace ze starší verze</h2>
+<p>Zálohujte celý projekt a pracujte s kopií. Odstraňte z avatara staré nastavení. Přesuňte starou složku <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> s vlastními úpravami a její soubor .meta mimo projekt.</p>
+<p><strong>Kawaii Posing ≥ 3.2.1</strong> — Pokud používáte Kawaii Posing, nejprve jej aktualizujte na verzi bez starých integračních prefabů. Jejich GUID se nemění. Po migraci zkontrolujte stávající instance a jejich odkazy, než přidáte další.</p>
+<h2>Instalace</h2>
+<ol>
+<li>Rozbalte zakoupený soubor ZIP a importujte <code dir="ltr">可愛い座りツール.unitypackage</code> do Unity. Podle pokynů nastavte licenci a balíčky.</li>
+<li>V okně Hierarchy klikněte pravým tlačítkem na avatara a v nabídce “Unisaki Studio” vyberte “Přidat Kawaii Sitting (žena)” nebo “Přidat Kawaii Sitting (muž)”. Před nahráním avatara si prohlédněte náhled póz v okně Inspector.</li>
+</ol>
+<p>Tento produkt a Unisaki Posing System aktualizujte společně v ALCOM nebo VCC.</p>
+<p>Unisaki Posing System <code dir="ltr">^3.3.4</code></p>
+<p>Požadováno je Unity 2022.3, VRChat Avatars SDK 3.10.4 nebo novější, Modular Avatar 1.x od 1.16.2 a NDMF 1.x od 1.14.8. Aktualizujte potřebné balíčky společně přes VCC nebo ALCOM.</p>
+<h2>Základní ovládání ve hře</h2>
+<p>V nabídce Expressions vyberte po jedné póze pro sezení na židli, na podlaze a pro ležení. Přepínejte mezi nimi změnou výšky hlavy. Fungují i židle bez akce Sit.</p>
+<div class="table-scroll"><table><thead><tr><th>Nabídka</th><th>Pózy</th></tr></thead><tbody>
+<tr><td>[Židle] žena</td><td>Běžný sed · Noha přes nohu · Vysoký klek</td></tr>
+<tr><td>[Podlaha] žena</td><td>Turecký sed · Sed na patách · Nohy vpřed · Kolena k hrudi · Jedno koleno vzhůru · Sed W</td></tr>
+<tr><td>[Židle] muž</td><td>Běžný sed · Noha přes nohu · Vysoký klek</td></tr>
+<tr><td>[Podlaha] muž</td><td>Turecký sed · Sed na patách · Nohy vpřed · Kolena k hrudi · Jedno koleno vzhůru · Zkřížené kotníky</td></tr>
+<tr><td>Polohy při spánku</td><td>Poklona k zemi · Úklona vkleče · Na zádech · Vleže, noha přes nohu · Hvězdice · Na břiše · Pravá paže pod hlavou · Levá paže pod hlavou</td></tr>
+</tbody></table></div>
+<p>Přepínáním zámků hlavy, paží a nohou určíte, které části těla sledují váš pohyb. Se zapnutou položkou „Zamknout nohy“ můžete hýbat hlavou, zatímco dolní část těla drží pózu. Chcete-li pózu zrcadlit nebo upravit její výšku, zapněte předem příslušné funkce v Unity.</p>
+<h2>Umístění nastavení</h2>
+<div class="table-scroll"><table><thead><tr><th>Karta</th><th>Hlavní nastavení</th></tr></thead><tbody>
+<tr><td>Funkce</td><td>Položky herní nabídky, režim focení, dýchání, obrázky ikon a kontrola spotřeby parametrů</td></tr>
+<tr><td>Pózy</td><td>Používané pózy, hledání, přidávání, řazení, náhled a úprava animace</td></tr>
+<tr><td>Nastavení avatara</td><td>Korekce těla, import původní pózy a vlastních pohybů, předvolby</td></tr>
+</tbody></table></div>
+<p>Před nahráním zapněte funkce, které potřebujete. U položek s tlačítkem „Otevřít nastavení“ lze pod nimi zobrazit podrobná nastavení.</p>
+<h2>Jazyk rozhraní a offline dokumentace</h2>
+<p>Vyberte jazyk v poli „Language / 言語“ nahoře v Inspectoru. Jedna volba řídí Inspector i vytvářenou nabídku VRChat. Pro změnu jazyka ve hře avatara znovu nahrajte.</p>
+<p>Pokud jazyk není vybrán, použije se jazyk počítače; nepodporované jazyky přejdou na angličtinu. Podporovány jsou Windows, macOS a Linux. Poslední volba se ukládá do EditorPrefs a používá se i v dalších projektech stejného uživatele OS na tomto počítači. Všechny nástroje pro pózování a avataři používají stejný jazyk. Změna v Inspectoru kteréhokoli nástroje aktualizuje společné nastavení; volby jazyka jednotlivých avatarů se ignorují. Mezi počítači se nesynchronizuje. Způsob ukládání licencí se nemění. Tlačítko jazyka se zobrazí pouze při prvním potvrzení instalace, pokud ještě není uložen žádný jazyk. Pozdější změny jazyka se provádějí v Inspectoru.</p>
+<p><a href="../index.html">🌐</a></p>
+<h2>Kontrola a úprava póz</h2>
+<p>Tlačítkem „Náhled“ u každé pózy na kartě „Pózy“ zobrazíte pózu ve Scene. Po otevření položky „Úprava animace“ můžete během náhledu upravit směr těla a klouby a výsledek uložit.</p>
+<p>Hledání podle názvu pózy, přidání více animací a změnu pořadí provedete rovněž na kartě „Pózy“. Nepotřebné pózy vypněte nebo odstraňte.</p>
+<p>Zjednodušený náhled nespouští sestavení MA a NDMF, proto konečný stav včetně oblečení a dalších systémů zkontrolujte také po sestavení avatara.</p>
+<h3>Přizpůsobení proporcím</h3>
+<p>Přiloženou automatickou korekci končetin lze použít, ale ne všechny pózy potřebují IK. Zapnout automatickou korekci končetin v okně Úprava animace přepíná celou funkci, Zapnout IK této pózy jednotlivou pózu.</p>
+<p>Zapéct IK do korekcí zapíše aktuální automatický výsledek do nové korekční animace a vypne IK cílové pózy. Poté lze výsledek dokončit ručně. Funkce je dostupná při zapnuté celkové i individuální korekci a použitelném nastavení IK.</p>
+<h3>Obrázky ikon póz</h3>
+<p>Zapnutím položky „Generovat ikony póz“ na kartě „Funkce“ přidáte do herní nabídky obrázky póz. Sestavení se prodlouží o dobu potřebnou k vytvoření obrázků. Chcete-li ušetřit místo, zapněte „Zmenšit velikost ikon“. Pro Android se ikony póz negenerují.</p>
+<h3>Výška chodidel a výška podlahy</h3>
+<p>Položky, které v Unity zapnete v části „Funkce &gt; Funkce nabídky“, se přidají do nabídky „Nastavení“ ve VRChat.</p>
+<ul>
+<li><strong>Výška chodidel</strong>: upravuje výšku na straně nohou při zachování polohy hlavy. Použijte ji, když se chodidla boří do podlahy nebo se nad ní vznášejí, nebo když chcete výšku sladit s partnerem.</li>
+<li><strong>Výška podlahy</strong>: posouvá celé tělo včetně hlavy nahoru a dolů. 50% je původní výška, 0% je o 3m níže a 100% o 3m výše. Pro návrat nastavte hodnotu zpět přibližně na 50%.</li>
+</ul>
+<h3>Režim focení</h3>
+<p>Svého avatara můžete přesunout tam, kde na něj vidíte, upravit jeho směr a fotit.</p>
+<ol>
+<li>V Unity zapněte „Funkce &gt; Funkce nabídky &gt; Režim focení“.</li>
+<li>Ve VRChat otevřete „Režim focení“ a v položce „Vybrat pózu“ zvolte požadovanou pózu.</li>
+<li>Položkou „Vzdálenost“ posunete avatara až o 3m dopředu. Je-li vzdálenost větší než 0, avatar se otočí k vám.</li>
+<li>Položkou „Směr“ avatara otočte a po nastavení polohy podle potřeby zapněte „Zamknout nohy“. Na začátku se nohy nezamykají automaticky, takže polohu můžete upravit ještě před zamknutím.</li>
+<li>Po dokončení stiskněte „Ukončit focení“. Vzdálenost a směr se vrátí zpět a zámek nohou se uvolní.</li>
+</ol>
+<p>Pokud jste do nabídky přidali „Gesta vyp.“, můžete tvar rukou přepínat i v režimu focení.</p>
+<p>Pokud polohu a směr měníte jen na vlastní obrazovce, synchronizované parametry režimu focení se nepoužívají. Chcete-li stejnou polohu a směr ukázat i ostatním, zapněte v Unity „Funkce &gt; Usnadnění &gt; Synchronizovat režim focení“.</p>
+<p>Pokud se vaše vlastní hlava při přiblížení skrývá a ztěžuje focení, zapněte „Ponechat hlavu viditelnou v režimu focení“. Nastavení platí pro váš vlastní pohled během focení a po jeho ukončení se zobrazení vrátí do běžného stavu.</p>
+<h3>Zrcadlit a Gesta vyp.</h3>
+<ul>
+<li><strong>Zrcadlit</strong>: zapněte „Funkce &gt; Funkce nabídky &gt; Zrcadlit“ a levou a pravou stranu pózy přepínejte v nabídce VRChat.</li>
+<li><strong>Gesta vyp.</strong>: zapněte „Funkce &gt; Funkce nabídky &gt; Gesta vyp.“. Po zapnutí ve VRChat zůstane zachován tvar prstů nastavený v póze, i když stisknete ovladače.</li>
+</ul>
+<h3>Omezení deformace pózy při otočení hlavy</h3>
+<p>Zapněte „Funkce &gt; Usnadnění &gt; Omezit deformaci pózy při otočení hlavy“. Použijte tuto funkci, když se po odemknutí hlavy póza těla deformuje, protože se směr hlavy liší od původní pózy.</p>
+<h2>Předgenerování</h2>
+<p>Tlačítkem „Aktualizovat předgenerování“ uložíte vygenerované nabídky a animace, aby je bylo možné znovu použít při sestavení avatara a zpracování se zrychlilo. I bez předgenerování se potřebná data vytvoří při běžném sestavení.</p>
+<p>Po změně póz nebo funkcí se podívejte v Inspectoru na část „Kontrola nastavení“ a předgenerování aktualizujte, pokud je používáte. Skrytím varování se vygenerovaný výsledek neaktualizuje.</p>
+<h2>Poznámky k používání</h2>
+<ul>
+<li>Zamykání póz při celotělovém sledování není podporováno.</li>
+<li>Proporce, oblečení a úpravy avatara mohou vyžadovat další doladění.</li>
+<li>Zvláštní vrstvy Base a jiné systémy změny póz se nemusejí spojit podle očekávání. Pokud zámky nefungují, ověřte „Nastavení avatara &gt; Propojit zámky sledování s dalšími nástroji“.</li>
+<li>Pohyb a otáčení režimu focení i výška podlahy korigují také výchozí a vlastní pohyby bez vybrané pózy. Ověřte pohled a chování po nahrazení výchozích pohybů přímo ve VRChat.</li>
+<li>Vypnout pohupování VRChat v klidu se týká výchozího klidového pohybu. Nezastavuje veškeré pohupování z jiných příčin.</li>
+</ul>
+<p>Při hlášení chyby uveďte verze tohoto produktu a Unisaki Posing System, Unity, VRChat SDK, Modular Avatar a NDMF, použitého avatara, kroky k reprodukci a text chyby Console.</p>
+<p><a href="https://help.unisakistudio.jp/">https://help.unisakistudio.jp/</a></p>
+<h2>Podmínky použití</h2>
+<p>Tento produkt používejte až po odsouhlasení podmínek použití, které byly vytvořeny pomocí licence VN3.</p>
+<ul>
+<li><a href="../../../Documents/%E5%8F%AF%E6%84%9B%E3%81%84%E5%BA%A7%E3%82%8A%E3%83%84%E3%83%BC%E3%83%AB%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89.pdf">日本語 · PDF</a></li>
+<li><a href="../../../Documents/KawaiiSettingTermsOfUse%28English%29.pdf">English · PDF</a></li>
+</ul></main>
+</body></html>
