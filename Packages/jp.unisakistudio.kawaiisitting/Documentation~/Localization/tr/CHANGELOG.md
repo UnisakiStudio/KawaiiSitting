@@ -1,6 +1,6 @@
 # Değişiklik geçmişi
 
-## [3.0.0] - Henüz yayımlanmadı
+## [3.0.0] - 2026-12-18
 
 - VPM ve Unisaki Posing System desteği eklendi. Entegrasyon prefablarının GUID değerleri korundu. Arayüz ve kılavuzlar 30 dilde sunuluyor.
 

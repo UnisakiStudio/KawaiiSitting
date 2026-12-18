@@ -1,6 +1,6 @@
 # Kawaii Sitting
 
-3.0.0 · Dosud nevydáno
+3.0.0 · 2026-12-18
 
 Vyberte si z 26 póz pro VRChat. Ženská i mužská sada obsahují po 3 pózách na židli a 6 na podlaze. Sdílejí dalších 8 póz pro ležení a úklony.
 

@@ -1,6 +1,6 @@
 # Kawaii Sitting
 
-3.0.0 · Chưa phát hành
+3.0.0 · 2026-12-18
 
 Chọn trong 26 tư thế cho VRChat. Bộ nữ và bộ nam đều có 3 tư thế ngồi ghế và 6 tư thế ngồi sàn. Hai bộ dùng chung 8 tư thế nằm hoặc cúi chào.
 

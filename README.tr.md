@@ -1,6 +1,6 @@
 # Kawaii Sitting
 
-3.0.0 · Henüz yayımlanmadı
+3.0.0 · 2026-12-18
 
 VRChat için 26 poz arasından seçim yapın. Kadın ve erkek setlerinin her birinde sandalyede oturmak için 3, yerde oturmak için 6 poz bulunur. Yatma ve eğilme için 8 poz ortaktır.
 

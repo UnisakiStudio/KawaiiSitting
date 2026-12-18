@@ -1,6 +1,6 @@
 # Kawaii Sitting
 
-3.0.0 · Ikke utgitt ennå
+3.0.0 · 2026-12-18
 
 Velg mellom 26 positurer for VRChat. Settene for kvinner og menn har hver 3 positurer for stol og 6 for gulv. De deler 8 positurer for å ligge eller bukke.
 

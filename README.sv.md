@@ -1,6 +1,6 @@
 # Kawaii Sitting
 
-3.0.0 · Ännu inte utgiven
+3.0.0 · 2026-12-18
 
 Välj bland 26 poser för VRChat. De kvinnliga och manliga uppsättningarna har vardera 3 poser för stol och 6 för golv. De delar 8 poser för att ligga ner eller buga.
 

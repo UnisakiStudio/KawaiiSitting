@@ -1,6 +1,6 @@
 # Kawaii Sitting
 
-3.0.0 · Belum dirilis
+3.0.0 · 2026-12-18
 
 Pilih dari 26 pose untuk VRChat. Set perempuan dan laki-laki masing-masing berisi 3 pose di kursi dan 6 pose di lantai. Keduanya berbagi 8 pose untuk berbaring atau membungkuk.
 

@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "source_sha256": "feba35d77fc265bede4f1a3391b921a7d48eb0d83dd3cd6fb66e19956751e904",
+  "source_sha256": "a6699c126d4f3fb1fe42c08a7732de281e00b850e8e2502d29b67c23e538dedf",
   "translator": "AI contextual translation",
   "translations": {
     "9b2dc29face23e6b": "# Kawaii Sitting",
-    "0ed3c0e3f44c0565": "3.0.0 · טרם פורסם",
+    "aa6d07a47b0f56d4": "3.0.0 · 2026-12-18",
     "7a7ea8fe585ee007": "לרשותכם 26 תנוחות ל־VRChat. בכל אחת מהערכות לנשים ולגברים יש 3 תנוחות לכיסא ו־6 לרצפה. שתי הערכות חולקות 8 תנוחות לשכיבה או לקידה.",
     "8d1a87061e3c580f": "## הוראות שימוש ויומן שינויים",
     "0fd9428ea358913e": "- [README: התקנה, עדכון והגדרות](Packages/jp.unisakistudio.kawaiisitting/README.md)\n- [יומן שינויים](Packages/jp.unisakistudio.kawaiisitting/CHANGELOG.md)\n- [עמוד המוצר ב-BOOTH](https://yunisaki.booth.pm/items/3611536)",
@@ -65,7 +65,6 @@
     "b84d4589ddb0d9eb": "השימוש במוצר מותנה בהסכמה לתנאי השימוש שלו, שנכתבו באמצעות רישיון VN3.",
     "722ecbf57e386e18": "- [日本語 · PDF](Documents/%E5%8F%AF%E6%84%9B%E3%81%84%E5%BA%A7%E3%82%8A%E3%83%84%E3%83%BC%E3%83%AB%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89.pdf)\n- [English · PDF](Documents/KawaiiSettingTermsOfUse%28English%29.pdf)",
     "3e9e4ae5e303de21": "# יומן שינויים",
-    "caf8017ba08f7ce1": "## [3.0.0] - טרם פורסם",
     "5eb8e3a53a8cce59": "- נוספה תמיכה ב־VPM וב־Unisaki Posing System. מזהי ה־GUID של רכיבי השילוב נשמרו. הממשק והמדריכים זמינים ב־30 שפות.",
     "ea4f2e0697a8b4d4": "- שכבת Base נבנתה מחדש באמצעות AnimatorController מקורי בהתאם לכללים של VRChat.",
     "f99921fa9967d5ef": "- ההנפשות עודכנו ונוספה תיבת דו־שיח להגדרה ראשונית.",

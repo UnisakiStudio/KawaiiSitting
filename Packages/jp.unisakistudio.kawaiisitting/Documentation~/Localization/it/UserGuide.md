@@ -1,6 +1,6 @@
 # Kawaii Sitting
 
-3.0.0 · Non ancora pubblicata
+3.0.0 · 2026-12-18
 
 Scegli tra 26 pose per VRChat. I set femminile e maschile offrono ciascuno 3 pose sulla sedia e 6 a terra. Condividono 8 pose per sdraiarsi o inchinarsi.
 

@@ -1,6 +1,6 @@
 # Historie změn
 
-## [3.0.0] - Dosud nevydáno
+## [3.0.0] - 2026-12-18
 
 - Přibyla podpora VPM a Unisaki Posing System. Integrační prefaby si ponechávají svá GUID. Rozhraní a příručky jsou k dispozici ve 30 jazycích.
 

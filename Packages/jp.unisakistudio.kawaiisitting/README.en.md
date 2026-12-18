@@ -1,6 +1,6 @@
 # Kawaii Sitting
 
-3.0.0 · Unreleased
+3.0.0 · 2026-12-18
 
 Choose from 26 poses for VRChat. The female and male sets each have 3 chair poses and 6 floor poses. Both sets share 8 poses for lying down or bowing.
 

@@ -1,6 +1,6 @@
 # Histórico de alterações
 
-## [3.0.0] - Ainda não lançado
+## [3.0.0] - 2026-12-18
 
 - Adicionado suporte para VPM e Unisaki Posing System. Os prefabs de integração mantêm seus GUIDs. A interface e os guias estão disponíveis em 30 idiomas.
 

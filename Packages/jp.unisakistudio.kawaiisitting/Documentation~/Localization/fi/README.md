@@ -1,6 +1,6 @@
 # Kawaii Sitting
 
-3.0.0 · Ei vielä julkaistu
+3.0.0 · 2026-12-18
 
 Valitse 26 VRChat-asennosta. Sekä nais- että miesversiossa on 3 asentoa tuolille ja 6 lattialle. Niillä on lisäksi 8 yhteistä makuu- ja kumarrusasentoa.
 

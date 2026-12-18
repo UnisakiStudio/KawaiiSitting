@@ -1,6 +1,6 @@
 # Kawaii Sitting
 
-3.0.0 · Sin publicar
+3.0.0 · 2026-12-18
 
 Elige entre 26 poses para VRChat. Los conjuntos femenino y masculino incluyen cada uno 3 poses para silla y 6 para el suelo. Comparten 8 poses para tumbarse o hacer reverencias.
 

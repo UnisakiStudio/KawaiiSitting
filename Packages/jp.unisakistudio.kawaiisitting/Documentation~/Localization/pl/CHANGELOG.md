@@ -1,6 +1,6 @@
 # Historia zmian
 
-## [3.0.0] - Przed wydaniem
+## [3.0.0] - 2026-12-18
 
 - Dodano obsługę VPM i Unisaki Posing System. Prefaby integracji zachowują identyfikatory GUID. Interfejs i instrukcje są dostępne w 30 językach.
 

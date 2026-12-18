@@ -1,6 +1,6 @@
 # Kawaii Sitting
 
-3.0.0 · Przed wydaniem
+3.0.0 · 2026-12-18
 
 Wybierz jedną z 26 póz do VRChat. Zestawy żeński i męski zawierają po 3 pozy na krześle i 6 na podłodze. Oba zestawy mają 8 wspólnych póz do leżenia i ukłonów.
 

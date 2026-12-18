@@ -1,6 +1,6 @@
 # Kawaii Sitting
 
-3.0.0 · Nog niet uitgebracht
+3.0.0 · 2026-12-18
 
 Kies uit 26 houdingen voor VRChat. De vrouwelijke en mannelijke sets bevatten elk 3 stoelhoudingen en 6 houdingen op de grond. Ze delen 8 houdingen om te liggen of te buigen.
 

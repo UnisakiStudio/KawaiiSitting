@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "source_sha256": "feba35d77fc265bede4f1a3391b921a7d48eb0d83dd3cd6fb66e19956751e904",
+  "source_sha256": "a6699c126d4f3fb1fe42c08a7732de281e00b850e8e2502d29b67c23e538dedf",
   "translator": "AI contextual translation",
   "translations": {
     "9b2dc29face23e6b": "# Kawaii Sitting",
-    "0ed3c0e3f44c0565": "3.0.0 · Ännu inte utgiven",
+    "aa6d07a47b0f56d4": "3.0.0 · 2026-12-18",
     "7a7ea8fe585ee007": "Välj bland 26 poser för VRChat. De kvinnliga och manliga uppsättningarna har vardera 3 poser för stol och 6 för golv. De delar 8 poser för att ligga ner eller buga.",
     "8d1a87061e3c580f": "## Handbok och ändringshistorik",
     "0fd9428ea358913e": "- [README: installation, uppdatering och inställningar](Packages/jp.unisakistudio.kawaiisitting/README.md)\n- [Ändringshistorik](Packages/jp.unisakistudio.kawaiisitting/CHANGELOG.md)\n- [Produktsida på BOOTH](https://yunisaki.booth.pm/items/3611536)",
@@ -65,7 +65,6 @@
     "b84d4589ddb0d9eb": "Använd produkten först efter att du har godkänt användarvillkoren, som är upprättade med VN3-licensen.",
     "722ecbf57e386e18": "- [日本語 · PDF](Documents/%E5%8F%AF%E6%84%9B%E3%81%84%E5%BA%A7%E3%82%8A%E3%83%84%E3%83%BC%E3%83%AB%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89.pdf)\n- [English · PDF](Documents/KawaiiSettingTermsOfUse%28English%29.pdf)",
     "3e9e4ae5e303de21": "# Ändringshistorik",
-    "caf8017ba08f7ce1": "## [3.0.0] - Ännu inte utgiven",
     "5eb8e3a53a8cce59": "- Stöd för VPM och Unisaki Posing System har lagts till. Integrationsprefabarna behåller sina GUID. Gränssnittet och guiderna finns på 30 språk.",
     "ea4f2e0697a8b4d4": "- Lagret Base byggdes om med en egen AnimatorController för att följa reglerna i VRChat.",
     "f99921fa9967d5ef": "- Animationerna uppdaterades och en dialogruta för den första konfigurationen lades till.",

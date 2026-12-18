@@ -1,6 +1,6 @@
 # Kawaii Sitting
 
-3.0.0 · Non publié
+3.0.0 · 2026-12-18
 
 Choisissez parmi 26 poses dans VRChat. Les ensembles féminin et masculin comprennent chacun 3 poses sur chaise et 6 au sol. Ils partagent 8 poses pour s’allonger ou s’incliner.
 

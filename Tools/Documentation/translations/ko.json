@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "source_sha256": "feba35d77fc265bede4f1a3391b921a7d48eb0d83dd3cd6fb66e19956751e904",
+  "source_sha256": "a6699c126d4f3fb1fe42c08a7732de281e00b850e8e2502d29b67c23e538dedf",
   "translator": "AI contextual translation",
   "translations": {
     "9b2dc29face23e6b": "# Kawaii Sitting",
-    "0ed3c0e3f44c0565": "3.0.0 · 출시 예정",
+    "aa6d07a47b0f56d4": "3.0.0 · 2026-12-18",
     "7a7ea8fe585ee007": "VRChat에서 사용할 수 있는 자세 26종을 제공합니다. 여성용과 남성용 세트에는 각각 의자 자세 3종과 바닥 자세 6종이 있으며, 눕거나 절하는 자세 8종은 공통입니다.",
     "8d1a87061e3c580f": "## 사용 방법과 변경 내역",
     "0fd9428ea358913e": "- [README: 설치·업데이트·설정 방법](Packages/jp.unisakistudio.kawaiisitting/README.md)\n- [변경 내역](Packages/jp.unisakistudio.kawaiisitting/CHANGELOG.md)\n- [BOOTH 상품 페이지](https://yunisaki.booth.pm/items/3611536)",
@@ -65,7 +65,6 @@
     "b84d4589ddb0d9eb": "이 상품은 VN3 라이선스로 작성한 이용 약관에 동의한 뒤 이용해 주세요.",
     "722ecbf57e386e18": "- [日本語 · PDF](Documents/%E5%8F%AF%E6%84%9B%E3%81%84%E5%BA%A7%E3%82%8A%E3%83%84%E3%83%BC%E3%83%AB%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89.pdf)\n- [English · PDF](Documents/KawaiiSettingTermsOfUse%28English%29.pdf)",
     "3e9e4ae5e303de21": "# 변경 내역",
-    "caf8017ba08f7ce1": "## [3.0.0] - 출시 예정",
     "5eb8e3a53a8cce59": "- VPM과 Unisaki Posing System을 지원합니다. 기존 연동 프리팹의 GUID를 유지하고 인터페이스와 설명서를 30개 언어로 제공합니다.",
     "ea4f2e0697a8b4d4": "- VRChat 규정에 맞게 자체 제작한 AnimatorController를 바탕으로 Base 레이어를 다시 만들었습니다.",
     "f99921fa9967d5ef": "- 애니메이션을 개선하고 초기 설정 대화 상자를 추가했습니다.",

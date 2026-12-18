@@ -1,6 +1,6 @@
 # Endringslogg
 
-## [3.0.0] - Ikke utgitt ennå
+## [3.0.0] - 2026-12-18
 
 - Støtte for VPM og Unisaki Posing System er lagt til. Integrasjonsprefabene beholder GUID-ene sine. Grensesnitt og veiledninger er tilgjengelige på 30 språk.
 
