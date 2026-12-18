@@ -51,14 +51,14 @@
       "product": "KawaiiSitting",
       "kind": "readme",
       "source": "KawaiiSitting/Packages/jp.unisakistudio.kawaiisitting/README.md",
-      "source_sha256": "50e0e3509b44a689703d97153cdff30a9dab34936f69dc273162ccd15602869f",
+      "source_sha256": "0311fc17bd24fce581b77a3b4b00e5890853c243bfe84dc892b57e609962db0f",
       "blocks": [
         "9b2dc29face23e6b",
         "0ed3c0e3f44c0565",
         "7a7ea8fe585ee007",
         "c9c13a70d5365847",
         "014aae827a3bded4",
-        "05b11ab6502a8852",
+        "b5b8a69b213aaa98",
         "5eca4cad00ccf3ce",
         "a868577f57db5c0b",
         "67705b6825e884db",
@@ -144,14 +144,14 @@
       "product": "KawaiiSitting",
       "kind": "guide",
       "source": "KawaiiSitting/Packages/jp.unisakistudio.kawaiisitting/README.md",
-      "source_sha256": "50e0e3509b44a689703d97153cdff30a9dab34936f69dc273162ccd15602869f",
+      "source_sha256": "0311fc17bd24fce581b77a3b4b00e5890853c243bfe84dc892b57e609962db0f",
       "blocks": [
         "9b2dc29face23e6b",
         "0ed3c0e3f44c0565",
         "7a7ea8fe585ee007",
         "c9c13a70d5365847",
         "014aae827a3bded4",
-        "05b11ab6502a8852",
+        "b5b8a69b213aaa98",
         "5eca4cad00ccf3ce",
         "a868577f57db5c0b",
         "67705b6825e884db",
@@ -280,9 +280,9 @@
         "KawaiiSitting/guide"
       ]
     },
-    "05b11ab6502a8852": {
+    "b5b8a69b213aaa98": {
       "language": "ja",
-      "text": "1. 現在のシーンを保存して、Unityプロジェクト全体をバックアップします。以降はコピーで作業します。\n2. 旧版を直接導入したアバターは、旧設定を残したまま進めます。連携用Prefabを使っていた場合は、元の配置を残します。\n3. 可愛いポーズツールを併用する場合は、ALCOMまたはVCCで先に3.2.1以降に更新します。\n4. 下の導入手順でパッケージの追加を承認し、「旧版の移行」が表示されたら、旧フォルダー`Assets/UniSakiStudio/KawaiiSitting`と隣の`KawaiiSitting.meta`を確認します。自作ファイルや変更されたファイルが見つかると、移動は中止されます。\n5. 「ごみ箱へ移動」を選ぶと、旧フォルダー内の`UserGeneratedData`は先に`Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`に移され、アバターからの参照が保たれます。その後、旧フォルダーと.metaがごみ箱に移され、新版の追加が始まります。「キャンセル」を選ぶと旧データを残して中止します。",
+      "text": "1. 現在のシーンを保存して、Unityプロジェクト全体をバックアップします。以降はコピーで作業します。\n2. 旧版を直接導入したアバターは、旧設定を残したまま進めます。連携用Prefabを使っていた場合は、元の配置を残します。\n3. 可愛いポーズツールを併用する場合は、ALCOMまたはVCCで先に3.2.1以降に更新します。\n4. 下の手順でパッケージの追加を承認します。「旧版の移行」が表示されたら、商品名を確認します。アバター用のデータがある場合は移動先も確認します。追加・変更したファイルが見つかると、移行は中止されます。\n5. 「ごみ箱へ移動」を選ぶと、旧フォルダー内に`UserGeneratedData`がある場合は、先に`Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`に移され、アバターからの参照が保たれます。その後、旧フォルダー`Assets/UniSakiStudio/KawaiiSitting`と`KawaiiSitting.meta`がごみ箱に移され、新版の追加が始まります。「キャンセル」を選ぶと旧データを残して中止します。",
       "invariant": false,
       "contexts": [
         "KawaiiSitting/readme",
@@ -910,5 +910,5 @@
       ]
     }
   },
-  "source_sha256": "8833233c93d8199448a6bb20cb6cd7263faa64dd83ceb79cabd80e4027ee38fc"
+  "source_sha256": "feba35d77fc265bede4f1a3391b921a7d48eb0d83dd3cd6fb66e19956751e904"
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "8833233c93d8199448a6bb20cb6cd7263faa64dd83ceb79cabd80e4027ee38fc",
+  "source_sha256": "feba35d77fc265bede4f1a3391b921a7d48eb0d83dd3cd6fb66e19956751e904",
   "translator": "AI contextual translation",
   "translations": {
     "9b2dc29face23e6b": "# Kawaii Sitting",
@@ -11,7 +11,7 @@
     "c040aee682c09a53": "Unity’de poz aracını seçtiğinizde kurulu sürümü Inspector’ın üstünde görebilirsiniz. Kullanım bilgileri paketteki README dosyasında toplanmıştır.",
     "c9c13a70d5365847": "- [BOOTH ürün sayfası](https://yunisaki.booth.pm/items/3611536)\n- [Değişiklik geçmişi](CHANGELOG.md)",
     "014aae827a3bded4": "## Önceki sürümden güncelleme",
-    "05b11ab6502a8852": "1. Geçerli sahneyi kaydedin, Unity projesinin tamamını yedekleyin ve bir kopya üzerinde çalışın.\n2. Eski sürümü doğrudan avatara kurduysanız şimdilik eski ayarları koruyun. Entegrasyon prefabını yerinde bırakın.\n3. Kawaii Posing kullanıyorsanız önce ALCOM veya VCC ile 3.2.1 veya daha yeni bir sürüme güncelleyin.\n4. Yükleyiciyi aşağıda açıklandığı gibi içe aktarın. Eski sürüm algılanırsa `Assets/UniSakiStudio/KawaiiSitting` klasörünü ve yanındaki `KawaiiSitting.meta` dosyasını kontrol edin. Kendi oluşturduğunuz veya değiştirilmiş dosyalar bulunursa taşıma durur.\n5. Yükleyici yalnızca onayınızla, varsa `UserGeneratedData` klasörünü korumak için `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` konumuna taşır. Ardından eski klasörü ve .meta dosyasını Geri Dönüşüm Kutusu’na taşır ve yeni sürümü ekler. İptal ederseniz eski veriler değişmez.",
+    "b5b8a69b213aaa98": "1. Geçerli sahneyi kaydedin, Unity projesinin tamamını yedekleyin ve bir kopya üzerinde çalışın.\n2. Eski sürümü doğrudan avatara kurduysanız şimdilik eski ayarları koruyun. Entegrasyon prefabını yerinde bırakın.\n3. Kawaii Posing kullanıyorsanız önce ALCOM veya VCC ile 3.2.1 veya daha yeni bir sürüme güncelleyin.\n4. Yükleyiciyi aşağıda açıklandığı gibi içe aktarın. “Önceki sürümden geçiş” penceresinde ürün adını kontrol edin. Avatar verileriniz varsa taşınacakları konumu da kontrol edin. Eklenmiş veya değiştirilmiş dosyalar bulunursa geçiş durdurulur.\n5. Yükleyici yalnızca onayınızla, varsa `UserGeneratedData` klasörünü korumak için `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` konumuna taşır. Ardından eski `Assets/UniSakiStudio/KawaiiSitting` klasörünü ve `KawaiiSitting.meta` dosyasını Geri Dönüşüm Kutusu’na taşır ve yeni sürümü ekler. İptal ederseniz eski veriler değişmez.",
     "5eca4cad00ccf3ce": "Eski entegrasyon prefabı ile yenisi aynı GUID değerini kullanır. Bağlantılar geçici olarak kopabilir. Kurulum tamamlanıp eski konumlar ve bağlantılar geri gelene kadar sahnelerin veya prefabların üzerine kaydetmeyin. Zaten yerleştirilmiş bir prefabı tekrar eklemeyin.",
     "a868577f57db5c0b": "**Eski sürümü doğrudan kurduysanız** yeni paketi yükleyin, Hierarchy bölümünde avatara sağ tıklayın ve “Unisaki Studio” → “Kawaii Sitting (Kadın) ekle” veya “Kawaii Sitting (Erkek) ekle” yolunu izleyin. Ön oluşturmadan önce gösterilen ayarları inceleyin ve kaldırılmalarını onaylayın. İptal ederseniz araç avatara eklenmez.",
     "67705b6825e884db": "Bu işlem eski Base katmanı ayarlarını, menüleri ve parametreleri kapsar. Gerekli menü ve parametrelerin kopyaları avatara atanır. Orijinal dosyalar korunur.",

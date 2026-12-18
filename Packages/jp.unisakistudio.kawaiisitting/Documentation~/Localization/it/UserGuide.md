@@ -12,8 +12,8 @@ Scegli tra 26 pose per VRChat. I set femminile e maschile offrono ciascuno 3 pos
 1. Salva la scena corrente, esegui il backup dell’intero progetto Unity e lavora su una copia.
 2. Se hai installato la vecchia versione direttamente sull’avatar, per ora mantieni le sue impostazioni. Lascia il prefab di integrazione al suo posto.
 3. Se usi Kawaii Posing, aggiornalo prima alla versione 3.2.1 o successiva con ALCOM o VCC.
-4. Importa il programma di installazione come indicato sotto. Se rileva la vecchia versione, controlla la cartella `Assets/UniSakiStudio/KawaiiSitting` e il file `KawaiiSitting.meta` accanto alla cartella. Se trova file personali o modificati, interrompe lo spostamento.
-5. Solo con il tuo consenso il programma sposta `UserGeneratedData`, se presente, in `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` per proteggerne i dati. Poi sposta la vecchia cartella e il file .meta nel Cestino e aggiunge la nuova versione. Se annulli, i vecchi dati restano intatti.
+4. Importa il programma di installazione come indicato sotto. In “Migrazione dalla versione precedente” verifica il nome del prodotto e, se sono presenti dati dell’avatar, la loro destinazione. Se vengono rilevati file aggiunti o modificati, la migrazione si interrompe.
+5. Solo con il tuo consenso il programma sposta `UserGeneratedData`, se presente, in `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` per proteggerne i dati. Poi sposta la vecchia cartella `Assets/UniSakiStudio/KawaiiSitting` e il file `KawaiiSitting.meta` nel Cestino e aggiunge la nuova versione. Se annulli, i vecchi dati restano intatti.
 
 Il prefab di integrazione e quello nuovo hanno lo stesso GUID. Durante la migrazione alcuni riferimenti potrebbero interrompersi temporaneamente. Non sovrascrivere scene o prefab finché l’installazione non sarà terminata e le posizioni e i riferimenti originali non saranno ripristinati. Non aggiungere di nuovo un prefab già presente.
 

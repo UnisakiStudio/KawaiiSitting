@@ -12,8 +12,8 @@ Chọn trong 26 tư thế cho VRChat. Bộ nữ và bộ nam đều có 3 tư th
 1. Lưu cảnh hiện tại, sao lưu toàn bộ dự án Unity rồi làm việc trên bản sao.
 2. Nếu trước đây bạn đã cài phiên bản cũ trực tiếp trên avatar, hãy tạm giữ nguyên thiết lập cũ. Giữ prefab tích hợp ở vị trí ban đầu.
 3. Nếu bạn dùng Kawaii Posing, trước tiên hãy cập nhật lên phiên bản 3.2.1 trở lên qua ALCOM hoặc VCC.
-4. Nhập trình cài đặt theo hướng dẫn bên dưới. Nếu phát hiện phiên bản cũ, hãy kiểm tra thư mục `Assets/UniSakiStudio/KawaiiSitting` và tệp `KawaiiSitting.meta` bên cạnh. Khi phát hiện tệp tự tạo hoặc đã sửa đổi, trình cài đặt sẽ dừng việc di chuyển.
-5. Chỉ khi bạn đồng ý, trình cài đặt mới chuyển `UserGeneratedData`, nếu có, đến `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` để bảo vệ dữ liệu. Sau đó, thư mục cũ và tệp .meta được chuyển vào Thùng rác trước khi thêm phiên bản mới. Nếu bạn hủy, dữ liệu cũ sẽ được giữ nguyên.
+4. Nhập trình cài đặt theo hướng dẫn bên dưới. Trong cửa sổ “Chuyển từ phiên bản cũ”, hãy kiểm tra tên sản phẩm. Nếu có dữ liệu avatar, hãy kiểm tra cả nơi dữ liệu sẽ được chuyển đến. Quá trình chuyển sẽ dừng nếu phát hiện tệp đã thêm hoặc chỉnh sửa.
+5. Chỉ khi bạn đồng ý, trình cài đặt mới chuyển `UserGeneratedData`, nếu có, đến `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` để bảo vệ dữ liệu. Sau đó, thư mục cũ `Assets/UniSakiStudio/KawaiiSitting` và tệp `KawaiiSitting.meta` được chuyển vào Thùng rác trước khi thêm phiên bản mới. Nếu bạn hủy, dữ liệu cũ sẽ được giữ nguyên.
 
 Prefab tích hợp cũ và prefab mới dùng chung GUID nên các tham chiếu có thể tạm thời bị ngắt. Không lưu đè cảnh hoặc prefab cho đến khi cài đặt xong và các vị trí cùng tham chiếu ban đầu được khôi phục. Không thêm lại prefab đã có.
 

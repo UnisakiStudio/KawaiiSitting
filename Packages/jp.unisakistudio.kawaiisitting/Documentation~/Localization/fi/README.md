@@ -12,8 +12,8 @@ Valitse 26 VRChat-asennosta. Sekä nais- että miesversiossa on 3 asentoa tuolil
 1. Tallenna nykyinen kohtaus, varmuuskopioi koko Unity-projekti ja työskentele kopiossa.
 2. Jos asensit vanhan version suoraan avatariin, jätä vanhat asetukset toistaiseksi paikoilleen. Säilytä integraatioprefab alkuperäisellä paikallaan.
 3. Jos käytät Kawaii Posingia, päivitä se ensin ALCOMissa tai VCC:ssä versioon 3.2.1 tai uudempaan.
-4. Tuo asennusohjelma alla kuvatulla tavalla. Jos se löytää vanhan version, tarkista kansio `Assets/UniSakiStudio/KawaiiSitting` ja sen vieressä oleva tiedosto `KawaiiSitting.meta`. Omat tai muokatut tiedostot estävät siirron.
-5. Vain luvallasi asennusohjelma siirtää kansion `UserGeneratedData`, jos se on olemassa, talteen sijaintiin `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`. Sen jälkeen se siirtää vanhan kansion ja sen .meta-tiedoston roskakoriin ja lisää uuden version. Jos peruutat, vanhat tiedot säilyvät ennallaan.
+4. Tuo asennusohjelma alla kuvatulla tavalla. Tarkista tuotteen nimi ikkunassa ”Siirtyminen aiemmasta versiosta”. Jos avatarin tietoja on, tarkista myös niiden kohdekansio. Siirto keskeytyy, jos ohjelma löytää lisättyjä tai muokattuja tiedostoja.
+5. Vain luvallasi asennusohjelma siirtää kansion `UserGeneratedData`, jos se on olemassa, talteen sijaintiin `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`. Sen jälkeen se siirtää vanhan kansion `Assets/UniSakiStudio/KawaiiSitting` ja tiedoston `KawaiiSitting.meta` roskakoriin ja lisää uuden version. Jos peruutat, vanhat tiedot säilyvät ennallaan.
 
 Vanhan integraatioprefabin ja uuden prefabin GUID on sama. Viittaukset voivat tilapäisesti katketa. Älä korvaa kohtauksia tai prefabeja ennen kuin asennus on valmis ja alkuperäiset sijainnit ja viittaukset ovat palautuneet. Älä lisää jo paikallaan olevaa prefabia uudelleen.
 

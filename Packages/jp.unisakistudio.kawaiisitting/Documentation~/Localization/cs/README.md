@@ -12,8 +12,8 @@ Vyberte si z 26 póz pro VRChat. Ženská i mužská sada obsahují po 3 pózác
 1. Uložte aktuální scénu, zálohujte celý projekt Unity a pracujte s kopií.
 2. Pokud jste starou verzi nainstalovali přímo na avatara, zatím zachovejte její nastavení. Integrační prefab ponechte na místě.
 3. Používáte-li Kawaii Posing, nejprve ho v ALCOM nebo VCC aktualizujte na verzi 3.2.1 nebo novější.
-4. Importujte instalační program podle pokynů níže. Pokud zjistí starou verzi, zkontrolujte složku `Assets/UniSakiStudio/KawaiiSitting` a soubor `KawaiiSitting.meta` vedle ní. Vlastní nebo upravené soubory přesun zastaví.
-5. Pouze s vaším souhlasem program uloží složku `UserGeneratedData`, pokud existuje, do `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`. Poté přesune starou složku a její soubor .meta do koše a přidá novou verzi. Při zrušení zůstanou původní data beze změny.
+4. Importujte instalační program podle pokynů níže. V okně „Přechod z předchozí verze“ zkontrolujte název produktu. Pokud máte data avatara, zkontrolujte i cílovou složku. Při zjištění přidaných nebo změněných souborů se přenos zastaví.
+5. Pouze s vaším souhlasem program uloží složku `UserGeneratedData`, pokud existuje, do `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`. Poté přesune starou složku `Assets/UniSakiStudio/KawaiiSitting` a soubor `KawaiiSitting.meta` do koše a přidá novou verzi. Při zrušení zůstanou původní data beze změny.
 
 Starý integrační prefab a nový prefab mají stejný GUID. Odkazy mohou dočasně přestat fungovat. Nepřepisujte scény ani prefaby, dokud instalace neskončí a neobnoví se původní umístění a odkazy. Již umístěný prefab znovu nepřidávejte.
 

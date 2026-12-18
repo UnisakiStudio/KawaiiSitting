@@ -4,60 +4,62 @@ on:
   workflow_dispatch:
 
 jobs:
-
-  # Build and release the Package
-  # If the repository is not configured properly, this job will be skipped
   build:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
     runs-on: ubuntu-22.04
     permissions:
       contents: write
     env:
-      packagePath: Packages/jp.unisakistudio.kawaiisitting
-    if: github.ref == 'refs/heads/main'
+      PACKAGE_NAME: ${{ vars.PACKAGE_NAME }}
+      packagePath: Packages/${{ vars.PACKAGE_NAME }}
     steps:
-
-      # Checkout Local Repository
       - name: Checkout
         uses: actions/checkout@3df4ab11eba7bda6032a0b82a6bb43b11571feac
 
-      # Get the Package version based on the package.json file
-      - name: Get Version
-        id: version
-        uses: zoexx/github-action-json-file-properties@b9f36ce6ee6fe2680cd3c32b2c62e22eade7e590
-        with: 
-            file_path: "${{ env.packagePath }}/package.json"
-            prop_path: "version"
-    
-      # Configure the Environment Variables needed for releasing the Package
-      - name: Set Environment Variables
+      - name: Validate PACKAGE_NAME and prepare release filenames
+        shell: python
         run: |
-          echo "zipFile=jp.unisakistudio.kawaiisitting-${{ steps.version.outputs.value }}".zip >> $GITHUB_ENV
-          echo "unityPackage=jp.unisakistudio.kawaiisitting-${{ steps.version.outputs.value }}.unitypackage" >> $GITHUB_ENV
-          echo "version=${{ steps.version.outputs.value }}" >> $GITHUB_ENV
+          import json, os, re
+          from pathlib import Path
+          name = os.environ["PACKAGE_NAME"]
+          source = json.loads(Path("source.json").read_bytes())
+          if not re.fullmatch(r"jp\.unisakistudio\.[a-z0-9]+", name) or name != source["id"]:
+              raise SystemExit("Set the Actions variable PACKAGE_NAME to the id from source.json")
+          manifest = json.loads((Path("Packages") / name / "package.json").read_bytes())
+          if manifest["name"] != name:
+              raise SystemExit("PACKAGE_NAME differs from package.json")
+          version = manifest["version"]
+          if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+(?:-[0-9A-Za-z.-]+)?", version):
+              raise SystemExit("Invalid package version")
+          stem = f"{name}-{version}"
+          with open(os.environ["GITHUB_ENV"], "a", encoding="utf-8") as output:
+              print(f"zipFile={stem}.zip", file=output)
+              print(f"unityPackage={stem}.unitypackage", file=output)
+              print(f"version={version}", file=output)
 
       # Zip the Package for release
       - name: Create Package Zip
         working-directory: "${{ env.packagePath }}"
         run: zip -r "${{ github.workspace }}/${{ env.zipFile }}" .
-      
+
       # Build a list of .meta files for future use
       - name: Track Package Meta Files
         run: find "${{ env.packagePath }}/" -name \*.meta >> metaList
-      
+
       # Make a UnityPackage version of the Package for release
       - name: Create UnityPackage
         uses: pCYSl5EDgo/create-unitypackage@cfcd3cf0391a5ef1306342794866a9897c32af0b
         with:
           package-path: ${{ env.unityPackage }}
           include-files: metaList
-      
-      # Make a release tag of the version from the package.json file 
+
+      # Make a release tag of the version from the package.json file
       - name: Create Tag
         id: tag_version
         uses: rickstaa/action-create-tag@88dbf7ff6fe2405f8e8f6c6fdfd78829bc631f83
         with:
           tag: "${{ env.version }}"
-      
+
       # Publish the Release to GitHub
       - name: Make Release
         uses: softprops/action-gh-release@de2c0eb89ae2a093876385947365aca7b0e5f844

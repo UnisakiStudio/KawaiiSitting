@@ -12,8 +12,8 @@ VRChat에서 사용할 수 있는 자세 26종을 제공합니다. 여성용과 
 1. 현재 씬을 저장하고 Unity 프로젝트 전체를 백업한 뒤 복사본에서 작업합니다.
 2. 아바타에 이전 버전을 직접 설치했다면 기존 설정을 그대로 둡니다. 연동용 프리팹도 원래 위치에 둡니다.
 3. Kawaii Posing도 사용한다면 먼저 ALCOM 또는 VCC에서 3.2.1 이상으로 업데이트합니다.
-4. 아래 절차에 따라 설치 프로그램을 임포트합니다. 이전 버전이 감지되면 기존 폴더 `Assets/UniSakiStudio/KawaiiSitting`와 그 옆의 `KawaiiSitting.meta` 파일을 확인합니다. 직접 만든 파일이나 수정된 파일이 발견되면 이동이 중단됩니다.
-5. 동의한 경우에만 설치 프로그램이 `UserGeneratedData` 폴더가 있으면 `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`로 옮겨 보호합니다. 그다음 기존 폴더와 .meta 파일을 휴지통으로 옮기고 새 버전을 추가합니다. 취소하면 기존 데이터가 그대로 유지됩니다.
+4. 아래 절차에 따라 설치 프로그램을 임포트합니다. ‘이전 버전에서 마이그레이션’ 창이 나타나면 상품명을 확인합니다. 아바타용 데이터가 있으면 옮길 위치도 확인합니다. 추가하거나 수정한 파일이 발견되면 이전 작업이 중단됩니다.
+5. 동의한 경우에만 설치 프로그램이 `UserGeneratedData` 폴더가 있으면 `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`로 옮겨 보호합니다. 그다음 기존 폴더 `Assets/UniSakiStudio/KawaiiSitting`와 파일 `KawaiiSitting.meta`를 휴지통으로 옮기고 새 버전을 추가합니다. 취소하면 기존 데이터가 그대로 유지됩니다.
 
 기존 연동용 프리팹과 새 프리팹은 GUID가 같아 이전 중에 참조가 일시적으로 끊길 수 있습니다. 설치가 완료되고 원래 배치와 참조가 복구될 때까지 씬이나 프리팹을 덮어쓰지 마세요. 이미 배치한 프리팹은 다시 추가할 필요가 없습니다.
 

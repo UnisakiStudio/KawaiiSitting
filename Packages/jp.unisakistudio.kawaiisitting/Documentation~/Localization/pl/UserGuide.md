@@ -12,8 +12,8 @@ Wybierz jedną z 26 póz do VRChat. Zestawy żeński i męski zawierają po 3 po
 1. Zapisz bieżącą scenę, utwórz kopię zapasową całego projektu Unity i pracuj na kopii.
 2. Jeśli poprzednią wersję zainstalowano bezpośrednio na awatarze, na razie zachowaj stare ustawienia. Pozostaw prefab integracyjny na miejscu.
 3. Jeśli używasz Kawaii Posing, najpierw zaktualizuj je do wersji 3.2.1 lub nowszej przez ALCOM lub VCC.
-4. Zaimportuj instalator zgodnie z poniższą instrukcją. Jeśli wykryje starą wersję, sprawdź folder `Assets/UniSakiStudio/KawaiiSitting` i znajdujący się obok plik `KawaiiSitting.meta`. Jeśli znajdzie własne lub zmodyfikowane pliki, wstrzyma przenoszenie.
-5. Tylko za twoją zgodą instalator przeniesie folder `UserGeneratedData`, jeśli istnieje, do `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`, aby zachować dane. Następnie przeniesie stary folder i jego plik .meta do Kosza i doda nową wersję. Anulowanie pozostawi stare dane bez zmian.
+4. Zaimportuj instalator zgodnie z poniższą instrukcją. W oknie „Migracja z poprzedniej wersji” sprawdź nazwę produktu oraz folder docelowy danych awatara, jeśli takie dane istnieją. Wykrycie dodanych lub zmienionych plików zatrzymuje migrację.
+5. Tylko za twoją zgodą instalator przeniesie folder `UserGeneratedData`, jeśli istnieje, do `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`, aby zachować dane. Następnie przeniesie stary folder `Assets/UniSakiStudio/KawaiiSitting` i plik `KawaiiSitting.meta` do Kosza i doda nową wersję. Anulowanie pozostawi stare dane bez zmian.
 
 Prefab integracyjny i jego następca mają ten sam GUID. Odwołania mogą tymczasowo nie działać. Nie nadpisuj scen ani prefabów do czasu zakończenia instalacji i przywrócenia pierwotnego rozmieszczenia oraz odwołań. Nie dodawaj ponownie już umieszczonego prefabu.
 

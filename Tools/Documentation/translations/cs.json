@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "8833233c93d8199448a6bb20cb6cd7263faa64dd83ceb79cabd80e4027ee38fc",
+  "source_sha256": "feba35d77fc265bede4f1a3391b921a7d48eb0d83dd3cd6fb66e19956751e904",
   "translator": "AI contextual translation",
   "translations": {
     "9b2dc29face23e6b": "# Kawaii Sitting",
@@ -11,7 +11,7 @@
     "c040aee682c09a53": "Nainstalovaná verze se zobrazuje nahoře v Inspectoru po výběru nástroje pro pózy v Unity. Pokyny jsou shrnuté v README uvnitř balíčku.",
     "c9c13a70d5365847": "- [Stránka produktu na BOOTH](https://yunisaki.booth.pm/items/3611536)\n- [Historie změn](CHANGELOG.md)",
     "014aae827a3bded4": "## Aktualizace ze starší verze",
-    "05b11ab6502a8852": "1. Uložte aktuální scénu, zálohujte celý projekt Unity a pracujte s kopií.\n2. Pokud jste starou verzi nainstalovali přímo na avatara, zatím zachovejte její nastavení. Integrační prefab ponechte na místě.\n3. Používáte-li Kawaii Posing, nejprve ho v ALCOM nebo VCC aktualizujte na verzi 3.2.1 nebo novější.\n4. Importujte instalační program podle pokynů níže. Pokud zjistí starou verzi, zkontrolujte složku `Assets/UniSakiStudio/KawaiiSitting` a soubor `KawaiiSitting.meta` vedle ní. Vlastní nebo upravené soubory přesun zastaví.\n5. Pouze s vaším souhlasem program uloží složku `UserGeneratedData`, pokud existuje, do `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`. Poté přesune starou složku a její soubor .meta do koše a přidá novou verzi. Při zrušení zůstanou původní data beze změny.",
+    "b5b8a69b213aaa98": "1. Uložte aktuální scénu, zálohujte celý projekt Unity a pracujte s kopií.\n2. Pokud jste starou verzi nainstalovali přímo na avatara, zatím zachovejte její nastavení. Integrační prefab ponechte na místě.\n3. Používáte-li Kawaii Posing, nejprve ho v ALCOM nebo VCC aktualizujte na verzi 3.2.1 nebo novější.\n4. Importujte instalační program podle pokynů níže. V okně „Přechod z předchozí verze“ zkontrolujte název produktu. Pokud máte data avatara, zkontrolujte i cílovou složku. Při zjištění přidaných nebo změněných souborů se přenos zastaví.\n5. Pouze s vaším souhlasem program uloží složku `UserGeneratedData`, pokud existuje, do `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`. Poté přesune starou složku `Assets/UniSakiStudio/KawaiiSitting` a soubor `KawaiiSitting.meta` do koše a přidá novou verzi. Při zrušení zůstanou původní data beze změny.",
     "5eca4cad00ccf3ce": "Starý integrační prefab a nový prefab mají stejný GUID. Odkazy mohou dočasně přestat fungovat. Nepřepisujte scény ani prefaby, dokud instalace neskončí a neobnoví se původní umístění a odkazy. Již umístěný prefab znovu nepřidávejte.",
     "a868577f57db5c0b": "**Po přímé instalaci staré verze** nainstalujte nový balíček, klikněte pravým tlačítkem na avatara v Hierarchy a vyberte “Unisaki Studio” → “Přidat Kawaii Sitting (žena)” nebo “Přidat Kawaii Sitting (muž)”. Před předgenerováním zkontrolujte zobrazená nastavení a potvrďte jejich odebrání. Pokud akci zrušíte, nástroj se k avatarovi nepřidá.",
     "67705b6825e884db": "Operace se týká starého nastavení vrstvy Base, nabídek a parametrů. Avatarovi se přiřadí kopie potřebných nabídek a parametrů. Původní soubory zůstanou zachovány.",

@@ -12,8 +12,8 @@ Pilih dari 26 pose untuk VRChat. Set perempuan dan laki-laki masing-masing beris
 1. Simpan scene saat ini, cadangkan seluruh proyek Unity, lalu gunakan salinannya untuk bekerja.
 2. Jika Anda memasang versi lama langsung pada avatar, biarkan pengaturan lama untuk saat ini. Biarkan prefab integrasi di posisi semula.
 3. Jika menggunakan Kawaii Posing, perbarui dahulu ke versi 3.2.1 atau lebih baru melalui ALCOM atau VCC.
-4. Impor penginstal sesuai petunjuk di bawah ini. Jika versi lama terdeteksi, periksa folder `Assets/UniSakiStudio/KawaiiSitting` dan berkas `KawaiiSitting.meta` di sebelahnya. Jika ditemukan berkas buatan Anda atau berkas yang telah diubah, pemindahan dihentikan.
-5. Hanya dengan persetujuan Anda, penginstal akan memindahkan `UserGeneratedData`, jika ada, ke `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` agar data tetap aman. Setelah itu, folder lama dan berkas .meta dipindahkan ke Keranjang Sampah, lalu versi baru ditambahkan. Jika dibatalkan, data lama tetap utuh.
+4. Impor penginstal sesuai petunjuk di bawah ini. Di jendela “Migrasi dari versi sebelumnya”, periksa nama produk dan, jika ada data avatar, lokasi tujuannya. Migrasi berhenti jika penginstal menemukan berkas yang ditambahkan atau diubah.
+5. Hanya dengan persetujuan Anda, penginstal akan memindahkan `UserGeneratedData`, jika ada, ke `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` agar data tetap aman. Setelah itu, folder lama `Assets/UniSakiStudio/KawaiiSitting` dan berkas `KawaiiSitting.meta` dipindahkan ke Keranjang Sampah, lalu versi baru ditambahkan. Jika dibatalkan, data lama tetap utuh.
 
 Prefab integrasi lama dan prefab baru memiliki GUID yang sama. Referensi mungkin terputus sementara. Jangan timpa scene atau prefab sebelum penginstalan selesai dan posisi serta referensi semula pulih. Jangan tambahkan lagi prefab yang sudah ada.
 

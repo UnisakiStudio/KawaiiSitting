@@ -12,8 +12,8 @@
 1. 儲存目前的場景，備份整個 Unity 專案，並在副本中操作。
 2. 如果你曾在虛擬化身上直接安裝舊版，請暫時保留舊設定。如果使用了連動 Prefab，請保留原有位置。
 3. 如果你也使用 Kawaii Posing，請先透過 ALCOM 或 VCC 將其更新至 3.2.1 或更新版本。
-4. 依照下方步驟匯入安裝程式。如果偵測到舊版，請核對舊資料夾 `Assets/UniSakiStudio/KawaiiSitting` 和旁邊的 `KawaiiSitting.meta`。如果發現自行建立或修改過的檔案，安裝程式會停止移動。
-5. 只有在你同意後，安裝程式才會先將現有的 `UserGeneratedData` 移至 `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` 加以保護，再將舊資料夾和對應的 .meta 檔案移至資源回收筒，然後新增新版。如果取消，舊資料會保留原樣。
+4. 依照下方步驟匯入安裝程式。出現「移轉舊版」時，請核對商品名稱。如果有虛擬形象資料，也請確認資料的儲存位置。如果偵測到新增或修改過的檔案，移轉作業會中止。
+5. 只有在你同意後，安裝程式才會先將現有的 `UserGeneratedData` 移至 `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` 加以保護，再將舊資料夾 `Assets/UniSakiStudio/KawaiiSitting` 和對應的 `KawaiiSitting.meta` 檔案移至資源回收筒，然後新增新版。如果取消，舊資料會保留原樣。
 
 舊連動 Prefab 和新版 Prefab 使用相同的 GUID。移轉期間，參照可能暫時失效。在安裝完成且原有位置和參照恢復之前，請勿覆寫場景或 Prefab。已有的 Prefab 無須重複新增。
 
