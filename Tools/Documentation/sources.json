@@ -51,15 +51,18 @@
       "product": "KawaiiSitting",
       "kind": "readme",
       "source": "KawaiiSitting/Packages/jp.unisakistudio.kawaiisitting/README.md",
-      "source_sha256": "9f40e1f4151d48bc1d119722d06c6015a0071cdcb99c63d2aec33231e43d98d5",
+      "source_sha256": "50e0e3509b44a689703d97153cdff30a9dab34936f69dc273162ccd15602869f",
       "blocks": [
         "9b2dc29face23e6b",
         "0ed3c0e3f44c0565",
         "7a7ea8fe585ee007",
         "c9c13a70d5365847",
         "014aae827a3bded4",
-        "9095f135d1ee6945",
+        "05b11ab6502a8852",
         "5eca4cad00ccf3ce",
+        "a868577f57db5c0b",
+        "67705b6825e884db",
+        "934c83e51a18a180",
         "e365c0379b008026",
         "afd5a99391c0794f",
         "3d4d118d42fa5344",
@@ -141,15 +144,18 @@
       "product": "KawaiiSitting",
       "kind": "guide",
       "source": "KawaiiSitting/Packages/jp.unisakistudio.kawaiisitting/README.md",
-      "source_sha256": "9f40e1f4151d48bc1d119722d06c6015a0071cdcb99c63d2aec33231e43d98d5",
+      "source_sha256": "50e0e3509b44a689703d97153cdff30a9dab34936f69dc273162ccd15602869f",
       "blocks": [
         "9b2dc29face23e6b",
         "0ed3c0e3f44c0565",
         "7a7ea8fe585ee007",
         "c9c13a70d5365847",
         "014aae827a3bded4",
-        "9095f135d1ee6945",
+        "05b11ab6502a8852",
         "5eca4cad00ccf3ce",
+        "a868577f57db5c0b",
+        "67705b6825e884db",
+        "934c83e51a18a180",
         "e365c0379b008026",
         "afd5a99391c0794f",
         "3d4d118d42fa5344",
@@ -274,9 +280,9 @@
         "KawaiiSitting/guide"
       ]
     },
-    "9095f135d1ee6945": {
+    "05b11ab6502a8852": {
       "language": "ja",
-      "text": "1. Unityプロジェクト全体をバックアップし、コピーで作業します。\n2. 旧版の設定画面から直接導入した場合は、アバターから旧設定を外してシーンを保存します。連携用Prefabを配置した場合は、元の配置を残します。\n3. 可愛いポーズツールを併用する場合は、ALCOMまたはVCCで先に3.2.1以降に更新します。\n4. 下の導入手順でパッケージの追加を承認し、「旧版の移行」が表示されたら、旧フォルダー`Assets/UniSakiStudio/KawaiiSitting`と隣の`KawaiiSitting.meta`を確認します。自作ファイルや変更されたファイルが見つかると、移動は中止されます。\n5. 「ごみ箱へ移動」を選ぶと、旧フォルダー内の`UserGeneratedData`は先に`Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`に移され、アバターからの参照が保たれます。その後、旧フォルダーと.metaがごみ箱に移され、新版の追加が始まります。「キャンセル」を選ぶと旧データを残して中止します。",
+      "text": "1. 現在のシーンを保存して、Unityプロジェクト全体をバックアップします。以降はコピーで作業します。\n2. 旧版を直接導入したアバターは、旧設定を残したまま進めます。連携用Prefabを使っていた場合は、元の配置を残します。\n3. 可愛いポーズツールを併用する場合は、ALCOMまたはVCCで先に3.2.1以降に更新します。\n4. 下の導入手順でパッケージの追加を承認し、「旧版の移行」が表示されたら、旧フォルダー`Assets/UniSakiStudio/KawaiiSitting`と隣の`KawaiiSitting.meta`を確認します。自作ファイルや変更されたファイルが見つかると、移動は中止されます。\n5. 「ごみ箱へ移動」を選ぶと、旧フォルダー内の`UserGeneratedData`は先に`Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`に移され、アバターからの参照が保たれます。その後、旧フォルダーと.metaがごみ箱に移され、新版の追加が始まります。「キャンセル」を選ぶと旧データを残して中止します。",
       "invariant": false,
       "contexts": [
         "KawaiiSitting/readme",
@@ -286,6 +292,33 @@
     "5eca4cad00ccf3ce": {
       "language": "ja",
       "text": "旧連携用Prefabと新版のPrefabは同じGUIDを使うため、移行中は参照が一時的に切れる場合があります。導入が完了し、元の配置と参照先が戻るまで、シーンやPrefabを上書き保存しないでください。配置済みのPrefabは再度追加する必要はありません。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "a868577f57db5c0b": {
+      "language": "ja",
+      "text": "**旧版を直接導入した場合**は、新版のインストール後にHierarchyでアバターを右クリックし、「ゆにさきスタジオ」から「可愛い座りツール追加（女）」または「可愛い座りツール追加（男）」を選びます。プレビルドの前に表示される対象を確認して、旧設定の取り除きに同意します。キャンセルすると、アバターへの追加は中止されます。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "67705b6825e884db": {
+      "language": "ja",
+      "text": "対象は旧版のBaseレイヤー設定と、旧版が追加したメニューやパラメーターです。必要なメニューとパラメーターのコピーがアバターに割り当てられ、元のメニューとパラメーターのファイルは残ります。",
+      "invariant": false,
+      "contexts": [
+        "KawaiiSitting/readme",
+        "KawaiiSitting/guide"
+      ]
+    },
+    "934c83e51a18a180": {
+      "language": "ja",
+      "text": "新版をすでに配置している場合は、アバターまたは可愛い座りツールのInspectorから旧設定を取り除けます。旧版を他商品と併用していた場合などは、設定をまとめて取り除かず、画面の案内に従ってください。",
       "invariant": false,
       "contexts": [
         "KawaiiSitting/readme",
@@ -877,5 +910,5 @@
       ]
     }
   },
-  "source_sha256": "9f396624d6e4d496c658e96f690ed16d0c6cfc328d98c07fa319d6fa1b49de7a"
+  "source_sha256": "8833233c93d8199448a6bb20cb6cd7263faa64dd83ceb79cabd80e4027ee38fc"
 }

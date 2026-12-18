@@ -19,13 +19,16 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 </ul>
 <h2>從舊版本更新</h2>
 <ol>
-<li>備份整個 Unity 專案，並在副本中操作。</li>
-<li>如果你曾透過舊版設定視窗直接新增工具，請從虛擬化身移除舊設定並儲存場景。如果你使用了連動 Prefab，請保留原有位置。</li>
+<li>儲存目前的場景，備份整個 Unity 專案，並在副本中操作。</li>
+<li>如果你曾在虛擬化身上直接安裝舊版，請暫時保留舊設定。如果使用了連動 Prefab，請保留原有位置。</li>
 <li>如果你也使用 Kawaii Posing，請先透過 ALCOM 或 VCC 將其更新至 3.2.1 或更新版本。</li>
 <li>依照下方步驟匯入安裝程式。如果偵測到舊版，請核對舊資料夾 <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> 和旁邊的 <code dir="ltr">KawaiiSitting.meta</code>。如果發現自行建立或修改過的檔案，安裝程式會停止移動。</li>
 <li>只有在你同意後，安裝程式才會先將現有的 <code dir="ltr">UserGeneratedData</code> 移至 <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData</code> 加以保護，再將舊資料夾和對應的 .meta 檔案移至資源回收筒，然後新增新版。如果取消，舊資料會保留原樣。</li>
 </ol>
 <p>舊連動 Prefab 和新版 Prefab 使用相同的 GUID。移轉期間，參照可能暫時失效。在安裝完成且原有位置和參照恢復之前，請勿覆寫場景或 Prefab。已有的 Prefab 無須重複新增。</p>
+<p><strong>如果你曾直接安裝舊版</strong>，請先安裝新版套件，再於 Hierarchy 中以滑鼠右鍵按一下虛擬化身，選擇“Unisaki Studio” → “加入Kawaii Sitting（女）”或“加入Kawaii Sitting（男）”。預先建置前，請核對列出的舊設定並確認移除。如果取消，工具就不會加入虛擬化身。</p>
+<p>這項操作涉及舊版的 Base 圖層設定、選單和參數。系統會將所需的選單和參數副本指派給虛擬化身，並保留原始檔案。</p>
+<p>如果已經加入新版工具，可在虛擬化身或 Kawaii Sitting 的 Inspector 中移除舊設定。如果舊設定也與其他產品共用，請依照畫面指示操作，不要一次移除所有設定。</p>
 <h2>安裝方法</h2>
 <ol>
 <li>解壓縮購買的 ZIP 檔，將 <code dir="ltr">可愛い座りツール.unitypackage</code> 匯入 Unity。依照提示設定授權並安裝套件。</li>

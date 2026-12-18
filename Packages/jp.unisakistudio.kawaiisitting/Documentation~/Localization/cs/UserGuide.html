@@ -19,13 +19,16 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 </ul>
 <h2>Aktualizace ze starší verze</h2>
 <ol>
-<li>Zálohujte celý projekt Unity a pracujte s kopií.</li>
-<li>Pokud jste nástroj přidali přímo ve starém okně nastavení, odeberte z avatara staré nastavení a uložte scénu. Pokud jste použili integrační prefab, ponechte ho na místě.</li>
+<li>Uložte aktuální scénu, zálohujte celý projekt Unity a pracujte s kopií.</li>
+<li>Pokud jste starou verzi nainstalovali přímo na avatara, zatím zachovejte její nastavení. Integrační prefab ponechte na místě.</li>
 <li>Používáte-li Kawaii Posing, nejprve ho v ALCOM nebo VCC aktualizujte na verzi 3.2.1 nebo novější.</li>
 <li>Importujte instalační program podle pokynů níže. Pokud zjistí starou verzi, zkontrolujte složku <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> a soubor <code dir="ltr">KawaiiSitting.meta</code> vedle ní. Vlastní nebo upravené soubory přesun zastaví.</li>
 <li>Pouze s vaším souhlasem program uloží složku <code dir="ltr">UserGeneratedData</code>, pokud existuje, do <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData</code>. Poté přesune starou složku a její soubor .meta do koše a přidá novou verzi. Při zrušení zůstanou původní data beze změny.</li>
 </ol>
 <p>Starý integrační prefab a nový prefab mají stejný GUID. Odkazy mohou dočasně přestat fungovat. Nepřepisujte scény ani prefaby, dokud instalace neskončí a neobnoví se původní umístění a odkazy. Již umístěný prefab znovu nepřidávejte.</p>
+<p><strong>Po přímé instalaci staré verze</strong> nainstalujte nový balíček, klikněte pravým tlačítkem na avatara v Hierarchy a vyberte “Unisaki Studio” → “Přidat Kawaii Sitting (žena)” nebo “Přidat Kawaii Sitting (muž)”. Před předgenerováním zkontrolujte zobrazená nastavení a potvrďte jejich odebrání. Pokud akci zrušíte, nástroj se k avatarovi nepřidá.</p>
+<p>Operace se týká starého nastavení vrstvy Base, nabídek a parametrů. Avatarovi se přiřadí kopie potřebných nabídek a parametrů. Původní soubory zůstanou zachovány.</p>
+<p>Pokud už je nový nástroj na místě, můžete stará nastavení odebrat v okně Inspector avatara nebo Kawaii Sitting. Používají-li je i jiné produkty, postupujte podle pokynů na obrazovce a neodebírejte vše najednou.</p>
 <h2>Instalace</h2>
 <ol>
 <li>Rozbalte zakoupený soubor ZIP a importujte <code dir="ltr">可愛い座りツール.unitypackage</code> do Unity. Podle pokynů nastavte licenci a balíčky.</li>

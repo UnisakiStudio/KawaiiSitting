@@ -19,13 +19,16 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 </ul>
 <h2>Aktualisierung älterer Versionen</h2>
 <ol>
-<li>Sichere dein gesamtes Unity-Projekt und arbeite mit einer Kopie.</li>
-<li>Hast du das Tool direkt über das alte Einrichtungsfenster hinzugefügt, entferne die alten Einstellungen vom Avatar und speichere die Szene. Lass ein bereits platziertes Integrations-Prefab an seinem Platz.</li>
+<li>Speichere die aktuelle Szene, sichere dein gesamtes Unity-Projekt und arbeite mit einer Kopie.</li>
+<li>Hast du die alte Version direkt dem Avatar hinzugefügt, behalte ihre Einstellungen zunächst bei. Lass ein vorhandenes Integrations-Prefab an seinem Platz.</li>
 <li>Falls du Kawaii Posing nutzt, aktualisiere es zuerst in ALCOM oder VCC auf 3.2.1 oder höher.</li>
 <li>Importiere das Installationsprogramm wie unten beschrieben. Erkennt es die alte Version, prüfe den Ordner <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> und die danebenliegende Datei <code dir="ltr">KawaiiSitting.meta</code>. Bei selbst erstellten oder geänderten Dateien wird der Vorgang gestoppt.</li>
 <li>Nur mit deiner Zustimmung wird <code dir="ltr">UserGeneratedData</code>, falls vorhanden, zur Sicherung nach <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData</code> verschoben. Anschließend verschiebt das Installationsprogramm den alten Ordner und die .meta-Datei in den Papierkorb und fügt die neue Version hinzu. Beim Abbrechen bleiben die alten Daten erhalten.</li>
 </ol>
 <p>Das bisherige Integrations-Prefab und das neue Prefab haben dieselbe GUID. Verweise können vorübergehend fehlen. Überschreibe Szenen oder Prefabs erst, wenn die Installation abgeschlossen ist und die ursprüngliche Platzierung und alle Verweise wiederhergestellt sind. Füge vorhandene Prefabs nicht erneut hinzu.</p>
+<p><strong>Bei einer Direktinstallation der alten Version</strong> installierst du das neue Paket, klickst in der Hierarchy mit der rechten Maustaste auf den Avatar und wählst “Unisaki Studio” → “Kawaii Sitting (weiblich) hinzufügen” oder “Kawaii Sitting (männlich) hinzufügen”. Prüfe vor der Vorberechnung die angezeigten Einstellungen und bestätige das Entfernen. Beim Abbrechen wird das Tool dem Avatar nicht hinzugefügt.</p>
+<p>Betroffen sind die alten Einstellungen des Base-Layers, Menüs und Parameter. Dem Avatar werden Kopien der benötigten Menüs und Parameter zugewiesen. Die Originaldateien bleiben erhalten.</p>
+<p>Ist das neue Tool schon vorhanden, kannst du die alten Einstellungen im Inspector des Avatars oder von Kawaii Sitting entfernen. Bei Einstellungen, die auch andere Produkte nutzen, folge den Hinweisen auf dem Bildschirm, ohne alles auf einmal zu entfernen.</p>
 <h2>Installation</h2>
 <ol>
 <li>Entpacke die gekaufte ZIP-Datei und importiere <code dir="ltr">可愛い座りツール.unitypackage</code> in Unity. Folge den Anweisungen zur Einrichtung der Lizenz und der Pakete.</li>

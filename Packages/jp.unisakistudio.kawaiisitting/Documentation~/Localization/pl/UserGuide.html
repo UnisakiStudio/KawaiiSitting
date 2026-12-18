@@ -19,13 +19,16 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 </ul>
 <h2>Aktualizacja ze starszej wersji</h2>
 <ol>
-<li>Utwórz kopię zapasową całego projektu Unity i pracuj na kopii.</li>
-<li>Jeśli narzędzie dodano bezpośrednio przez stare okno konfiguracji, usuń stare ustawienia z awatara i zapisz scenę. Jeśli użyto prefabu integracyjnego, pozostaw go na miejscu.</li>
+<li>Zapisz bieżącą scenę, utwórz kopię zapasową całego projektu Unity i pracuj na kopii.</li>
+<li>Jeśli poprzednią wersję zainstalowano bezpośrednio na awatarze, na razie zachowaj stare ustawienia. Pozostaw prefab integracyjny na miejscu.</li>
 <li>Jeśli używasz Kawaii Posing, najpierw zaktualizuj je do wersji 3.2.1 lub nowszej przez ALCOM lub VCC.</li>
 <li>Zaimportuj instalator zgodnie z poniższą instrukcją. Jeśli wykryje starą wersję, sprawdź folder <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> i znajdujący się obok plik <code dir="ltr">KawaiiSitting.meta</code>. Jeśli znajdzie własne lub zmodyfikowane pliki, wstrzyma przenoszenie.</li>
 <li>Tylko za twoją zgodą instalator przeniesie folder <code dir="ltr">UserGeneratedData</code>, jeśli istnieje, do <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData</code>, aby zachować dane. Następnie przeniesie stary folder i jego plik .meta do Kosza i doda nową wersję. Anulowanie pozostawi stare dane bez zmian.</li>
 </ol>
 <p>Prefab integracyjny i jego następca mają ten sam GUID. Odwołania mogą tymczasowo nie działać. Nie nadpisuj scen ani prefabów do czasu zakończenia instalacji i przywrócenia pierwotnego rozmieszczenia oraz odwołań. Nie dodawaj ponownie już umieszczonego prefabu.</p>
+<p><strong>Po bezpośredniej instalacji starej wersji</strong> zainstaluj nowy pakiet, kliknij awatar prawym przyciskiem myszy w Hierarchy i wybierz “Unisaki Studio” → “Dodaj Kawaii Sitting (żeński)” lub “Dodaj Kawaii Sitting (męski)”. Przed budowaniem wstępnym sprawdź wyświetlone ustawienia i potwierdź ich usunięcie. Anulowanie zatrzyma dodawanie narzędzia do awatara.</p>
+<p>Operacja dotyczy starych ustawień warstwy Base, menu i parametrów. Do awatara zostaną przypisane kopie potrzebnych menu i parametrów. Pliki źródłowe pozostaną bez zmian.</p>
+<p>Jeśli nowe narzędzie już dodano, stare ustawienia można usunąć w oknie Inspector awatara lub Kawaii Sitting. Jeśli korzystają z nich również inne produkty, postępuj zgodnie z instrukcjami na ekranie i nie usuwaj wszystkiego naraz.</p>
 <h2>Instalacja</h2>
 <ol>
 <li>Rozpakuj zakupiony plik ZIP i zaimportuj <code dir="ltr">可愛い座りツール.unitypackage</code> do Unity. Skonfiguruj licencję i pakiety zgodnie z instrukcjami.</li>

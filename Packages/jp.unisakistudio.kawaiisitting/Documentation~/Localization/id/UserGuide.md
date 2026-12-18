@@ -9,13 +9,19 @@ Pilih dari 26 pose untuk VRChat. Set perempuan dan laki-laki masing-masing beris
 
 ## Memperbarui dari versi sebelumnya
 
-1. Cadangkan seluruh proyek Unity dan gunakan salinannya untuk bekerja.
-2. Jika Anda menambahkan alat ini langsung melalui jendela pengaturan lama, hapus pengaturan lama dari avatar dan simpan scene. Jika Anda menggunakan prefab integrasi, biarkan di posisi semula.
+1. Simpan scene saat ini, cadangkan seluruh proyek Unity, lalu gunakan salinannya untuk bekerja.
+2. Jika Anda memasang versi lama langsung pada avatar, biarkan pengaturan lama untuk saat ini. Biarkan prefab integrasi di posisi semula.
 3. Jika menggunakan Kawaii Posing, perbarui dahulu ke versi 3.2.1 atau lebih baru melalui ALCOM atau VCC.
 4. Impor penginstal sesuai petunjuk di bawah ini. Jika versi lama terdeteksi, periksa folder `Assets/UniSakiStudio/KawaiiSitting` dan berkas `KawaiiSitting.meta` di sebelahnya. Jika ditemukan berkas buatan Anda atau berkas yang telah diubah, pemindahan dihentikan.
 5. Hanya dengan persetujuan Anda, penginstal akan memindahkan `UserGeneratedData`, jika ada, ke `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` agar data tetap aman. Setelah itu, folder lama dan berkas .meta dipindahkan ke Keranjang Sampah, lalu versi baru ditambahkan. Jika dibatalkan, data lama tetap utuh.
 
 Prefab integrasi lama dan prefab baru memiliki GUID yang sama. Referensi mungkin terputus sementara. Jangan timpa scene atau prefab sebelum penginstalan selesai dan posisi serta referensi semula pulih. Jangan tambahkan lagi prefab yang sudah ada.
+
+**Jika versi lama dipasang langsung**, instal paket baru, lalu klik kanan avatar di Hierarchy dan pilih “Unisaki Studio” → “Tambahkan Kawaii Sitting (Wanita)” atau “Tambahkan Kawaii Sitting (Pria)”. Periksa daftar pengaturan sebelum prabuild dan konfirmasikan penghapusannya. Jika dibatalkan, alat tidak akan ditambahkan ke avatar.
+
+Langkah ini mencakup pengaturan layer Base, menu, dan parameter lama. Avatar akan menggunakan salinan menu dan parameter yang diperlukan. Berkas asli tetap ada.
+
+Jika alat baru sudah ditambahkan, Anda dapat menghapus pengaturan lama melalui Inspector avatar atau Kawaii Sitting. Jika pengaturan lama juga dipakai produk lain, ikuti petunjuk di layar dan jangan menghapus semuanya sekaligus.
 
 ## Cara pemasangan
 

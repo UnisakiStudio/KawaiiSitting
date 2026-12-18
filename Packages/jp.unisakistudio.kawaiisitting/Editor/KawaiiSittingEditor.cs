@@ -18,6 +18,7 @@ namespace jp.unisakistudio.kawaiisittingeditor
             if (!licensed) licensed = HasProductLicense();
             if (licensed)
             {
+                if (KawaiiSittingMigration.Draw(((KawaiiSitting)target).GetAvatar())) return;
                 base.OnInspectorGUI();
                 return;
             }

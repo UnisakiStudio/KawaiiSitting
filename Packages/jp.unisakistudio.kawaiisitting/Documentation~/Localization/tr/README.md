@@ -9,13 +9,19 @@ VRChat için 26 poz arasından seçim yapın. Kadın ve erkek setlerinin her bir
 
 ## Önceki sürümden güncelleme
 
-1. Unity projesinin tamamını yedekleyin ve bir kopyası üzerinde çalışın.
-2. Aracı doğrudan eski kurulum penceresinden eklediyseniz avatardan eski ayarları kaldırıp sahneyi kaydedin. Entegrasyon prefabını kullandıysanız yerinde bırakın.
+1. Geçerli sahneyi kaydedin, Unity projesinin tamamını yedekleyin ve bir kopya üzerinde çalışın.
+2. Eski sürümü doğrudan avatara kurduysanız şimdilik eski ayarları koruyun. Entegrasyon prefabını yerinde bırakın.
 3. Kawaii Posing kullanıyorsanız önce ALCOM veya VCC ile 3.2.1 veya daha yeni bir sürüme güncelleyin.
 4. Yükleyiciyi aşağıda açıklandığı gibi içe aktarın. Eski sürüm algılanırsa `Assets/UniSakiStudio/KawaiiSitting` klasörünü ve yanındaki `KawaiiSitting.meta` dosyasını kontrol edin. Kendi oluşturduğunuz veya değiştirilmiş dosyalar bulunursa taşıma durur.
 5. Yükleyici yalnızca onayınızla, varsa `UserGeneratedData` klasörünü korumak için `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` konumuna taşır. Ardından eski klasörü ve .meta dosyasını Geri Dönüşüm Kutusu’na taşır ve yeni sürümü ekler. İptal ederseniz eski veriler değişmez.
 
 Eski entegrasyon prefabı ile yenisi aynı GUID değerini kullanır. Bağlantılar geçici olarak kopabilir. Kurulum tamamlanıp eski konumlar ve bağlantılar geri gelene kadar sahnelerin veya prefabların üzerine kaydetmeyin. Zaten yerleştirilmiş bir prefabı tekrar eklemeyin.
+
+**Eski sürümü doğrudan kurduysanız** yeni paketi yükleyin, Hierarchy bölümünde avatara sağ tıklayın ve “Unisaki Studio” → “Kawaii Sitting (Kadın) ekle” veya “Kawaii Sitting (Erkek) ekle” yolunu izleyin. Ön oluşturmadan önce gösterilen ayarları inceleyin ve kaldırılmalarını onaylayın. İptal ederseniz araç avatara eklenmez.
+
+Bu işlem eski Base katmanı ayarlarını, menüleri ve parametreleri kapsar. Gerekli menü ve parametrelerin kopyaları avatara atanır. Orijinal dosyalar korunur.
+
+Yeni aracı zaten eklediyseniz eski ayarları avatarın veya Kawaii Sitting’in Inspector penceresinden kaldırabilirsiniz. Aynı ayarları başka ürünler de kullanıyorsa hepsini bir kerede kaldırmadan ekrandaki talimatları izleyin.
 
 ## Kurulum
 

@@ -9,13 +9,19 @@ Kies uit 26 houdingen voor VRChat. De vrouwelijke en mannelijke sets bevatten el
 
 ## Bijwerken vanaf oudere versies
 
-1. Maak een back-up van het hele Unity-project en werk in een kopie.
-2. Heb je de tool rechtstreeks via het oude instellingenvenster toegevoegd, verwijder dan de oude instellingen van de avatar en sla de scène op. Laat een eerder geplaatste integratieprefab staan.
+1. Sla de huidige scène op, maak een back-up van het hele Unity-project en werk in een kopie.
+2. Heb je de oude versie rechtstreeks op de avatar geïnstalleerd, laat de oude instellingen dan voorlopig staan. Laat ook de integratieprefab op zijn plaats.
 3. Gebruik je Kawaii Posing, werk dit dan eerst via ALCOM of VCC bij naar versie 3.2.1 of hoger.
 4. Importeer het installatieprogramma zoals hieronder beschreven. Als het de oude versie herkent, controleer je de map `Assets/UniSakiStudio/KawaiiSitting` en het bestand `KawaiiSitting.meta` ernaast. Eigen of gewijzigde bestanden blokkeren de verplaatsing.
 5. Alleen met jouw toestemming verplaatst het programma de map `UserGeneratedData`, als die bestaat, naar `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` om de gegevens te bewaren. Vervolgens verplaatst het de oude map en het bijbehorende .meta-bestand naar de Prullenbak en voegt het de nieuwe versie toe. Bij annuleren blijven de oude gegevens intact.
 
 De oude integratieprefab en de nieuwe prefab hebben dezelfde GUID. Verwijzingen kunnen tijdelijk wegvallen. Overschrijf geen scènes of prefabs totdat de installatie klaar is en de oorspronkelijke plaatsing en verwijzingen zijn hersteld. Voeg een al geplaatste prefab niet opnieuw toe.
+
+**Bij een rechtstreekse installatie van de oude versie** installeer je het nieuwe pakket, klik je met rechts op de avatar in de Hierarchy en kies je “Unisaki Studio” → “Kawaii Sitting (vrouw) toevoegen” of “Kawaii Sitting (man) toevoegen”. Controleer vóór de voorberekening de getoonde instellingen en bevestig de verwijdering. Als je annuleert, wordt de tool niet aan de avatar toegevoegd.
+
+Dit betreft de oude instellingen van de Base-laag, de menu’s en de parameters. De avatar krijgt kopieën van de benodigde menu’s en parameters. De originele bestanden blijven intact.
+
+Heb je de nieuwe tool al geplaatst, dan kun je de oude instellingen verwijderen in de Inspector van de avatar of van Kawaii Sitting. Gebruiken andere producten dezelfde instellingen, volg dan de aanwijzingen op het scherm en verwijder niet alles tegelijk.
 
 ## Installatie
 

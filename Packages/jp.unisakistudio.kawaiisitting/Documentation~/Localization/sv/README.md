@@ -9,13 +9,19 @@ Välj bland 26 poser för VRChat. De kvinnliga och manliga uppsättningarna har 
 
 ## Uppdatering från tidigare versioner
 
-1. Säkerhetskopiera hela Unity-projektet och arbeta i en kopia.
-2. Om du lade till verktyget direkt via det gamla inställningsfönstret tar du bort de gamla inställningarna från avataren och sparar scenen. Låt en redan placerad integrationsprefab stå kvar.
+1. Spara den aktuella scenen, säkerhetskopiera hela Unity-projektet och arbeta i en kopia.
+2. Om du installerade den gamla versionen direkt på avataren ska du tills vidare behålla inställningarna. Låt integrationsprefaben stå kvar på sin plats.
 3. Om du använder Kawaii Posing uppdaterar du det först till 3.2.1 eller senare i ALCOM eller VCC.
 4. Importera installationsprogrammet enligt nedan. Om det hittar den gamla versionen granskar du mappen `Assets/UniSakiStudio/KawaiiSitting` och filen `KawaiiSitting.meta` intill mappen. Egna eller ändrade filer stoppar flytten.
 5. Först när du godkänner flytten sparas `UserGeneratedData`, om den finns, på `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`. Därefter flyttas den gamla mappen och dess .meta-fil till papperskorgen och den nya versionen läggs till. Om du avbryter lämnas dina gamla data oförändrade.
 
 Den gamla integrationsprefaben och den nya har samma GUID. Referenser kan tillfälligt sluta fungera. Skriv inte över scener eller prefaber förrän installationen är klar och ursprungliga placeringar och referenser har återställts. Lägg inte till en redan placerad prefab igen.
+
+**Om du installerade den gamla versionen direkt** installerar du det nya paketet, högerklickar på avataren i Hierarchy och väljer “Unisaki Studio” → “Lägg till Kawaii Sitting (kvinna)” eller “Lägg till Kawaii Sitting (man)”. Granska de inställningar som visas före förberäkningen och bekräfta att de ska tas bort. Om du avbryter läggs verktyget inte till på avataren.
+
+Detta gäller de gamla inställningarna för Base-lagret, menyerna och parametrarna. Avataren får kopior av de menyer och parametrar som behövs. Originalfilerna bevaras.
+
+Om det nya verktyget redan är på plats kan du ta bort de gamla inställningarna i Inspector för avataren eller Kawaii Sitting. Om andra produkter använder samma inställningar följer du anvisningarna på skärmen utan att ta bort allt på en gång.
 
 ## Installation
 

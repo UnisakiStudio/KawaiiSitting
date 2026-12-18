@@ -19,13 +19,16 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 </ul>
 <h2>Bijwerken vanaf oudere versies</h2>
 <ol>
-<li>Maak een back-up van het hele Unity-project en werk in een kopie.</li>
-<li>Heb je de tool rechtstreeks via het oude instellingenvenster toegevoegd, verwijder dan de oude instellingen van de avatar en sla de scène op. Laat een eerder geplaatste integratieprefab staan.</li>
+<li>Sla de huidige scène op, maak een back-up van het hele Unity-project en werk in een kopie.</li>
+<li>Heb je de oude versie rechtstreeks op de avatar geïnstalleerd, laat de oude instellingen dan voorlopig staan. Laat ook de integratieprefab op zijn plaats.</li>
 <li>Gebruik je Kawaii Posing, werk dit dan eerst via ALCOM of VCC bij naar versie 3.2.1 of hoger.</li>
 <li>Importeer het installatieprogramma zoals hieronder beschreven. Als het de oude versie herkent, controleer je de map <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> en het bestand <code dir="ltr">KawaiiSitting.meta</code> ernaast. Eigen of gewijzigde bestanden blokkeren de verplaatsing.</li>
 <li>Alleen met jouw toestemming verplaatst het programma de map <code dir="ltr">UserGeneratedData</code>, als die bestaat, naar <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData</code> om de gegevens te bewaren. Vervolgens verplaatst het de oude map en het bijbehorende .meta-bestand naar de Prullenbak en voegt het de nieuwe versie toe. Bij annuleren blijven de oude gegevens intact.</li>
 </ol>
 <p>De oude integratieprefab en de nieuwe prefab hebben dezelfde GUID. Verwijzingen kunnen tijdelijk wegvallen. Overschrijf geen scènes of prefabs totdat de installatie klaar is en de oorspronkelijke plaatsing en verwijzingen zijn hersteld. Voeg een al geplaatste prefab niet opnieuw toe.</p>
+<p><strong>Bij een rechtstreekse installatie van de oude versie</strong> installeer je het nieuwe pakket, klik je met rechts op de avatar in de Hierarchy en kies je “Unisaki Studio” → “Kawaii Sitting (vrouw) toevoegen” of “Kawaii Sitting (man) toevoegen”. Controleer vóór de voorberekening de getoonde instellingen en bevestig de verwijdering. Als je annuleert, wordt de tool niet aan de avatar toegevoegd.</p>
+<p>Dit betreft de oude instellingen van de Base-laag, de menu’s en de parameters. De avatar krijgt kopieën van de benodigde menu’s en parameters. De originele bestanden blijven intact.</p>
+<p>Heb je de nieuwe tool al geplaatst, dan kun je de oude instellingen verwijderen in de Inspector van de avatar of van Kawaii Sitting. Gebruiken andere producten dezelfde instellingen, volg dan de aanwijzingen op het scherm en verwijder niet alles tegelijk.</p>
 <h2>Installatie</h2>
 <ol>
 <li>Pak het gekochte ZIP-bestand uit en importeer <code dir="ltr">可愛い座りツール.unitypackage</code> in Unity. Volg de instructies om de licentie en pakketten in te stellen.</li>

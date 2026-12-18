@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "9f396624d6e4d496c658e96f690ed16d0c6cfc328d98c07fa319d6fa1b49de7a",
+  "source_sha256": "8833233c93d8199448a6bb20cb6cd7263faa64dd83ceb79cabd80e4027ee38fc",
   "translator": "AI contextual translation",
   "translations": {
     "9b2dc29face23e6b": "# Kawaii Sitting",
@@ -11,8 +11,11 @@
     "c040aee682c09a53": "Unity에서 포즈 도구를 선택하면 Inspector 상단에서 설치된 버전을 확인할 수 있습니다. 사용 방법은 패키지의 README에 정리되어 있습니다.",
     "c9c13a70d5365847": "- [BOOTH 상품 페이지](https://yunisaki.booth.pm/items/3611536)\n- [변경 내역](CHANGELOG.md)",
     "014aae827a3bded4": "## 이전 버전에서 업데이트할 때",
-    "9095f135d1ee6945": "1. Unity 프로젝트 전체를 백업하고 복사본에서 작업합니다.\n2. 이전 버전의 설정 창에서 직접 도구를 추가했다면 아바타에서 이전 설정을 제거하고 씬을 저장합니다. 연동용 프리팹을 사용했다면 기존 배치를 유지합니다.\n3. Kawaii Posing도 사용한다면 먼저 ALCOM 또는 VCC에서 3.2.1 이상으로 업데이트합니다.\n4. 아래 절차에 따라 설치 프로그램을 임포트합니다. 이전 버전이 감지되면 기존 폴더 `Assets/UniSakiStudio/KawaiiSitting`와 그 옆의 `KawaiiSitting.meta` 파일을 확인합니다. 직접 만든 파일이나 수정된 파일이 발견되면 이동이 중단됩니다.\n5. 동의한 경우에만 설치 프로그램이 `UserGeneratedData` 폴더가 있으면 `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`로 옮겨 보호합니다. 그다음 기존 폴더와 .meta 파일을 휴지통으로 옮기고 새 버전을 추가합니다. 취소하면 기존 데이터가 그대로 유지됩니다.",
+    "05b11ab6502a8852": "1. 현재 씬을 저장하고 Unity 프로젝트 전체를 백업한 뒤 복사본에서 작업합니다.\n2. 아바타에 이전 버전을 직접 설치했다면 기존 설정을 그대로 둡니다. 연동용 프리팹도 원래 위치에 둡니다.\n3. Kawaii Posing도 사용한다면 먼저 ALCOM 또는 VCC에서 3.2.1 이상으로 업데이트합니다.\n4. 아래 절차에 따라 설치 프로그램을 임포트합니다. 이전 버전이 감지되면 기존 폴더 `Assets/UniSakiStudio/KawaiiSitting`와 그 옆의 `KawaiiSitting.meta` 파일을 확인합니다. 직접 만든 파일이나 수정된 파일이 발견되면 이동이 중단됩니다.\n5. 동의한 경우에만 설치 프로그램이 `UserGeneratedData` 폴더가 있으면 `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`로 옮겨 보호합니다. 그다음 기존 폴더와 .meta 파일을 휴지통으로 옮기고 새 버전을 추가합니다. 취소하면 기존 데이터가 그대로 유지됩니다.",
     "5eca4cad00ccf3ce": "기존 연동용 프리팹과 새 프리팹은 GUID가 같아 이전 중에 참조가 일시적으로 끊길 수 있습니다. 설치가 완료되고 원래 배치와 참조가 복구될 때까지 씬이나 프리팹을 덮어쓰지 마세요. 이미 배치한 프리팹은 다시 추가할 필요가 없습니다.",
+    "a868577f57db5c0b": "**이전 버전을 직접 설치한 경우** 새 패키지를 설치한 후 Hierarchy에서 아바타를 마우스 오른쪽 버튼으로 클릭하고 “Unisaki Studio” → “Kawaii Sitting 추가(여성)” 또는 “Kawaii Sitting 추가(남성)” 중 하나를 선택합니다. 프리빌드 전에 표시되는 대상 설정을 확인하고 이전 설정 제거에 동의합니다. 취소하면 아바타에 도구가 추가되지 않습니다.",
+    "67705b6825e884db": "이전 버전의 Base 레이어 설정, 메뉴 및 파라미터가 대상입니다. 필요한 메뉴와 파라미터의 복사본이 아바타에 할당되고 원본 파일은 유지됩니다.",
+    "934c83e51a18a180": "새 도구를 이미 배치했다면 아바타 또는 Kawaii Sitting의 Inspector에서 이전 설정을 제거할 수 있습니다. 이전 설정을 다른 제품과 함께 사용했다면 한꺼번에 제거하지 말고 화면 안내를 따르세요.",
     "e365c0379b008026": "## 설치 방법",
     "afd5a99391c0794f": "1. 구매한 ZIP 파일을 풀고 `可愛い座りツール.unitypackage` 파일을 Unity로 가져옵니다. 안내에 따라 라이선스와 패키지를 설정합니다.\n2. Hierarchy에서 아바타를 마우스 오른쪽 버튼으로 클릭하고 “Unisaki Studio”에서 “Kawaii Sitting 추가(여성)” 또는 “Kawaii Sitting 추가(남성)”를 선택합니다. Inspector에서 자세를 미리 본 다음 아바타를 업로드합니다.",
     "3d4d118d42fa5344": "ALCOM 또는 VCC에서 이 제품과 Unisaki Posing System을 함께 업데이트하세요.",

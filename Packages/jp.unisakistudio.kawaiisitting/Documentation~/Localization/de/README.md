@@ -9,13 +9,19 @@ Wähle aus 26 Posen für VRChat. Das weibliche und das männliche Set bieten jew
 
 ## Aktualisierung älterer Versionen
 
-1. Sichere dein gesamtes Unity-Projekt und arbeite mit einer Kopie.
-2. Hast du das Tool direkt über das alte Einrichtungsfenster hinzugefügt, entferne die alten Einstellungen vom Avatar und speichere die Szene. Lass ein bereits platziertes Integrations-Prefab an seinem Platz.
+1. Speichere die aktuelle Szene, sichere dein gesamtes Unity-Projekt und arbeite mit einer Kopie.
+2. Hast du die alte Version direkt dem Avatar hinzugefügt, behalte ihre Einstellungen zunächst bei. Lass ein vorhandenes Integrations-Prefab an seinem Platz.
 3. Falls du Kawaii Posing nutzt, aktualisiere es zuerst in ALCOM oder VCC auf 3.2.1 oder höher.
 4. Importiere das Installationsprogramm wie unten beschrieben. Erkennt es die alte Version, prüfe den Ordner `Assets/UniSakiStudio/KawaiiSitting` und die danebenliegende Datei `KawaiiSitting.meta`. Bei selbst erstellten oder geänderten Dateien wird der Vorgang gestoppt.
 5. Nur mit deiner Zustimmung wird `UserGeneratedData`, falls vorhanden, zur Sicherung nach `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` verschoben. Anschließend verschiebt das Installationsprogramm den alten Ordner und die .meta-Datei in den Papierkorb und fügt die neue Version hinzu. Beim Abbrechen bleiben die alten Daten erhalten.
 
 Das bisherige Integrations-Prefab und das neue Prefab haben dieselbe GUID. Verweise können vorübergehend fehlen. Überschreibe Szenen oder Prefabs erst, wenn die Installation abgeschlossen ist und die ursprüngliche Platzierung und alle Verweise wiederhergestellt sind. Füge vorhandene Prefabs nicht erneut hinzu.
+
+**Bei einer Direktinstallation der alten Version** installierst du das neue Paket, klickst in der Hierarchy mit der rechten Maustaste auf den Avatar und wählst “Unisaki Studio” → “Kawaii Sitting (weiblich) hinzufügen” oder “Kawaii Sitting (männlich) hinzufügen”. Prüfe vor der Vorberechnung die angezeigten Einstellungen und bestätige das Entfernen. Beim Abbrechen wird das Tool dem Avatar nicht hinzugefügt.
+
+Betroffen sind die alten Einstellungen des Base-Layers, Menüs und Parameter. Dem Avatar werden Kopien der benötigten Menüs und Parameter zugewiesen. Die Originaldateien bleiben erhalten.
+
+Ist das neue Tool schon vorhanden, kannst du die alten Einstellungen im Inspector des Avatars oder von Kawaii Sitting entfernen. Bei Einstellungen, die auch andere Produkte nutzen, folge den Hinweisen auf dem Bildschirm, ohne alles auf einmal zu entfernen.
 
 ## Installation
 

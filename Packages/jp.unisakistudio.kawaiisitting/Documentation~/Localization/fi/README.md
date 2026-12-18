@@ -9,13 +9,19 @@ Valitse 26 VRChat-asennosta. Sekä nais- että miesversiossa on 3 asentoa tuolil
 
 ## Päivittäminen vanhemmasta versiosta
 
-1. Varmuuskopioi koko Unity-projekti ja työskentele kopiossa.
-2. Jos lisäsit työkalun suoraan vanhan asetusikkunan kautta, poista avatarista vanhat asetukset ja tallenna kohtaus. Jos käytit integraatioprefabia, jätä se paikalleen.
+1. Tallenna nykyinen kohtaus, varmuuskopioi koko Unity-projekti ja työskentele kopiossa.
+2. Jos asensit vanhan version suoraan avatariin, jätä vanhat asetukset toistaiseksi paikoilleen. Säilytä integraatioprefab alkuperäisellä paikallaan.
 3. Jos käytät Kawaii Posingia, päivitä se ensin ALCOMissa tai VCC:ssä versioon 3.2.1 tai uudempaan.
 4. Tuo asennusohjelma alla kuvatulla tavalla. Jos se löytää vanhan version, tarkista kansio `Assets/UniSakiStudio/KawaiiSitting` ja sen vieressä oleva tiedosto `KawaiiSitting.meta`. Omat tai muokatut tiedostot estävät siirron.
 5. Vain luvallasi asennusohjelma siirtää kansion `UserGeneratedData`, jos se on olemassa, talteen sijaintiin `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`. Sen jälkeen se siirtää vanhan kansion ja sen .meta-tiedoston roskakoriin ja lisää uuden version. Jos peruutat, vanhat tiedot säilyvät ennallaan.
 
 Vanhan integraatioprefabin ja uuden prefabin GUID on sama. Viittaukset voivat tilapäisesti katketa. Älä korvaa kohtauksia tai prefabeja ennen kuin asennus on valmis ja alkuperäiset sijainnit ja viittaukset ovat palautuneet. Älä lisää jo paikallaan olevaa prefabia uudelleen.
+
+**Jos asensit vanhan version suoraan**, asenna uusi paketti, napsauta avataria hiiren kakkospainikkeella Hierarchy-näkymässä ja valitse “Unisaki Studio” → “Lisää Kawaii Sitting (nainen)” tai “Lisää Kawaii Sitting (mies)”. Tarkista ennen esikoontia näkyvät asetukset ja vahvista niiden poisto. Jos peruutat, työkalua ei lisätä avatariin.
+
+Toiminto koskee vanhoja Base-tason asetuksia, valikoita ja parametreja. Avatarille määritetään kopiot tarvittavista valikoista ja parametreista. Alkuperäiset tiedostot säilyvät.
+
+Jos uusi työkalu on jo paikallaan, voit poistaa vanhat asetukset avatarin tai Kawaii Sittingin Inspector-ikkunassa. Jos muutkin tuotteet käyttävät asetuksia, noudata näytön ohjeita äläkä poista kaikkea kerralla.
 
 ## Asennus
 

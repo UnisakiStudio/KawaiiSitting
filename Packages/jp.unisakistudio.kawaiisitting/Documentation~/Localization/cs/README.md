@@ -9,13 +9,19 @@ Vyberte si z 26 póz pro VRChat. Ženská i mužská sada obsahují po 3 pózác
 
 ## Aktualizace ze starší verze
 
-1. Zálohujte celý projekt Unity a pracujte s kopií.
-2. Pokud jste nástroj přidali přímo ve starém okně nastavení, odeberte z avatara staré nastavení a uložte scénu. Pokud jste použili integrační prefab, ponechte ho na místě.
+1. Uložte aktuální scénu, zálohujte celý projekt Unity a pracujte s kopií.
+2. Pokud jste starou verzi nainstalovali přímo na avatara, zatím zachovejte její nastavení. Integrační prefab ponechte na místě.
 3. Používáte-li Kawaii Posing, nejprve ho v ALCOM nebo VCC aktualizujte na verzi 3.2.1 nebo novější.
 4. Importujte instalační program podle pokynů níže. Pokud zjistí starou verzi, zkontrolujte složku `Assets/UniSakiStudio/KawaiiSitting` a soubor `KawaiiSitting.meta` vedle ní. Vlastní nebo upravené soubory přesun zastaví.
 5. Pouze s vaším souhlasem program uloží složku `UserGeneratedData`, pokud existuje, do `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`. Poté přesune starou složku a její soubor .meta do koše a přidá novou verzi. Při zrušení zůstanou původní data beze změny.
 
 Starý integrační prefab a nový prefab mají stejný GUID. Odkazy mohou dočasně přestat fungovat. Nepřepisujte scény ani prefaby, dokud instalace neskončí a neobnoví se původní umístění a odkazy. Již umístěný prefab znovu nepřidávejte.
+
+**Po přímé instalaci staré verze** nainstalujte nový balíček, klikněte pravým tlačítkem na avatara v Hierarchy a vyberte “Unisaki Studio” → “Přidat Kawaii Sitting (žena)” nebo “Přidat Kawaii Sitting (muž)”. Před předgenerováním zkontrolujte zobrazená nastavení a potvrďte jejich odebrání. Pokud akci zrušíte, nástroj se k avatarovi nepřidá.
+
+Operace se týká starého nastavení vrstvy Base, nabídek a parametrů. Avatarovi se přiřadí kopie potřebných nabídek a parametrů. Původní soubory zůstanou zachovány.
+
+Pokud už je nový nástroj na místě, můžete stará nastavení odebrat v okně Inspector avatara nebo Kawaii Sitting. Používají-li je i jiné produkty, postupujte podle pokynů na obrazovce a neodebírejte vše najednou.
 
 ## Instalace
 

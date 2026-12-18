@@ -59,6 +59,10 @@
           "value": "[أرض] ذكر"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "ما زالت إعدادات إصدار سابق من Kawaii Sitting موجودة على {0}. ستُزال العناصر المعروضة من هذه الصورة الرمزية. ستُنسخ القوائم والمعلمات الضرورية فقط، وستبقى الملفات الأصلية كما هي."
+        },
+        {
           "key": "あおむけ寝",
           "value": "على الظهر"
         },
@@ -73,6 +77,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "لم يُعثر على ترخيص Kawaii Sitting لمستخدم نظام التشغيل هذا. استورد المثبّت من تنزيل الشراء الرسمي إلى مشروع Unity هذا. ثبّت الترخيص مرة لكل مستخدم نظام تشغيل على كل حاسوب."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "بعض الإعدادات القديمة مشتركة مع أدوات أخرى أو سبق تعديلها. لا يمكن إزالتها تلقائيًا. تحقق من إعدادات الصورة الرمزية."
         },
         {
           "key": "体育座り",
@@ -113,6 +121,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "إزالة ترخيص Kawaii Sitting؟"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "إزالة إعدادات Kawaii Sitting القديمة"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -173,6 +185,10 @@
         {
           "key": "左腕枕",
           "value": "وسادة الذراع اليسرى"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "إزالة الإعدادات القديمة"
         },
         {
           "key": "正座",
@@ -252,6 +268,10 @@
           "value": "[মেঝে] পুরুষ"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0}-এ এখনও Kawaii Sitting-এর আগের সংস্করণের সেটিংস আছে। তালিকায় দেখানো আইটেমগুলো এই অ্যাভাটার থেকে সরানো হবে। শুধু প্রয়োজনীয় মেনু ও প্যারামিটার কপি করা হবে। মূল ফাইলগুলো অপরিবর্তিত থাকবে।"
+        },
+        {
           "key": "あおむけ寝",
           "value": "চিত হয়ে"
         },
@@ -266,6 +286,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "এই OS ব্যবহারকারীর Kawaii Sitting লাইসেন্স পাওয়া যায়নি। অফিশিয়াল ক্রয়ের ডাউনলোডের ইনস্টলার এই Unity প্রজেক্টে আমদানি করুন। প্রতি কম্পিউটারের প্রতিটি OS ব্যবহারকারীর জন্য একবার লাইসেন্স ইনস্টল করুন।"
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "কিছু পুরোনো সেটিংস অন্য টুলেও ব্যবহার করা হচ্ছে বা পরিবর্তন করা হয়েছে। এগুলো স্বয়ংক্রিয়ভাবে সরানো যাবে না। অ্যাভাটারের সেটিংস পরীক্ষা করুন।"
         },
         {
           "key": "体育座り",
@@ -306,6 +330,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Kawaii Sitting-এর লাইসেন্স সরাবেন?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Kawaii Sitting-এর পুরোনো সেটিংস সরান"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -366,6 +394,10 @@
         {
           "key": "左腕枕",
           "value": "বাঁ হাতের বালিশ"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "পুরোনো সেটিংস সরান"
         },
         {
           "key": "正座",
@@ -445,6 +477,10 @@
           "value": "[Podlaha] muž"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "Avatar {0} má stále nastavení z předchozí verze Kawaii Sitting. Uvedené položky budou z tohoto avatara odebrány. Zkopírují se jen potřebné nabídky a parametry. Původní soubory zůstanou zachovány."
+        },
+        {
           "key": "あおむけ寝",
           "value": "Na zádech"
         },
@@ -459,6 +495,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "Pro tohoto uživatele OS nebyla nalezena licence Kawaii Sitting. Importujte do projektu Unity instalátor z oficiálního nákupu. Licenci instalujte jednou pro každého uživatele OS na každém počítači."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Některá stará nastavení používají i jiné nástroje nebo byla upravena. Nelze je odebrat automaticky. Zkontrolujte nastavení avatara."
         },
         {
           "key": "体育座り",
@@ -499,6 +539,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Odstranit licenci Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Odebrat stará nastavení Kawaii Sitting"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -559,6 +603,10 @@
         {
           "key": "左腕枕",
           "value": "Levá paže pod hlavou"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Odebrat stará nastavení"
         },
         {
           "key": "正座",
@@ -638,6 +686,10 @@
           "value": "[Gulv] mand"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} har stadig indstillinger fra en tidligere version af Kawaii Sitting. Elementerne på listen fjernes fra denne avatar. Kun de nødvendige menuer og parametre kopieres. De oprindelige filer bevares."
+        },
+        {
           "key": "あおむけ寝",
           "value": "På ryggen"
         },
@@ -652,6 +704,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "Ingen Kawaii Sitting-licens blev fundet til denne systembruger. Importér installationspakken fra din officielle købsdownload til Unity-projektet. Installér licensen én gang pr. systembruger og computer."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Nogle gamle indstillinger bruges også af andre værktøjer eller er blevet ændret. De kan ikke fjernes automatisk. Kontrollér avatarens indstillinger."
         },
         {
           "key": "体育座り",
@@ -692,6 +748,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Fjern licensen til Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Fjern gamle indstillinger for Kawaii Sitting"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -752,6 +812,10 @@
         {
           "key": "左腕枕",
           "value": "Armpude V"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Fjern gamle indstillinger"
         },
         {
           "key": "正座",
@@ -831,6 +895,10 @@
           "value": "[Boden] Mann"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "Für {0} sind noch Einstellungen einer früheren Version von Kawaii Sitting vorhanden. Die aufgeführten Einträge werden von diesem Avatar entfernt. Nur die benötigten Menüs und Parameter werden kopiert. Die Originaldateien bleiben erhalten."
+        },
+        {
           "key": "あおむけ寝",
           "value": "Rückenlage"
         },
@@ -845,6 +913,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "Für diesen Betriebssystembenutzer wurde keine Kawaii Sitting-Lizenz gefunden. Importiere das Installationspaket aus deinem offiziellen Kaufdownload in dieses Unity-Projekt. Installiere die Lizenz einmal pro Betriebssystembenutzer und Computer."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Einige alte Einstellungen werden auch von anderen Tools verwendet oder wurden geändert. Sie können nicht automatisch entfernt werden. Prüfe die Einstellungen deines Avatars."
         },
         {
           "key": "体育座り",
@@ -885,6 +957,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Lizenz für Kawaii Sitting entfernen?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Alte Einstellungen von Kawaii Sitting entfernen"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -945,6 +1021,10 @@
         {
           "key": "左腕枕",
           "value": "Armkissen L"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Alte Einstellungen entfernen"
         },
         {
           "key": "正座",
@@ -1024,6 +1104,10 @@
           "value": "[Floor] Male"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} still has settings from an earlier version of Kawaii Sitting. The listed items will be removed from this avatar. Only the necessary menus and parameters will be copied. The original files will remain intact."
+        },
+        {
           "key": "あおむけ寝",
           "value": "Supine"
         },
@@ -1038,6 +1122,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "No Kawaii Sitting license was found for this OS user. Import the installer from your official purchase download into this Unity project. Install the license once for each OS user on each computer."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Some old settings are shared with other tools or have been modified. They can’t be removed automatically. Check your avatar’s settings."
         },
         {
           "key": "体育座り",
@@ -1078,6 +1166,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Remove the license for Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Remove old Kawaii Sitting settings"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -1138,6 +1230,10 @@
         {
           "key": "左腕枕",
           "value": "Arm Pillow L"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Remove old settings"
         },
         {
           "key": "正座",
@@ -1217,6 +1313,10 @@
           "value": "[Suelo] Hombre"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} aún tiene ajustes de una versión anterior de Kawaii Sitting. Se quitarán de este avatar los elementos de la lista. Solo se copiarán los menús y parámetros necesarios. Se conservarán los archivos originales."
+        },
+        {
           "key": "あおむけ寝",
           "value": "Boca arriba"
         },
@@ -1231,6 +1331,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "No se encontró una licencia Kawaii Sitting para este usuario del sistema. Importa en este proyecto Unity el instalador de la descarga oficial de tu compra. Instala la licencia una vez por usuario del sistema y por ordenador."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Algunos ajustes anteriores se comparten con otras herramientas o se han modificado. No se pueden quitar automáticamente. Revisa los ajustes del avatar."
         },
         {
           "key": "体育座り",
@@ -1271,6 +1375,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "¿Eliminar la licencia Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Quitar los ajustes anteriores de Kawaii Sitting"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -1331,6 +1439,10 @@
         {
           "key": "左腕枕",
           "value": "Almohada de brazo I"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Quitar ajustes anteriores"
         },
         {
           "key": "正座",
@@ -1410,6 +1522,10 @@
           "value": "[Lattia] mies"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "Avatarilla {0} on yhä Kawaii Sittingin aiemman version asetuksia. Luettelon kohteet poistetaan tältä avatarilta. Vain tarvittavat valikot ja parametrit kopioidaan. Alkuperäiset tiedostot säilyvät."
+        },
+        {
           "key": "あおむけ寝",
           "value": "Selällään"
         },
@@ -1424,6 +1540,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "Tälle käyttöjärjestelmän käyttäjälle ei löytynyt Kawaii Sitting -lisenssiä. Tuo virallisesta ostoslatauksestasi saatu asennuspaketti tähän Unity-projektiin. Asenna lisenssi kerran kutakin käyttöjärjestelmän käyttäjää ja tietokonetta kohti."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Jotkin vanhat asetukset ovat myös muiden työkalujen käytössä tai niitä on muokattu. Niitä ei voi poistaa automaattisesti. Tarkista avatarin asetukset."
         },
         {
           "key": "体育座り",
@@ -1464,6 +1584,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Poistetaanko Kawaii Sitting -lisenssi?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Poista Kawaii Sittingin vanhat asetukset"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -1524,6 +1648,10 @@
         {
           "key": "左腕枕",
           "value": "Käsivarsityyny V"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Poista vanhat asetukset"
         },
         {
           "key": "正座",
@@ -1603,6 +1731,10 @@
           "value": "[Sol] Homme"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} utilise encore les réglages d’une ancienne version de Kawaii Sitting. Les éléments affichés seront retirés de cet avatar. Seuls les menus et paramètres nécessaires seront copiés. Les fichiers d’origine seront conservés."
+        },
+        {
           "key": "あおむけ寝",
           "value": "Sur le dos"
         },
@@ -1617,6 +1749,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "Aucune licence Kawaii Sitting trouvée pour cet utilisateur du système. Importez dans ce projet Unity l'installateur issu de votre téléchargement d'achat officiel. Installez la licence une fois par utilisateur du système et par ordinateur."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Certains anciens réglages sont partagés avec d’autres outils ou ont été modifiés. Impossible de les supprimer automatiquement. Vérifiez les réglages de l’avatar."
         },
         {
           "key": "体育座り",
@@ -1657,6 +1793,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Retirer la licence Kawaii Sitting ?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Supprimer les anciens réglages de Kawaii Sitting"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -1717,6 +1857,10 @@
         {
           "key": "左腕枕",
           "value": "Oreiller bras G"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Supprimer les anciens réglages"
         },
         {
           "key": "正座",
@@ -1796,6 +1940,10 @@
           "value": "[רצפה] גבר"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "באווטאר {0} נותרו הגדרות מגרסה קודמת של Kawaii Sitting. הפריטים המוצגים יוסרו מהאווטאר הזה. רק התפריטים והפרמטרים הנחוצים יועתקו. הקבצים המקוריים יישמרו ללא שינוי."
+        },
+        {
           "key": "あおむけ寝",
           "value": "על הגב"
         },
@@ -1810,6 +1958,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "לא נמצא רישיון Kawaii Sitting למשתמש מערכת ההפעלה הזה. ייבאו לפרויקט Unity את ההתקנה מההורדה הרשמית של הרכישה שלכם. התקינו את הרישיון פעם אחת לכל משתמש מערכת הפעלה ולכל מחשב."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "חלק מההגדרות הישנות משמשות גם כלים אחרים או עברו שינוי. אי אפשר להסיר אותן אוטומטית. יש לבדוק את הגדרות האווטאר."
         },
         {
           "key": "体育座り",
@@ -1850,6 +2002,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "להסיר את רישיון Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "הסרת ההגדרות הישנות של Kawaii Sitting"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -1910,6 +2066,10 @@
         {
           "key": "左腕枕",
           "value": "כרית זרוע שמאל"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "הסרת ההגדרות הישנות"
         },
         {
           "key": "正座",
@@ -1989,6 +2149,10 @@
           "value": "[फ़र्श] पुरुष"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} पर अब भी Kawaii Sitting के पुराने संस्करण की सेटिंग मौजूद हैं। सूची में दिखाए गए आइटम इस अवतार से हटा दिए जाएँगे। सिर्फ़ ज़रूरी मेन्यू और पैरामीटर कॉपी किए जाएँगे। मूल फ़ाइलें सुरक्षित रहेंगी।"
+        },
+        {
           "key": "あおむけ寝",
           "value": "पीठ के बल"
         },
@@ -2003,6 +2167,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "इस OS उपयोगकर्ता के लिए Kawaii Sitting लाइसेंस नहीं मिला। अपनी आधिकारिक खरीद के डाउनलोड वाला इंस्टॉलर इस Unity प्रोजेक्ट में आयात करें। हर कंप्यूटर के हर OS उपयोगकर्ता के लिए एक बार लाइसेंस स्थापित करें।"
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "कुछ पुरानी सेटिंग दूसरे टूल भी इस्तेमाल करते हैं या उनमें बदलाव किए गए हैं। इन्हें अपने आप नहीं हटाया जा सकता। अवतार की सेटिंग जाँचें।"
         },
         {
           "key": "体育座り",
@@ -2043,6 +2211,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Kawaii Sitting का लाइसेंस हटाएँ?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Kawaii Sitting की पुरानी सेटिंग हटाएँ"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -2103,6 +2275,10 @@
         {
           "key": "左腕枕",
           "value": "बाईं बाँह तकिया"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "पुरानी सेटिंग हटाएँ"
         },
         {
           "key": "正座",
@@ -2182,6 +2358,10 @@
           "value": "[Lantai] Pria"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} masih memiliki pengaturan dari versi lama Kawaii Sitting. Item yang tercantum akan dihapus dari avatar ini. Hanya menu dan parameter yang diperlukan yang akan disalin. File asli tetap utuh."
+        },
+        {
           "key": "あおむけ寝",
           "value": "Telentang"
         },
@@ -2196,6 +2376,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "Tidak ditemukan lisensi Kawaii Sitting untuk pengguna OS ini. Impor penginstal dari unduhan pembelian resmi ke proyek Unity ini. Pasang lisensi sekali untuk setiap pengguna OS pada setiap komputer."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Beberapa pengaturan lama juga digunakan oleh alat lain atau telah diubah. Pengaturan ini tidak dapat dihapus secara otomatis. Periksa pengaturan avatar."
         },
         {
           "key": "体育座り",
@@ -2236,6 +2420,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Hapus lisensi Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Hapus pengaturan lama Kawaii Sitting"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -2296,6 +2484,10 @@
         {
           "key": "左腕枕",
           "value": "Bantal Lengan Kiri"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Hapus pengaturan lama"
         },
         {
           "key": "正座",
@@ -2375,6 +2567,10 @@
           "value": "[A terra] Uomo"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} ha ancora le impostazioni di una versione precedente di Kawaii Sitting. Gli elementi elencati verranno rimossi da questo avatar. Verranno copiati solo i menu e i parametri necessari. I file originali verranno conservati."
+        },
+        {
           "key": "あおむけ寝",
           "value": "Supino"
         },
@@ -2389,6 +2585,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "Nessuna licenza Kawaii Sitting trovata per questo utente del sistema. Importa in questo progetto Unity l'installer dal download ufficiale del tuo acquisto. Installa la licenza una volta per utente del sistema e per computer."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Alcune vecchie impostazioni sono condivise con altri strumenti o sono state modificate. Non è possibile rimuoverle automaticamente. Controlla le impostazioni dell’avatar."
         },
         {
           "key": "体育座り",
@@ -2429,6 +2629,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Rimuovere la licenza Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Rimuovi le vecchie impostazioni di Kawaii Sitting"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -2489,6 +2693,10 @@
         {
           "key": "左腕枕",
           "value": "Cuscino braccio S"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Rimuovi le vecchie impostazioni"
         },
         {
           "key": "正座",
@@ -2568,6 +2776,10 @@
           "value": "[바닥] 남성"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0}에 이전 버전의 Kawaii Sitting 설정이 남아 있습니다. 표시된 항목을 이 아바타에서 제거합니다. 필요한 메뉴와 파라미터만 복사하고 원본 파일은 그대로 둡니다."
+        },
+        {
           "key": "あおむけ寝",
           "value": "바로 눕기"
         },
@@ -2582,6 +2794,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "이 OS 사용자에 대한 Kawaii Sitting 라이선스를 찾지 못했습니다. 공식 구매 다운로드의 설치 파일을 이 Unity 프로젝트에 가져와 주세요. 컴퓨터마다 OS 사용자별로 한 번씩 라이선스를 설치해야 합니다."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "다른 도구와 함께 사용하는 이전 설정이나 수정된 설정이 있어 자동으로 제거할 수 없습니다. 아바타 설정을 확인하세요."
         },
         {
           "key": "体育座り",
@@ -2622,6 +2838,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Kawaii Sitting 라이선스를 제거할까요?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Kawaii Sitting 이전 설정 제거"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -2682,6 +2902,10 @@
         {
           "key": "左腕枕",
           "value": "왼팔 베개"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "이전 설정 제거"
         },
         {
           "key": "正座",
@@ -2761,6 +2985,10 @@
           "value": "[Gulv] mann"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} har fortsatt innstillinger fra en tidligere versjon av Kawaii Sitting. Elementene i listen fjernes fra denne avataren. Bare nødvendige menyer og parametere kopieres. De opprinnelige filene beholdes."
+        },
+        {
           "key": "あおむけ寝",
           "value": "På ryggen"
         },
@@ -2775,6 +3003,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "Ingen Kawaii Sitting-lisens ble funnet for denne OS-brukeren. Importer installasjonsfilen fra den offisielle kjøpsnedlastingen til dette Unity-prosjektet. Installer lisensen én gang per OS-bruker på hver datamaskin."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Noen gamle innstillinger brukes også av andre verktøy eller har blitt endret. De kan ikke fjernes automatisk. Kontroller innstillingene for avataren."
         },
         {
           "key": "体育座り",
@@ -2815,6 +3047,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Fjerne lisensen for Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Fjern gamle innstillinger for Kawaii Sitting"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -2875,6 +3111,10 @@
         {
           "key": "左腕枕",
           "value": "Armpute V"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Fjern gamle innstillinger"
         },
         {
           "key": "正座",
@@ -2954,6 +3194,10 @@
           "value": "[Vloer] Man"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} heeft nog instellingen van een eerdere versie van Kawaii Sitting. De vermelde items worden uit deze avatar verwijderd. Alleen de benodigde menu’s en parameters worden gekopieerd. De oorspronkelijke bestanden blijven behouden."
+        },
+        {
           "key": "あおむけ寝",
           "value": "Op de rug"
         },
@@ -2968,6 +3212,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "Geen Kawaii Sitting-licentie gevonden voor deze systeemgebruiker. Importeer het installatiepakket uit je officiële aankoopdownload in dit Unity-project. Installeer de licentie eenmaal per systeemgebruiker en computer."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Sommige oude instellingen worden ook door andere tools gebruikt of zijn gewijzigd. Ze kunnen niet automatisch worden verwijderd. Controleer de instellingen van je avatar."
         },
         {
           "key": "体育座り",
@@ -3008,6 +3256,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "De licentie voor Kawaii Sitting verwijderen?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Oude instellingen van Kawaii Sitting verwijderen"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -3068,6 +3320,10 @@
         {
           "key": "左腕枕",
           "value": "Armkussen L"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Oude instellingen verwijderen"
         },
         {
           "key": "正座",
@@ -3147,6 +3403,10 @@
           "value": "[Podłoga] mężczyzna"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "Awatar {0} nadal ma ustawienia z poprzedniej wersji Kawaii Sitting. Wymienione elementy zostaną usunięte z tego awatara. Skopiowane zostaną tylko potrzebne menu i parametry. Oryginalne pliki zostaną zachowane."
+        },
+        {
           "key": "あおむけ寝",
           "value": "Na plecach"
         },
@@ -3161,6 +3421,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "Nie znaleziono licencji Kawaii Sitting dla tego użytkownika systemu. Zaimportuj do projektu Unity instalator z oficjalnego zakupu. Licencję instaluje się raz dla każdego użytkownika systemu na każdym komputerze."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Niektóre stare ustawienia są używane przez inne narzędzia lub zostały zmienione. Nie można ich usunąć automatycznie. Sprawdź ustawienia awatara."
         },
         {
           "key": "体育座り",
@@ -3201,6 +3465,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Usunąć licencję Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Usuń stare ustawienia Kawaii Sitting"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -3261,6 +3529,10 @@
         {
           "key": "左腕枕",
           "value": "Poduszka z lewej ręki"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Usuń stare ustawienia"
         },
         {
           "key": "正座",
@@ -3340,6 +3612,10 @@
           "value": "[Chão] Masculino"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} ainda tem definições de uma versão anterior do Kawaii Sitting. Os itens listados serão removidos deste avatar. Só serão copiados os menus e parâmetros necessários. Os ficheiros originais serão mantidos."
+        },
+        {
           "key": "あおむけ寝",
           "value": "De costas"
         },
@@ -3354,6 +3630,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "Nenhuma licença Kawaii Sitting foi encontrada para este utilizador do sistema. Importe neste projeto Unity o instalador do download oficial da sua compra. Instale a licença uma vez por utilizador do sistema e por computador."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Algumas definições anteriores são partilhadas com outras ferramentas ou foram alteradas. Não é possível removê-las automaticamente. Verifique as definições do avatar."
         },
         {
           "key": "体育座り",
@@ -3394,6 +3674,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Remover a licença Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Remover as definições anteriores do Kawaii Sitting"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -3454,6 +3738,10 @@
         {
           "key": "左腕枕",
           "value": "Braço como travesseiro E"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Remover definições anteriores"
         },
         {
           "key": "正座",
@@ -3533,6 +3821,10 @@
           "value": "[Chão] Masculino"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} ainda tem configurações de uma versão anterior do Kawaii Sitting. Os itens listados serão removidos deste avatar. Apenas os menus e parâmetros necessários serão copiados. Os arquivos originais serão mantidos."
+        },
+        {
           "key": "あおむけ寝",
           "value": "De costas"
         },
@@ -3547,6 +3839,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "Nenhuma licença Kawaii Sitting foi encontrada para este usuário do sistema. Importe neste projeto Unity o instalador do download oficial da sua compra. Instale a licença uma vez por usuário do sistema e por computador."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Algumas configurações antigas são compartilhadas com outras ferramentas ou foram alteradas. Não é possível removê-las automaticamente. Verifique as configurações do avatar."
         },
         {
           "key": "体育座り",
@@ -3587,6 +3883,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Remover a licença Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Remover configurações antigas do Kawaii Sitting"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -3647,6 +3947,10 @@
         {
           "key": "左腕枕",
           "value": "Braço como travesseiro E"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Remover configurações antigas"
         },
         {
           "key": "正座",
@@ -3726,6 +4030,10 @@
           "value": "[Пол] мужчина"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "У аватара {0} остались настройки предыдущей версии Kawaii Sitting. Перечисленные элементы будут удалены с этого аватара. Будут скопированы только необходимые меню и параметры. Исходные файлы сохранятся."
+        },
+        {
           "key": "あおむけ寝",
           "value": "На спине"
         },
@@ -3740,6 +4048,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "Для этого пользователя ОС не найдена лицензия Kawaii Sitting. Импортируйте в проект Unity установщик из официальной покупки. Лицензия устанавливается один раз для каждого пользователя ОС на каждом компьютере."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Некоторые старые настройки используются другими инструментами или были изменены. Их нельзя удалить автоматически. Проверьте настройки аватара."
         },
         {
           "key": "体育座り",
@@ -3780,6 +4092,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Удалить лицензию Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Удалить старые настройки Kawaii Sitting"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -3840,6 +4156,10 @@
         {
           "key": "左腕枕",
           "value": "На руке слева"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Удалить старые настройки"
         },
         {
           "key": "正座",
@@ -3919,6 +4239,10 @@
           "value": "[Golv] man"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} har kvar inställningar från en äldre version av Kawaii Sitting. Objekten i listan tas bort från den här avataren. Endast de menyer och parametrar som behövs kopieras. Originalfilerna sparas oförändrade."
+        },
+        {
           "key": "あおむけ寝",
           "value": "På rygg"
         },
@@ -3933,6 +4257,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "Ingen Kawaii Sitting-licens hittades för den här systemanvändaren. Importera installationspaketet från din officiella köpfil till Unity-projektet. Installera licensen en gång per systemanvändare och dator."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Vissa gamla inställningar används även av andra verktyg eller har ändrats. De kan inte tas bort automatiskt. Kontrollera avatarens inställningar."
         },
         {
           "key": "体育座り",
@@ -3973,6 +4301,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Ta bort licensen för Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Ta bort gamla inställningar för Kawaii Sitting"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -4033,6 +4365,10 @@
         {
           "key": "左腕枕",
           "value": "Armkudde V"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Ta bort gamla inställningar"
         },
         {
           "key": "正座",
@@ -4112,6 +4448,10 @@
           "value": "[தரை] ஆண்"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} இல் இன்னும் Kawaii Sitting இன் முந்தைய பதிப்பின் அமைப்புகள் உள்ளன. பட்டியலில் உள்ள உருப்படிகள் இந்த அவதாரிலிருந்து நீக்கப்படும். தேவையான மெனுக்களும் அளவுருக்களும் மட்டுமே நகலெடுக்கப்படும். அசல் கோப்புகள் அப்படியே இருக்கும்."
+        },
+        {
           "key": "あおむけ寝",
           "value": "மல்லாந்து"
         },
@@ -4126,6 +4466,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "இந்த OS பயனருக்கான Kawaii Sitting உரிமம் இல்லை. அதிகாரப்பூர்வமாக வாங்கிய பதிவிறக்கத்தில் உள்ள நிறுவியை இந்த Unity திட்டத்தில் இறக்குமதி செய்யவும். ஒவ்வொரு கணினியிலும் ஒவ்வொரு OS பயனருக்கும் ஒருமுறை உரிமம் நிறுவவும்."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "சில பழைய அமைப்புகளைப் பிற கருவிகளும் பயன்படுத்துகின்றன அல்லது அவற்றில் மாற்றங்கள் செய்யப்பட்டுள்ளன. அவற்றைத் தானாக நீக்க முடியாது. அவதாரின் அமைப்புகளைச் சரிபார்க்கவும்."
         },
         {
           "key": "体育座り",
@@ -4166,6 +4510,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Kawaii Sitting உரிமத்தை அகற்றவா?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Kawaii Sitting இன் பழைய அமைப்புகளை நீக்கு"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -4226,6 +4574,10 @@
         {
           "key": "左腕枕",
           "value": "இடது கைத் தலையணை"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "பழைய அமைப்புகளை நீக்கு"
         },
         {
           "key": "正座",
@@ -4305,6 +4657,10 @@
           "value": "[నేల] పురుష"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0}లో ఇంకా Kawaii Sitting పాత వెర్షన్‌కు చెందిన సెట్టింగ్‌లు ఉన్నాయి. జాబితాలోని అంశాలు ఈ అవతార్ నుండి తీసివేయబడతాయి. అవసరమైన మెనూలు, పారామీటర్లు మాత్రమే కాపీ అవుతాయి. అసలు ఫైళ్లు అలాగే ఉంటాయి."
+        },
+        {
           "key": "あおむけ寝",
           "value": "వెల్లకిలా"
         },
@@ -4319,6 +4675,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "ఈ OS వినియోగదారుకు Kawaii Sitting లైసెన్స్ లేదు. అధికారికంగా కొనుగోలు చేసిన డౌన్‌లోడ్‌లోని ఇన్‌స్టాలర్‌ను ఈ Unity ప్రాజెక్ట్‌లో దిగుమతి చేయండి. ప్రతి కంప్యూటర్‌లో ప్రతి OS వినియోగదారుకు ఒకసారి లైసెన్స్ ఇన్‌స్టాల్ చేయండి."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "కొన్ని పాత సెట్టింగ్‌లను ఇతర టూల్స్ కూడా ఉపయోగిస్తున్నాయి లేదా వాటిలో మార్పులు జరిగాయి. వాటిని స్వయంచాలకంగా తీసివేయలేము. అవతార్ సెట్టింగ్‌లను తనిఖీ చేయండి."
         },
         {
           "key": "体育座り",
@@ -4359,6 +4719,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Kawaii Sitting లైసెన్స్ తొలగించాలా?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "పాత Kawaii Sitting సెట్టింగ్‌లను తీసివేయండి"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -4419,6 +4783,10 @@
         {
           "key": "左腕枕",
           "value": "ఎడమ చేయి దిండు"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "పాత సెట్టింగ్‌లను తీసివేయండి"
         },
         {
           "key": "正座",
@@ -4498,6 +4866,10 @@
           "value": "[พื้น] ชาย"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} ยังมีการตั้งค่าของ Kawaii Sitting เวอร์ชันเก่า ระบบจะลบรายการที่แสดงออกจากอวาตาร์นี้ และคัดลอกเฉพาะเมนูและพารามิเตอร์ที่จำเป็นโดยเก็บไฟล์ต้นฉบับไว้"
+        },
+        {
           "key": "あおむけ寝",
           "value": "นอนหงาย"
         },
@@ -4512,6 +4884,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "ไม่พบสิทธิ์ใช้งาน Kawaii Sitting สำหรับผู้ใช้ระบบปฏิบัติการนี้ ให้นำเข้าโปรแกรมติดตั้งจากไฟล์ที่ซื้ออย่างเป็นทางการสู่โปรเจกต์ Unity นี้ ติดตั้งสิทธิ์ใช้งานหนึ่งครั้งต่อผู้ใช้ระบบปฏิบัติการต่อคอมพิวเตอร์"
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "พบการตั้งค่าเดิมที่ใช้ร่วมกับเครื่องมืออื่นหรือการตั้งค่าที่มีการแก้ไข จึงไม่สามารถลบโดยอัตโนมัติได้ โปรดตรวจสอบการตั้งค่าของอวาตาร์"
         },
         {
           "key": "体育座り",
@@ -4552,6 +4928,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "ลบสิทธิ์ใช้งาน Kawaii Sitting หรือไม่?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "ลบการตั้งค่าเดิมของ Kawaii Sitting"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -4612,6 +4992,10 @@
         {
           "key": "左腕枕",
           "value": "หนุนแขนซ้าย"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "ลบการตั้งค่าเดิม"
         },
         {
           "key": "正座",
@@ -4691,6 +5075,10 @@
           "value": "[Yer] Erkek"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} üzerinde Kawaii Sitting’in önceki sürümünden kalan ayarlar var. Listelenen öğeler bu avatardan kaldırılacak. Yalnızca gerekli menüler ve parametreler kopyalanacak. Orijinal dosyalar korunacak."
+        },
+        {
           "key": "あおむけ寝",
           "value": "Sırtüstü"
         },
@@ -4705,6 +5093,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "Bu işletim sistemi kullanıcısı için Kawaii Sitting lisansı bulunamadı. Resmî satın alma indirmenizdeki yükleyiciyi bu Unity projesine aktarın. Her bilgisayarda her işletim sistemi kullanıcısı için lisansı bir kez kurun."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Bazı eski ayarlar başka araçlarla paylaşılıyor veya değiştirilmiş. Bu ayarlar otomatik olarak kaldırılamaz. Avatar ayarlarını kontrol edin."
         },
         {
           "key": "体育座り",
@@ -4745,6 +5137,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Kawaii Sitting lisansı kaldırılsın mı?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Eski Kawaii Sitting ayarlarını kaldır"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -4805,6 +5201,10 @@
         {
           "key": "左腕枕",
           "value": "Sol Kol Yastık"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Eski ayarları kaldır"
         },
         {
           "key": "正座",
@@ -4884,6 +5284,10 @@
           "value": "[Підлога] чоловік"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "В аватара {0} залишилися налаштування попередньої версії Kawaii Sitting. З цього аватара буде видалено перелічені елементи. Буде скопійовано лише потрібні меню й параметри. Оригінальні файли збережуться."
+        },
+        {
           "key": "あおむけ寝",
           "value": "На спині"
         },
@@ -4898,6 +5302,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "Для цього користувача ОС не знайдено ліцензію Kawaii Sitting. Імпортуйте до проєкту Unity інсталятор з офіційної покупки. Ліцензія встановлюється один раз для кожного користувача ОС на кожному комп'ютері."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Деякі старі налаштування використовуються іншими інструментами або були змінені. Їх не можна видалити автоматично. Перевірте налаштування аватара."
         },
         {
           "key": "体育座り",
@@ -4938,6 +5346,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Видалити ліцензію Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Видалити старі налаштування Kawaii Sitting"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -4998,6 +5410,10 @@
         {
           "key": "左腕枕",
           "value": "На руці ліворуч"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Видалити старі налаштування"
         },
         {
           "key": "正座",
@@ -5077,6 +5493,10 @@
           "value": "[Sàn] Nam"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} vẫn còn các thiết lập từ phiên bản cũ của Kawaii Sitting. Các mục trong danh sách sẽ được gỡ khỏi avatar này. Chỉ các menu và tham số cần thiết mới được sao chép. Các tệp gốc sẽ được giữ nguyên."
+        },
+        {
           "key": "あおむけ寝",
           "value": "Nằm ngửa"
         },
@@ -5091,6 +5511,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "Không tìm thấy giấy phép Kawaii Sitting cho người dùng hệ điều hành này. Nhập trình cài đặt từ bản tải mua chính thức vào dự án Unity này. Cài giấy phép một lần cho mỗi người dùng hệ điều hành trên mỗi máy tính."
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "Một số thiết lập cũ được dùng chung với công cụ khác hoặc đã bị thay đổi. Không thể tự động xóa các thiết lập này. Hãy kiểm tra thiết lập của avatar."
         },
         {
           "key": "体育座り",
@@ -5131,6 +5555,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "Gỡ giấy phép Kawaii Sitting?"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "Xóa thiết lập cũ của Kawaii Sitting"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -5191,6 +5619,10 @@
         {
           "key": "左腕枕",
           "value": "Gối tay trái"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "Xóa thiết lập cũ"
         },
         {
           "key": "正座",
@@ -5270,6 +5702,10 @@
           "value": "[地面]男性"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} 仍保留着旧版 Kawaii Sitting 的设置。将从此虚拟形象中移除所列项目。只会复制必要的菜单和参数，并保留原始文件。"
+        },
+        {
           "key": "あおむけ寝",
           "value": "仰卧"
         },
@@ -5284,6 +5720,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "未找到此操作系统用户的Kawaii Sitting许可证。请将从官方购买页面下载的安装程序导入此Unity项目。每台电脑的每个系统用户均需安装一次许可证。"
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "检测到与其他工具共用的旧设置或已修改的设置，无法自动移除。请检查虚拟形象的设置。"
         },
         {
           "key": "体育座り",
@@ -5324,6 +5764,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "移除Kawaii Sitting的许可证？"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "移除 Kawaii Sitting 旧设置"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -5384,6 +5828,10 @@
         {
           "key": "左腕枕",
           "value": "左臂枕"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "移除旧设置"
         },
         {
           "key": "正座",
@@ -5463,6 +5911,10 @@
           "value": "[地面]男性"
         },
         {
+          "key": "{0} に旧版の可愛い座りツールの設定が残っています。表示された項目をこのアバターから取り除きます。メニューとパラメーターは必要なものだけコピーし、元のファイルを残します。",
+          "value": "{0} 仍保留舊版 Kawaii Sitting 的設定。將從此虛擬形象移除列出的項目。只會複製必要的選單和參數，並保留原始檔案。"
+        },
+        {
           "key": "あおむけ寝",
           "value": "仰臥"
         },
@@ -5477,6 +5929,10 @@
         {
           "key": "このユーザーの可愛い座りツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
           "value": "找不到此作業系統使用者的Kawaii Sitting授權。請將從官方購買頁面下載的安裝程式匯入此Unity專案。每台電腦的每個系統使用者均需安裝一次授權。"
+        },
+        {
+          "key": "他のツールと併用する旧設定や、変更された設定が見つかりました。自動では取り除けません。アバターの設定を確認してください。",
+          "value": "偵測到與其他工具共用的舊設定或已修改的設定，無法自動移除。請檢查虛擬形象的設定。"
         },
         {
           "key": "体育座り",
@@ -5517,6 +5973,10 @@
         {
           "key": "可愛い座りツールのライセンスを削除しますか？",
           "value": "移除Kawaii Sitting的授權？"
+        },
+        {
+          "key": "可愛い座りツールの旧設定を取り除く",
+          "value": "移除 Kawaii Sitting 舊設定"
         },
         {
           "key": "可愛い座りツールライセンスインストール",
@@ -5577,6 +6037,10 @@
         {
           "key": "左腕枕",
           "value": "左臂枕"
+        },
+        {
+          "key": "旧設定を取り除く",
+          "value": "移除舊設定"
         },
         {
           "key": "正座",

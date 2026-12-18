@@ -9,13 +9,19 @@ Wybierz jedną z 26 póz do VRChat. Zestawy żeński i męski zawierają po 3 po
 
 ## Aktualizacja ze starszej wersji
 
-1. Utwórz kopię zapasową całego projektu Unity i pracuj na kopii.
-2. Jeśli narzędzie dodano bezpośrednio przez stare okno konfiguracji, usuń stare ustawienia z awatara i zapisz scenę. Jeśli użyto prefabu integracyjnego, pozostaw go na miejscu.
+1. Zapisz bieżącą scenę, utwórz kopię zapasową całego projektu Unity i pracuj na kopii.
+2. Jeśli poprzednią wersję zainstalowano bezpośrednio na awatarze, na razie zachowaj stare ustawienia. Pozostaw prefab integracyjny na miejscu.
 3. Jeśli używasz Kawaii Posing, najpierw zaktualizuj je do wersji 3.2.1 lub nowszej przez ALCOM lub VCC.
 4. Zaimportuj instalator zgodnie z poniższą instrukcją. Jeśli wykryje starą wersję, sprawdź folder `Assets/UniSakiStudio/KawaiiSitting` i znajdujący się obok plik `KawaiiSitting.meta`. Jeśli znajdzie własne lub zmodyfikowane pliki, wstrzyma przenoszenie.
 5. Tylko za twoją zgodą instalator przeniesie folder `UserGeneratedData`, jeśli istnieje, do `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`, aby zachować dane. Następnie przeniesie stary folder i jego plik .meta do Kosza i doda nową wersję. Anulowanie pozostawi stare dane bez zmian.
 
 Prefab integracyjny i jego następca mają ten sam GUID. Odwołania mogą tymczasowo nie działać. Nie nadpisuj scen ani prefabów do czasu zakończenia instalacji i przywrócenia pierwotnego rozmieszczenia oraz odwołań. Nie dodawaj ponownie już umieszczonego prefabu.
+
+**Po bezpośredniej instalacji starej wersji** zainstaluj nowy pakiet, kliknij awatar prawym przyciskiem myszy w Hierarchy i wybierz “Unisaki Studio” → “Dodaj Kawaii Sitting (żeński)” lub “Dodaj Kawaii Sitting (męski)”. Przed budowaniem wstępnym sprawdź wyświetlone ustawienia i potwierdź ich usunięcie. Anulowanie zatrzyma dodawanie narzędzia do awatara.
+
+Operacja dotyczy starych ustawień warstwy Base, menu i parametrów. Do awatara zostaną przypisane kopie potrzebnych menu i parametrów. Pliki źródłowe pozostaną bez zmian.
+
+Jeśli nowe narzędzie już dodano, stare ustawienia można usunąć w oknie Inspector awatara lub Kawaii Sitting. Jeśli korzystają z nich również inne produkty, postępuj zgodnie z instrukcjami na ekranie i nie usuwaj wszystkiego naraz.
 
 ## Instalacja
 

@@ -19,13 +19,16 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 </ul>
 <h2>Oppdatering fra eldre versjoner</h2>
 <ol>
-<li>Sikkerhetskopier hele Unity-prosjektet og arbeid i en kopi.</li>
-<li>Hvis du la til verktøyet direkte via det gamle oppsettsvinduet, fjerner du de gamle innstillingene fra avataren og lagrer scenen. La en eksisterende integrasjonsprefab stå der den er.</li>
+<li>Lagre den gjeldende scenen, sikkerhetskopier hele Unity-prosjektet og arbeid i en kopi.</li>
+<li>Hvis du installerte den gamle versjonen direkte på avataren, beholder du de gamle innstillingene inntil videre. La integrasjonsprefaben stå på sin opprinnelige plass.</li>
 <li>Hvis du bruker Kawaii Posing, oppdaterer du det først til 3.2.1 eller nyere i ALCOM eller VCC.</li>
 <li>Importer installasjonsprogrammet som beskrevet nedenfor. Hvis det finner den gamle versjonen, kontrollerer du mappen <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> og filen <code dir="ltr">KawaiiSitting.meta</code> ved siden av den. Egne eller endrede filer stopper flyttingen.</li>
 <li>Bare med ditt samtykke flytter programmet <code dir="ltr">UserGeneratedData</code>, hvis mappen finnes, til <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData</code> for å ta vare på dataene. Deretter flyttes den gamle mappen og .meta-filen til papirkurven før den nye versjonen legges til. Avbryter du, beholdes de gamle dataene uendret.</li>
 </ol>
 <p>Den gamle integrasjonsprefaben og den nye har samme GUID. Referanser kan midlertidig slutte å fungere. Ikke overskriv scener eller prefaber før installasjonen er fullført og opprinnelige plasseringer og referanser er gjenopprettet. Ikke legg til en allerede plassert prefab på nytt.</p>
+<p><strong>Hvis du installerte den gamle versjonen direkte</strong>, installerer du den nye pakken, høyreklikker på avataren i Hierarchy og velger “Unisaki Studio” → “Legg til Kawaii Sitting (kvinnelig)” eller “Legg til Kawaii Sitting (mannlig)”. Kontroller innstillingene som vises før forhåndsbyggingen, og bekreft at de skal fjernes. Hvis du avbryter, legges ikke verktøyet til på avataren.</p>
+<p>Dette gjelder de gamle innstillingene for Base-laget, menyene og parameterne. Avataren får kopier av de nødvendige menyene og parameterne. Originalfilene beholdes.</p>
+<p>Hvis det nye verktøyet allerede er på plass, kan du fjerne de gamle innstillingene i Inspector for avataren eller Kawaii Sitting. Hvis andre produkter bruker de samme innstillingene, følger du veiledningen på skjermen uten å fjerne alt samtidig.</p>
 <h2>Installasjon</h2>
 <ol>
 <li>Pakk ut ZIP-filen du kjøpte, og importer <code dir="ltr">可愛い座りツール.unitypackage</code> i Unity. Følg veiledningen for å sette opp lisensen og pakkene.</li>
