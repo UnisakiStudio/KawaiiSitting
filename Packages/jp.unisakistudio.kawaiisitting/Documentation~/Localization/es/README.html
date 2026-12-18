@@ -18,8 +18,14 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li><a href="CHANGELOG.html">Historial de cambios</a></li>
 </ul>
 <h2>Actualizar desde versiones anteriores</h2>
-<p>Haz una copia de seguridad de todo el proyecto y trabaja en una copia. Quita la configuración anterior del avatar. Mueve la antigua carpeta <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> y su archivo .meta fuera del proyecto, conservando tus personalizaciones.</p>
-<p><strong>Kawaii Posing ≥ 3.2.1</strong> — Si usas Kawaii Posing, actualízalo primero a una versión sin los antiguos prefabs de integración. Los prefabs conservan sus GUID. Tras la migración, revisa las instancias existentes y sus referencias antes de añadir otras.</p>
+<ol>
+<li>Haz una copia de seguridad de todo el proyecto de Unity y trabaja en una copia.</li>
+<li>Si añadiste la herramienta directamente desde la ventana de configuración anterior, quita los ajustes antiguos del avatar y guarda la escena. Si usaste el prefab de integración, déjalo en su sitio.</li>
+<li>Si usas Kawaii Posing, actualízalo primero a la versión 3.2.1 o posterior en ALCOM o VCC.</li>
+<li>Importa el instalador como se indica a continuación. Si detecta la versión anterior, revisa la carpeta <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> y el archivo <code dir="ltr">KawaiiSitting.meta</code> que hay junto a ella. Si encuentra archivos propios o modificados, detiene el traslado.</li>
+<li>Solo con tu autorización, el instalador traslada <code dir="ltr">UserGeneratedData</code>, si existe, a <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData</code> para proteger tus datos. Después mueve la carpeta anterior y su archivo .meta a la papelera de reciclaje y añade la nueva versión. Si cancelas, los datos anteriores quedan intactos.</li>
+</ol>
+<p>El prefab de integración anterior y el nuevo comparten el mismo GUID. Las referencias pueden perderse temporalmente. No sobrescribas escenas ni prefabs hasta que finalice la instalación y se restablezcan las ubicaciones y referencias originales. No vuelvas a añadir un prefab ya colocado.</p>
 <h2>Instalación</h2>
 <ol>
 <li>Descomprime el ZIP que compraste e importa <code dir="ltr">可愛い座りツール.unitypackage</code> en Unity. Sigue las indicaciones para configurar la licencia y los paquetes.</li>

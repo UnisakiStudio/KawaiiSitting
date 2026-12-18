@@ -18,8 +18,14 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li><a href="CHANGELOG.html">Değişiklik geçmişi</a></li>
 </ul>
 <h2>Önceki sürümden güncelleme</h2>
-<p>Tüm projeyi yedekleyin ve bir kopya üzerinde çalışın. Avatardan eski ayarları kaldırın. Eski <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> klasörünü kendi değişiklikleriniz ve ilgili .meta dosyasıyla birlikte projenin dışına taşıyın.</p>
-<p><strong>Kawaii Posing ≥ 3.2.1</strong> — Kawaii Posing kullanıyorsanız önce eski entegrasyon prefablarını içermeyen sürüme güncelleyin. Prefabların GUID değerleri korunur. Geçişten sonra yeni örnekler eklemeden önce mevcut örnekleri ve başvurularını kontrol edin.</p>
+<ol>
+<li>Unity projesinin tamamını yedekleyin ve bir kopyası üzerinde çalışın.</li>
+<li>Aracı doğrudan eski kurulum penceresinden eklediyseniz avatardan eski ayarları kaldırıp sahneyi kaydedin. Entegrasyon prefabını kullandıysanız yerinde bırakın.</li>
+<li>Kawaii Posing kullanıyorsanız önce ALCOM veya VCC ile 3.2.1 veya daha yeni bir sürüme güncelleyin.</li>
+<li>Yükleyiciyi aşağıda açıklandığı gibi içe aktarın. Eski sürüm algılanırsa <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> klasörünü ve yanındaki <code dir="ltr">KawaiiSitting.meta</code> dosyasını kontrol edin. Kendi oluşturduğunuz veya değiştirilmiş dosyalar bulunursa taşıma durur.</li>
+<li>Yükleyici yalnızca onayınızla, varsa <code dir="ltr">UserGeneratedData</code> klasörünü korumak için <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData</code> konumuna taşır. Ardından eski klasörü ve .meta dosyasını Geri Dönüşüm Kutusu’na taşır ve yeni sürümü ekler. İptal ederseniz eski veriler değişmez.</li>
+</ol>
+<p>Eski entegrasyon prefabı ile yenisi aynı GUID değerini kullanır. Bağlantılar geçici olarak kopabilir. Kurulum tamamlanıp eski konumlar ve bağlantılar geri gelene kadar sahnelerin veya prefabların üzerine kaydetmeyin. Zaten yerleştirilmiş bir prefabı tekrar eklemeyin.</p>
 <h2>Kurulum</h2>
 <ol>
 <li>Satın aldığınız ZIP dosyasını açın ve <code dir="ltr">可愛い座りツール.unitypackage</code> dosyasını Unity’ye aktarın. Yönergeleri izleyerek lisansı ve paketleri ayarlayın.</li>

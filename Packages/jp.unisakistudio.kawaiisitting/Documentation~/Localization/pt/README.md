@@ -9,9 +9,13 @@ Escolha entre 26 poses para o VRChat. Os conjuntos feminino e masculino incluem,
 
 ## Atualizar versões anteriores
 
-Faça uma cópia de segurança de todo o projeto e trabalhe numa cópia. Retire do avatar a configuração anterior. Mova a antiga pasta `Assets/UniSakiStudio/KawaiiSitting` e o respetivo ficheiro .meta para fora do projeto, preservando as suas personalizações.
+1. Faça uma cópia de segurança de todo o projeto Unity e trabalhe numa cópia.
+2. Se adicionou a ferramenta diretamente na antiga janela de configuração, remova as definições antigas do avatar e guarde a cena. Se usou o prefab de integração, mantenha-o no lugar.
+3. Se utiliza o Kawaii Posing, atualize-o primeiro para a versão 3.2.1 ou posterior no ALCOM ou VCC.
+4. Importe o instalador conforme indicado abaixo. Se este detetar a versão antiga, verifique a pasta `Assets/UniSakiStudio/KawaiiSitting` e o ficheiro `KawaiiSitting.meta` junto à pasta. Se encontrar ficheiros pessoais ou modificados, interrompe a transferência.
+5. Só com a sua autorização é que o instalador move `UserGeneratedData`, se existir, para `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` para proteger os dados. Em seguida, move a pasta antiga e o ficheiro .meta para a Reciclagem e adiciona a nova versão. Se cancelar, os dados antigos permanecem intactos.
 
-**Kawaii Posing ≥ 3.2.1** — Se utiliza Kawaii Posing, atualize-o primeiro para uma versão sem os antigos prefabs de integração. Estes mantêm os seus GUID. Após a migração, verifique as instâncias existentes e as respetivas referências antes de adicionar outras.
+O prefab de integração antigo e o novo têm o mesmo GUID. As referências podem falhar temporariamente. Não substitua cenas nem prefabs até a instalação terminar e as posições e referências originais voltarem a estar disponíveis. Não volte a adicionar um prefab já colocado.
 
 ## Instalação
 

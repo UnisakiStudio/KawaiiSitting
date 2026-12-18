@@ -18,8 +18,14 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li><a href="CHANGELOG.html">Ændringshistorik</a></li>
 </ul>
 <h2>Opdatering fra tidligere versioner</h2>
-<p>Sikkerhedskopiér hele projektet, og arbejd i en kopi. Fjern den gamle opsætning fra avataren. Flyt den gamle mappe <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> med dine tilpasninger og den tilhørende .meta-fil til et sted uden for projektet.</p>
-<p><strong>Kawaii Posing ≥ 3.2.1</strong> — Bruger du Kawaii Posing, så opdater først til en version uden de gamle integrationsprefabs. De beholder deres GUID&#x27;er. Kontrollér eksisterende instanser og referencer efter overflytningen, før du tilføjer flere.</p>
+<ol>
+<li>Sikkerhedskopiér hele Unity-projektet, og arbejd i en kopi.</li>
+<li>Hvis du tilføjede værktøjet direkte via det gamle opsætningsvindue, skal du fjerne de gamle indstillinger fra avataren og gemme scenen. Lad en allerede placeret integrationsprefab blive stående.</li>
+<li>Hvis du bruger Kawaii Posing, skal du først opdatere det til version 3.2.1 eller nyere i ALCOM eller VCC.</li>
+<li>Importér installationsprogrammet som vist nedenfor. Hvis det finder den gamle version, skal du kontrollere mappen <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> og filen <code dir="ltr">KawaiiSitting.meta</code> ved siden af den. Egne eller ændrede filer blokerer flytningen.</li>
+<li>Kun med dit samtykke flyttes <code dir="ltr">UserGeneratedData</code>, hvis mappen findes, til <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData</code> for at beskytte dataene. Derefter flyttes den gamle mappe og dens .meta-fil til papirkurven, og den nye version tilføjes. Hvis du annullerer, forbliver de gamle data uændrede.</li>
+</ol>
+<p>Den gamle integrationsprefab og den nye har samme GUID. Referencer kan midlertidigt holde op med at virke. Overskriv ikke scener eller prefabs, før installationen er færdig, og de oprindelige placeringer og referencer er gendannet. Tilføj ikke en allerede placeret prefab igen.</p>
 <h2>Installation</h2>
 <ol>
 <li>Pak den købte ZIP-fil ud, og importér <code dir="ltr">可愛い座りツール.unitypackage</code> i Unity. Følg vejledningen for at konfigurere licens og pakker.</li>

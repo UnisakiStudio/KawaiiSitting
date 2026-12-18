@@ -9,9 +9,13 @@
 
 ## 从旧版本更新
 
-备份整个项目，在副本中操作。移除虚拟形象上的旧版设置，将旧文件夹 `Assets/UniSakiStudio/KawaiiSitting` 及其 .meta 文件一起移到项目外，保留自定义数据。
+1. 备份整个 Unity 项目，并在副本中操作。
+2. 如果你曾通过旧版设置窗口直接添加工具，请从头像中移除旧设置并保存场景。如果你使用了联动 Prefab，请保留原有位置。
+3. 如果你也使用 Kawaii Posing，请先通过 ALCOM 或 VCC 将其更新至 3.2.1 或更高版本。
+4. 按下方步骤导入安装程序。如果检测到旧版，请核对旧文件夹 `Assets/UniSakiStudio/KawaiiSitting` 及其旁边的 `KawaiiSitting.meta`。如果发现自建或改动过的文件，安装程序会停止移动。
+5. 只有在你同意后，安装程序才会先将现有的 `UserGeneratedData` 移至 `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` 加以保护，再将旧文件夹和对应的 .meta 文件移至回收站，然后添加新版。如果取消，旧数据将保留原样。
 
-**Kawaii Posing ≥ 3.2.1** — 若同时使用 Kawaii Posing，请先将其更新至不含旧联动预制件的版本。联动预制件沿用原 GUID。迁移后，请先确认现有实例及其引用，再决定是否重新添加。
+旧联动 Prefab 和新版 Prefab 使用相同的 GUID。迁移期间，引用可能会暂时失效。在安装完成且原有位置和引用恢复之前，请勿覆盖保存场景或 Prefab。已有的 Prefab 无需重复添加。
 
 ## 安装方法
 

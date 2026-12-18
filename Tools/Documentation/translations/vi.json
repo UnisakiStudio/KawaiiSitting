@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "e29beeb19eeb7def4d0bd66315408debfa018bafdce40e1b377fb88665439aa0",
+  "source_sha256": "9f396624d6e4d496c658e96f690ed16d0c6cfc328d98c07fa319d6fa1b49de7a",
   "translator": "AI contextual translation",
   "translations": {
     "9b2dc29face23e6b": "# Kawaii Sitting",
@@ -11,8 +11,8 @@
     "c040aee682c09a53": "Bạn có thể xem phiên bản đã cài ở đầu Inspector khi chọn công cụ tư thế trong Unity. Hướng dẫn sử dụng nằm trong README của gói.",
     "c9c13a70d5365847": "- [Trang sản phẩm BOOTH](https://yunisaki.booth.pm/items/3611536)\n- [Lịch sử thay đổi](CHANGELOG.md)",
     "014aae827a3bded4": "## Cập nhật từ phiên bản cũ",
-    "fa573c71256d53c4": "Sao lưu toàn bộ dự án và thao tác trên bản sao. Gỡ thiết lập cũ khỏi avatar. Di chuyển thư mục cũ `Assets/UniSakiStudio/KawaiiSitting` cùng các tùy chỉnh của bạn và tệp .meta tương ứng ra ngoài dự án.",
-    "fe2e936a977e7061": "**Kawaii Posing ≥ 3.2.1** — Nếu dùng Kawaii Posing, trước tiên hãy cập nhật lên phiên bản không chứa các prefab tích hợp cũ. GUID của các prefab được giữ nguyên. Sau khi chuyển đổi, hãy kiểm tra các bản đã đặt và tham chiếu của chúng trước khi thêm bản mới.",
+    "9095f135d1ee6945": "1. Sao lưu toàn bộ dự án Unity và làm việc trên bản sao.\n2. Nếu bạn đã thêm công cụ trực tiếp qua cửa sổ thiết lập cũ, hãy gỡ thiết lập cũ khỏi avatar rồi lưu cảnh. Nếu đã dùng prefab tích hợp, hãy giữ nguyên vị trí của prefab đó.\n3. Nếu bạn dùng Kawaii Posing, trước tiên hãy cập nhật lên phiên bản 3.2.1 trở lên qua ALCOM hoặc VCC.\n4. Nhập trình cài đặt theo hướng dẫn bên dưới. Nếu phát hiện phiên bản cũ, hãy kiểm tra thư mục `Assets/UniSakiStudio/KawaiiSitting` và tệp `KawaiiSitting.meta` bên cạnh. Khi phát hiện tệp tự tạo hoặc đã sửa đổi, trình cài đặt sẽ dừng việc di chuyển.\n5. Chỉ khi bạn đồng ý, trình cài đặt mới chuyển `UserGeneratedData`, nếu có, đến `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` để bảo vệ dữ liệu. Sau đó, thư mục cũ và tệp .meta được chuyển vào Thùng rác trước khi thêm phiên bản mới. Nếu bạn hủy, dữ liệu cũ sẽ được giữ nguyên.",
+    "5eca4cad00ccf3ce": "Prefab tích hợp cũ và prefab mới dùng chung GUID nên các tham chiếu có thể tạm thời bị ngắt. Không lưu đè cảnh hoặc prefab cho đến khi cài đặt xong và các vị trí cùng tham chiếu ban đầu được khôi phục. Không thêm lại prefab đã có.",
     "e365c0379b008026": "## Cách cài đặt",
     "afd5a99391c0794f": "1. Giải nén tệp ZIP đã mua và nhập `可愛い座りツール.unitypackage` vào Unity. Làm theo hướng dẫn để thiết lập giấy phép và các gói.\n2. Nhấp chuột phải vào avatar trong Hierarchy rồi chọn “Thêm Kawaii Sitting (Nữ)” hoặc “Thêm Kawaii Sitting (Nam)” trong “Unisaki Studio”. Xem trước các tư thế trong Inspector trước khi tải avatar lên.",
     "3d4d118d42fa5344": "Cập nhật đồng thời sản phẩm này và Unisaki Posing System trong ALCOM hoặc VCC.",

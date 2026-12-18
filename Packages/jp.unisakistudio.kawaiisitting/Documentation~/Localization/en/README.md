@@ -9,9 +9,13 @@ Choose from 26 poses for VRChat. The female and male sets each have 3 chair pose
 
 ## Updating from an earlier version
 
-Back up the whole project and work on a copy. Remove the old setup from the avatar. Move the old `Assets/UniSakiStudio/KawaiiSitting` folder and its .meta file outside the project, keeping any custom work.
+1. Back up your entire Unity project and work on a copy.
+2. If you added the tool directly through the old setup window, remove the old settings from the avatar and save the scene. If you used the integration prefab, leave it in place.
+3. If you use Kawaii Posing, update it to 3.2.1 or later in ALCOM or VCC first.
+4. Import the installer as described below. If it detects the old version, check the folder `Assets/UniSakiStudio/KawaiiSitting` and the adjacent file `KawaiiSitting.meta`. If the installer finds custom or modified files, it stops the move.
+5. Only with your approval does the installer move `UserGeneratedData`, if present, to `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` for safekeeping. It then moves the old folder and its .meta file to the Recycle Bin before adding the new version. Cancel to leave the old data in place.
 
-**Kawaii Posing ≥ 3.2.1** — If you use Kawaii Posing, update it first to a version without the old integration prefabs. The prefabs retain their GUIDs. After migration, check existing instances and their references before adding another copy.
+The old integration prefab and its replacement share a GUID. References may temporarily break during migration. Do not overwrite scenes or prefabs until installation is complete and the original placement and references are restored. Skip adding any prefab already in place.
 
 ## Installation
 

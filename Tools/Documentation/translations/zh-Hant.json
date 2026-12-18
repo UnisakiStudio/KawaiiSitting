@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "e29beeb19eeb7def4d0bd66315408debfa018bafdce40e1b377fb88665439aa0",
+  "source_sha256": "9f396624d6e4d496c658e96f690ed16d0c6cfc328d98c07fa319d6fa1b49de7a",
   "translator": "AI contextual translation",
   "translations": {
     "9b2dc29face23e6b": "# Kawaii Sitting",
@@ -11,8 +11,8 @@
     "c040aee682c09a53": "在Unity中選取姿勢工具，即可在Inspector頂部查看已安裝的版本。使用方法匯總在套件內的README中。",
     "c9c13a70d5365847": "- [BOOTH商品頁面](https://yunisaki.booth.pm/items/3611536)\n- [更新紀錄](CHANGELOG.md)",
     "014aae827a3bded4": "## 從舊版本更新",
-    "fa573c71256d53c4": "備份整個專案，在副本中操作。移除虛擬化身上的舊版設定，將舊資料夾 `Assets/UniSakiStudio/KawaiiSitting` 及其 .meta 檔一併移到專案外，保留自訂資料。",
-    "fe2e936a977e7061": "**Kawaii Posing ≥ 3.2.1** — 如同時使用 Kawaii Posing，請先將其更新至不含舊版整合 Prefab 的版本。整合 Prefab 沿用原有 GUID。移轉後，請先檢查現有實例及其參照，再決定是否重新加入。",
+    "9095f135d1ee6945": "1. 備份整個 Unity 專案，並在副本中操作。\n2. 如果你曾透過舊版設定視窗直接新增工具，請從虛擬化身移除舊設定並儲存場景。如果你使用了連動 Prefab，請保留原有位置。\n3. 如果你也使用 Kawaii Posing，請先透過 ALCOM 或 VCC 將其更新至 3.2.1 或更新版本。\n4. 依照下方步驟匯入安裝程式。如果偵測到舊版，請核對舊資料夾 `Assets/UniSakiStudio/KawaiiSitting` 和旁邊的 `KawaiiSitting.meta`。如果發現自行建立或修改過的檔案，安裝程式會停止移動。\n5. 只有在你同意後，安裝程式才會先將現有的 `UserGeneratedData` 移至 `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` 加以保護，再將舊資料夾和對應的 .meta 檔案移至資源回收筒，然後新增新版。如果取消，舊資料會保留原樣。",
+    "5eca4cad00ccf3ce": "舊連動 Prefab 和新版 Prefab 使用相同的 GUID。移轉期間，參照可能暫時失效。在安裝完成且原有位置和參照恢復之前，請勿覆寫場景或 Prefab。已有的 Prefab 無須重複新增。",
     "e365c0379b008026": "## 安裝方法",
     "afd5a99391c0794f": "1. 解壓縮購買的 ZIP 檔，將 `可愛い座りツール.unitypackage` 匯入 Unity。依照提示設定授權並安裝套件。\n2. 在 Hierarchy 中以滑鼠右鍵點選虛擬化身，在 “Unisaki Studio” 下選擇“加入Kawaii Sitting（女）”或“加入Kawaii Sitting（男）”。先在 Inspector 中預覽姿勢，再上傳虛擬化身。",
     "3d4d118d42fa5344": "請在 ALCOM 或 VCC 中同時更新本產品與 Unisaki Posing System。",

@@ -18,8 +18,14 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li><a href="CHANGELOG.html">Wijzigingsgeschiedenis</a></li>
 </ul>
 <h2>Bijwerken vanaf oudere versies</h2>
-<p>Maak een back-up van het hele project en werk in een kopie. Verwijder de oude instellingen van de avatar. Verplaats de oude map <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> met je eigen aanpassingen en het bijbehorende .meta-bestand naar een locatie buiten het project.</p>
-<p><strong>Kawaii Posing ≥ 3.2.1</strong> — Gebruik je Kawaii Posing, werk het dan eerst bij naar een versie zonder de oude integratieprefabs. Deze behouden hun GUID&#x27;s. Controleer na de migratie eerst de bestaande exemplaren en hun verwijzingen voordat je nieuwe toevoegt.</p>
+<ol>
+<li>Maak een back-up van het hele Unity-project en werk in een kopie.</li>
+<li>Heb je de tool rechtstreeks via het oude instellingenvenster toegevoegd, verwijder dan de oude instellingen van de avatar en sla de scène op. Laat een eerder geplaatste integratieprefab staan.</li>
+<li>Gebruik je Kawaii Posing, werk dit dan eerst via ALCOM of VCC bij naar versie 3.2.1 of hoger.</li>
+<li>Importeer het installatieprogramma zoals hieronder beschreven. Als het de oude versie herkent, controleer je de map <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> en het bestand <code dir="ltr">KawaiiSitting.meta</code> ernaast. Eigen of gewijzigde bestanden blokkeren de verplaatsing.</li>
+<li>Alleen met jouw toestemming verplaatst het programma de map <code dir="ltr">UserGeneratedData</code>, als die bestaat, naar <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData</code> om de gegevens te bewaren. Vervolgens verplaatst het de oude map en het bijbehorende .meta-bestand naar de Prullenbak en voegt het de nieuwe versie toe. Bij annuleren blijven de oude gegevens intact.</li>
+</ol>
+<p>De oude integratieprefab en de nieuwe prefab hebben dezelfde GUID. Verwijzingen kunnen tijdelijk wegvallen. Overschrijf geen scènes of prefabs totdat de installatie klaar is en de oorspronkelijke plaatsing en verwijzingen zijn hersteld. Voeg een al geplaatste prefab niet opnieuw toe.</p>
 <h2>Installatie</h2>
 <ol>
 <li>Pak het gekochte ZIP-bestand uit en importeer <code dir="ltr">可愛い座りツール.unitypackage</code> in Unity. Volg de instructies om de licentie en pakketten in te stellen.</li>

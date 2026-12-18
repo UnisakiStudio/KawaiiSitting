@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "e29beeb19eeb7def4d0bd66315408debfa018bafdce40e1b377fb88665439aa0",
+  "source_sha256": "9f396624d6e4d496c658e96f690ed16d0c6cfc328d98c07fa319d6fa1b49de7a",
   "translator": "AI contextual translation",
   "translations": {
     "9b2dc29face23e6b": "# Kawaii Sitting",
@@ -11,8 +11,8 @@
     "c040aee682c09a53": "De geïnstalleerde versie staat boven in de Inspector wanneer je de posetool in Unity selecteert. De README in het pakket bevat de gebruiksaanwijzing.",
     "c9c13a70d5365847": "- [BOOTH-productpagina](https://yunisaki.booth.pm/items/3611536)\n- [Wijzigingsgeschiedenis](CHANGELOG.md)",
     "014aae827a3bded4": "## Bijwerken vanaf oudere versies",
-    "fa573c71256d53c4": "Maak een back-up van het hele project en werk in een kopie. Verwijder de oude instellingen van de avatar. Verplaats de oude map `Assets/UniSakiStudio/KawaiiSitting` met je eigen aanpassingen en het bijbehorende .meta-bestand naar een locatie buiten het project.",
-    "fe2e936a977e7061": "**Kawaii Posing ≥ 3.2.1** — Gebruik je Kawaii Posing, werk het dan eerst bij naar een versie zonder de oude integratieprefabs. Deze behouden hun GUID's. Controleer na de migratie eerst de bestaande exemplaren en hun verwijzingen voordat je nieuwe toevoegt.",
+    "9095f135d1ee6945": "1. Maak een back-up van het hele Unity-project en werk in een kopie.\n2. Heb je de tool rechtstreeks via het oude instellingenvenster toegevoegd, verwijder dan de oude instellingen van de avatar en sla de scène op. Laat een eerder geplaatste integratieprefab staan.\n3. Gebruik je Kawaii Posing, werk dit dan eerst via ALCOM of VCC bij naar versie 3.2.1 of hoger.\n4. Importeer het installatieprogramma zoals hieronder beschreven. Als het de oude versie herkent, controleer je de map `Assets/UniSakiStudio/KawaiiSitting` en het bestand `KawaiiSitting.meta` ernaast. Eigen of gewijzigde bestanden blokkeren de verplaatsing.\n5. Alleen met jouw toestemming verplaatst het programma de map `UserGeneratedData`, als die bestaat, naar `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` om de gegevens te bewaren. Vervolgens verplaatst het de oude map en het bijbehorende .meta-bestand naar de Prullenbak en voegt het de nieuwe versie toe. Bij annuleren blijven de oude gegevens intact.",
+    "5eca4cad00ccf3ce": "De oude integratieprefab en de nieuwe prefab hebben dezelfde GUID. Verwijzingen kunnen tijdelijk wegvallen. Overschrijf geen scènes of prefabs totdat de installatie klaar is en de oorspronkelijke plaatsing en verwijzingen zijn hersteld. Voeg een al geplaatste prefab niet opnieuw toe.",
     "e365c0379b008026": "## Installatie",
     "afd5a99391c0794f": "1. Pak het gekochte ZIP-bestand uit en importeer `可愛い座りツール.unitypackage` in Unity. Volg de instructies om de licentie en pakketten in te stellen.\n2. Klik in de Hierarchy met de rechtermuisknop op de avatar en kies “Kawaii Sitting (vrouw) toevoegen” of “Kawaii Sitting (man) toevoegen” onder “Unisaki Studio”. Bekijk de houdingen in de Inspector voordat je de avatar uploadt.",
     "3d4d118d42fa5344": "Werk dit product en Unisaki Posing System samen bij in ALCOM of VCC.",

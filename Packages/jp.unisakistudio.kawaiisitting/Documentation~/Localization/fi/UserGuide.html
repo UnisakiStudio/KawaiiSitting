@@ -18,8 +18,14 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li><a href="CHANGELOG.html">Muutosloki</a></li>
 </ul>
 <h2>Päivittäminen vanhemmasta versiosta</h2>
-<p>Varmuuskopioi koko projekti ja työskentele kopiolla. Poista vanhat asetukset avatarista. Siirrä vanha kansio <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> omine muutoksineen ja sen .meta-tiedosto projektin ulkopuolelle.</p>
-<p><strong>Kawaii Posing ≥ 3.2.1</strong> — Jos käytät Kawaii Posingia, päivitä se ensin versioon, jossa ei ole vanhoja integraatioprefabeja. Niiden GUID-tunnukset säilyvät. Tarkista siirron jälkeen nykyiset esiintymät ja viittaukset ennen uusien lisäämistä.</p>
+<ol>
+<li>Varmuuskopioi koko Unity-projekti ja työskentele kopiossa.</li>
+<li>Jos lisäsit työkalun suoraan vanhan asetusikkunan kautta, poista avatarista vanhat asetukset ja tallenna kohtaus. Jos käytit integraatioprefabia, jätä se paikalleen.</li>
+<li>Jos käytät Kawaii Posingia, päivitä se ensin ALCOMissa tai VCC:ssä versioon 3.2.1 tai uudempaan.</li>
+<li>Tuo asennusohjelma alla kuvatulla tavalla. Jos se löytää vanhan version, tarkista kansio <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> ja sen vieressä oleva tiedosto <code dir="ltr">KawaiiSitting.meta</code>. Omat tai muokatut tiedostot estävät siirron.</li>
+<li>Vain luvallasi asennusohjelma siirtää kansion <code dir="ltr">UserGeneratedData</code>, jos se on olemassa, talteen sijaintiin <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData</code>. Sen jälkeen se siirtää vanhan kansion ja sen .meta-tiedoston roskakoriin ja lisää uuden version. Jos peruutat, vanhat tiedot säilyvät ennallaan.</li>
+</ol>
+<p>Vanhan integraatioprefabin ja uuden prefabin GUID on sama. Viittaukset voivat tilapäisesti katketa. Älä korvaa kohtauksia tai prefabeja ennen kuin asennus on valmis ja alkuperäiset sijainnit ja viittaukset ovat palautuneet. Älä lisää jo paikallaan olevaa prefabia uudelleen.</p>
 <h2>Asennus</h2>
 <ol>
 <li>Pura ostamasi ZIP-tiedosto ja tuo <code dir="ltr">可愛い座りツール.unitypackage</code> Unityyn. Määritä lisenssi ja paketit ohjeiden mukaan.</li>

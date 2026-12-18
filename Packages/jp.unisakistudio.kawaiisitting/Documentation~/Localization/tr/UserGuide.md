@@ -9,9 +9,13 @@ VRChat için 26 poz arasından seçim yapın. Kadın ve erkek setlerinin her bir
 
 ## Önceki sürümden güncelleme
 
-Tüm projeyi yedekleyin ve bir kopya üzerinde çalışın. Avatardan eski ayarları kaldırın. Eski `Assets/UniSakiStudio/KawaiiSitting` klasörünü kendi değişiklikleriniz ve ilgili .meta dosyasıyla birlikte projenin dışına taşıyın.
+1. Unity projesinin tamamını yedekleyin ve bir kopyası üzerinde çalışın.
+2. Aracı doğrudan eski kurulum penceresinden eklediyseniz avatardan eski ayarları kaldırıp sahneyi kaydedin. Entegrasyon prefabını kullandıysanız yerinde bırakın.
+3. Kawaii Posing kullanıyorsanız önce ALCOM veya VCC ile 3.2.1 veya daha yeni bir sürüme güncelleyin.
+4. Yükleyiciyi aşağıda açıklandığı gibi içe aktarın. Eski sürüm algılanırsa `Assets/UniSakiStudio/KawaiiSitting` klasörünü ve yanındaki `KawaiiSitting.meta` dosyasını kontrol edin. Kendi oluşturduğunuz veya değiştirilmiş dosyalar bulunursa taşıma durur.
+5. Yükleyici yalnızca onayınızla, varsa `UserGeneratedData` klasörünü korumak için `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` konumuna taşır. Ardından eski klasörü ve .meta dosyasını Geri Dönüşüm Kutusu’na taşır ve yeni sürümü ekler. İptal ederseniz eski veriler değişmez.
 
-**Kawaii Posing ≥ 3.2.1** — Kawaii Posing kullanıyorsanız önce eski entegrasyon prefablarını içermeyen sürüme güncelleyin. Prefabların GUID değerleri korunur. Geçişten sonra yeni örnekler eklemeden önce mevcut örnekleri ve başvurularını kontrol edin.
+Eski entegrasyon prefabı ile yenisi aynı GUID değerini kullanır. Bağlantılar geçici olarak kopabilir. Kurulum tamamlanıp eski konumlar ve bağlantılar geri gelene kadar sahnelerin veya prefabların üzerine kaydetmeyin. Zaten yerleştirilmiş bir prefabı tekrar eklemeyin.
 
 ## Kurulum
 

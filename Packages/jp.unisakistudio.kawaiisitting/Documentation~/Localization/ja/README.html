@@ -18,8 +18,14 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li><a href="CHANGELOG.html">変更履歴</a></li>
 </ul>
 <h2>以前のバージョンから更新する場合</h2>
-<p>プロジェクト全体をバックアップし、コピーで作業します。アバターから旧版の設定を外し、旧フォルダー<code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code>とその.metaを自作データごとプロジェクトの外へ退避します。</p>
-<p>可愛いポーズツールを併用している場合は、本商品を導入する前に可愛いポーズツールを3.2.1以上に更新してください。旧連携用Prefabと移行先のPrefabは同じGUIDを使います。移行後はアバターに配置したPrefabとその参照先を確認し、すでに配置している場合は追加の操作を省いてください。</p>
+<ol>
+<li>Unityプロジェクト全体をバックアップし、コピーで作業します。</li>
+<li>旧版の設定画面から直接導入した場合は、アバターから旧設定を外してシーンを保存します。連携用Prefabを配置した場合は、元の配置を残します。</li>
+<li>可愛いポーズツールを併用する場合は、ALCOMまたはVCCで先に3.2.1以降に更新します。</li>
+<li>下の導入手順でパッケージの追加を承認し、「旧版の移行」が表示されたら、旧フォルダー<code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code>と隣の<code dir="ltr">KawaiiSitting.meta</code>を確認します。自作ファイルや変更されたファイルが見つかると、移動は中止されます。</li>
+<li>「ごみ箱へ移動」を選ぶと、旧フォルダー内の<code dir="ltr">UserGeneratedData</code>は先に<code dir="ltr">Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData</code>に移され、アバターからの参照が保たれます。その後、旧フォルダーと.metaがごみ箱に移され、新版の追加が始まります。「キャンセル」を選ぶと旧データを残して中止します。</li>
+</ol>
+<p>旧連携用Prefabと新版のPrefabは同じGUIDを使うため、移行中は参照が一時的に切れる場合があります。導入が完了し、元の配置と参照先が戻るまで、シーンやPrefabを上書き保存しないでください。配置済みのPrefabは再度追加する必要はありません。</p>
 <h2>導入方法</h2>
 <ol>
 <li>購入したZIPを展開し、Unityに<code dir="ltr">可愛い座りツール.unitypackage</code>をインポートします。画面の案内に従ってライセンスとパッケージを設定します。</li>

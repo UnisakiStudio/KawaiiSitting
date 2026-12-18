@@ -18,8 +18,14 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li><a href="CHANGELOG.html">Riwayat perubahan</a></li>
 </ul>
 <h2>Memperbarui dari versi sebelumnya</h2>
-<p>Cadangkan seluruh proyek dan gunakan salinannya. Hapus pengaturan lama dari avatar. Pindahkan folder lama <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> beserta perubahan Anda dan berkas .meta terkait ke luar proyek.</p>
-<p><strong>Kawaii Posing ≥ 3.2.1</strong> — Jika menggunakan Kawaii Posing, perbarui dulu ke versi tanpa prefab integrasi lama. GUID prefab tetap sama. Setelah migrasi, periksa instans yang ada dan referensinya sebelum menambahkan yang baru.</p>
+<ol>
+<li>Cadangkan seluruh proyek Unity dan gunakan salinannya untuk bekerja.</li>
+<li>Jika Anda menambahkan alat ini langsung melalui jendela pengaturan lama, hapus pengaturan lama dari avatar dan simpan scene. Jika Anda menggunakan prefab integrasi, biarkan di posisi semula.</li>
+<li>Jika menggunakan Kawaii Posing, perbarui dahulu ke versi 3.2.1 atau lebih baru melalui ALCOM atau VCC.</li>
+<li>Impor penginstal sesuai petunjuk di bawah ini. Jika versi lama terdeteksi, periksa folder <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> dan berkas <code dir="ltr">KawaiiSitting.meta</code> di sebelahnya. Jika ditemukan berkas buatan Anda atau berkas yang telah diubah, pemindahan dihentikan.</li>
+<li>Hanya dengan persetujuan Anda, penginstal akan memindahkan <code dir="ltr">UserGeneratedData</code>, jika ada, ke <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData</code> agar data tetap aman. Setelah itu, folder lama dan berkas .meta dipindahkan ke Keranjang Sampah, lalu versi baru ditambahkan. Jika dibatalkan, data lama tetap utuh.</li>
+</ol>
+<p>Prefab integrasi lama dan prefab baru memiliki GUID yang sama. Referensi mungkin terputus sementara. Jangan timpa scene atau prefab sebelum penginstalan selesai dan posisi serta referensi semula pulih. Jangan tambahkan lagi prefab yang sudah ada.</p>
 <h2>Cara pemasangan</h2>
 <ol>
 <li>Ekstrak ZIP yang dibeli dan impor <code dir="ltr">可愛い座りツール.unitypackage</code> ke Unity. Ikuti petunjuk untuk menyiapkan lisensi dan paket.</li>

@@ -18,8 +18,14 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li><a href="CHANGELOG.html">Historie změn</a></li>
 </ul>
 <h2>Aktualizace ze starší verze</h2>
-<p>Zálohujte celý projekt a pracujte s kopií. Odstraňte z avatara staré nastavení. Přesuňte starou složku <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> s vlastními úpravami a její soubor .meta mimo projekt.</p>
-<p><strong>Kawaii Posing ≥ 3.2.1</strong> — Pokud používáte Kawaii Posing, nejprve jej aktualizujte na verzi bez starých integračních prefabů. Jejich GUID se nemění. Po migraci zkontrolujte stávající instance a jejich odkazy, než přidáte další.</p>
+<ol>
+<li>Zálohujte celý projekt Unity a pracujte s kopií.</li>
+<li>Pokud jste nástroj přidali přímo ve starém okně nastavení, odeberte z avatara staré nastavení a uložte scénu. Pokud jste použili integrační prefab, ponechte ho na místě.</li>
+<li>Používáte-li Kawaii Posing, nejprve ho v ALCOM nebo VCC aktualizujte na verzi 3.2.1 nebo novější.</li>
+<li>Importujte instalační program podle pokynů níže. Pokud zjistí starou verzi, zkontrolujte složku <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> a soubor <code dir="ltr">KawaiiSitting.meta</code> vedle ní. Vlastní nebo upravené soubory přesun zastaví.</li>
+<li>Pouze s vaším souhlasem program uloží složku <code dir="ltr">UserGeneratedData</code>, pokud existuje, do <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData</code>. Poté přesune starou složku a její soubor .meta do koše a přidá novou verzi. Při zrušení zůstanou původní data beze změny.</li>
+</ol>
+<p>Starý integrační prefab a nový prefab mají stejný GUID. Odkazy mohou dočasně přestat fungovat. Nepřepisujte scény ani prefaby, dokud instalace neskončí a neobnoví se původní umístění a odkazy. Již umístěný prefab znovu nepřidávejte.</p>
 <h2>Instalace</h2>
 <ol>
 <li>Rozbalte zakoupený soubor ZIP a importujte <code dir="ltr">可愛い座りツール.unitypackage</code> do Unity. Podle pokynů nastavte licenci a balíčky.</li>

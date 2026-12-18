@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "e29beeb19eeb7def4d0bd66315408debfa018bafdce40e1b377fb88665439aa0",
+  "source_sha256": "9f396624d6e4d496c658e96f690ed16d0c6cfc328d98c07fa319d6fa1b49de7a",
   "translator": "AI contextual translation",
   "translations": {
     "9b2dc29face23e6b": "# Kawaii Sitting",
@@ -11,8 +11,8 @@
     "c040aee682c09a53": "Zainstalowana wersja jest widoczna u góry Inspectora po wybraniu narzędzia póz w Unity. Instrukcje znajdują się w pliku README pakietu.",
     "c9c13a70d5365847": "- [Strona produktu w BOOTH](https://yunisaki.booth.pm/items/3611536)\n- [Historia zmian](CHANGELOG.md)",
     "014aae827a3bded4": "## Aktualizacja ze starszej wersji",
-    "fa573c71256d53c4": "Utwórz kopię zapasową całego projektu i pracuj na kopii. Usuń z awatara starą konfigurację. Przenieś stary folder `Assets/UniSakiStudio/KawaiiSitting` wraz z własnymi zmianami i jego plikiem .meta poza projekt.",
-    "fe2e936a977e7061": "**Kawaii Posing ≥ 3.2.1** — Jeżeli korzystasz z Kawaii Posing, najpierw zaktualizuj go do wersji bez starych prefabów integracji. Ich identyfikatory GUID pozostają bez zmian. Po migracji sprawdź istniejące instancje i ich odwołania, zanim dodasz kolejne.",
+    "9095f135d1ee6945": "1. Utwórz kopię zapasową całego projektu Unity i pracuj na kopii.\n2. Jeśli narzędzie dodano bezpośrednio przez stare okno konfiguracji, usuń stare ustawienia z awatara i zapisz scenę. Jeśli użyto prefabu integracyjnego, pozostaw go na miejscu.\n3. Jeśli używasz Kawaii Posing, najpierw zaktualizuj je do wersji 3.2.1 lub nowszej przez ALCOM lub VCC.\n4. Zaimportuj instalator zgodnie z poniższą instrukcją. Jeśli wykryje starą wersję, sprawdź folder `Assets/UniSakiStudio/KawaiiSitting` i znajdujący się obok plik `KawaiiSitting.meta`. Jeśli znajdzie własne lub zmodyfikowane pliki, wstrzyma przenoszenie.\n5. Tylko za twoją zgodą instalator przeniesie folder `UserGeneratedData`, jeśli istnieje, do `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData`, aby zachować dane. Następnie przeniesie stary folder i jego plik .meta do Kosza i doda nową wersję. Anulowanie pozostawi stare dane bez zmian.",
+    "5eca4cad00ccf3ce": "Prefab integracyjny i jego następca mają ten sam GUID. Odwołania mogą tymczasowo nie działać. Nie nadpisuj scen ani prefabów do czasu zakończenia instalacji i przywrócenia pierwotnego rozmieszczenia oraz odwołań. Nie dodawaj ponownie już umieszczonego prefabu.",
     "e365c0379b008026": "## Instalacja",
     "afd5a99391c0794f": "1. Rozpakuj zakupiony plik ZIP i zaimportuj `可愛い座りツール.unitypackage` do Unity. Skonfiguruj licencję i pakiety zgodnie z instrukcjami.\n2. Kliknij awatar prawym przyciskiem myszy w oknie Hierarchy i w menu “Unisaki Studio” wybierz “Dodaj Kawaii Sitting (żeński)” lub “Dodaj Kawaii Sitting (męski)”. Przed przesłaniem awatara sprawdź podgląd póz w oknie Inspector.",
     "3d4d118d42fa5344": "Aktualizuj ten produkt i Unisaki Posing System jednocześnie w ALCOM lub VCC.",

@@ -9,9 +9,13 @@ Vælg mellem 26 positurer til VRChat. Sættene til kvinder og mænd har hver 3 p
 
 ## Opdatering fra tidligere versioner
 
-Sikkerhedskopiér hele projektet, og arbejd i en kopi. Fjern den gamle opsætning fra avataren. Flyt den gamle mappe `Assets/UniSakiStudio/KawaiiSitting` med dine tilpasninger og den tilhørende .meta-fil til et sted uden for projektet.
+1. Sikkerhedskopiér hele Unity-projektet, og arbejd i en kopi.
+2. Hvis du tilføjede værktøjet direkte via det gamle opsætningsvindue, skal du fjerne de gamle indstillinger fra avataren og gemme scenen. Lad en allerede placeret integrationsprefab blive stående.
+3. Hvis du bruger Kawaii Posing, skal du først opdatere det til version 3.2.1 eller nyere i ALCOM eller VCC.
+4. Importér installationsprogrammet som vist nedenfor. Hvis det finder den gamle version, skal du kontrollere mappen `Assets/UniSakiStudio/KawaiiSitting` og filen `KawaiiSitting.meta` ved siden af den. Egne eller ændrede filer blokerer flytningen.
+5. Kun med dit samtykke flyttes `UserGeneratedData`, hvis mappen findes, til `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` for at beskytte dataene. Derefter flyttes den gamle mappe og dens .meta-fil til papirkurven, og den nye version tilføjes. Hvis du annullerer, forbliver de gamle data uændrede.
 
-**Kawaii Posing ≥ 3.2.1** — Bruger du Kawaii Posing, så opdater først til en version uden de gamle integrationsprefabs. De beholder deres GUID'er. Kontrollér eksisterende instanser og referencer efter overflytningen, før du tilføjer flere.
+Den gamle integrationsprefab og den nye har samme GUID. Referencer kan midlertidigt holde op med at virke. Overskriv ikke scener eller prefabs, før installationen er færdig, og de oprindelige placeringer og referencer er gendannet. Tilføj ikke en allerede placeret prefab igen.
 
 ## Installation
 

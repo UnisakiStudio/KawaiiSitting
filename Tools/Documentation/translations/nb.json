@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "e29beeb19eeb7def4d0bd66315408debfa018bafdce40e1b377fb88665439aa0",
+  "source_sha256": "9f396624d6e4d496c658e96f690ed16d0c6cfc328d98c07fa319d6fa1b49de7a",
   "translator": "AI contextual translation",
   "translations": {
     "9b2dc29face23e6b": "# Kawaii Sitting",
@@ -11,8 +11,8 @@
     "c040aee682c09a53": "Installert versjon vises øverst i Inspector når du velger et positurverktøy i Unity. Bruksanvisningen finnes i pakkens README.",
     "c9c13a70d5365847": "- [Produktside på BOOTH](https://yunisaki.booth.pm/items/3611536)\n- [Endringslogg](CHANGELOG.md)",
     "014aae827a3bded4": "## Oppdatering fra eldre versjoner",
-    "fa573c71256d53c4": "Ta sikkerhetskopi av hele prosjektet og arbeid i en kopi. Fjern det gamle oppsettet fra avataren. Flytt den gamle mappen `Assets/UniSakiStudio/KawaiiSitting` med egne tilpasninger og tilhørende .meta-fil ut av prosjektet.",
-    "fe2e936a977e7061": "**Kawaii Posing ≥ 3.2.1** — Bruker du Kawaii Posing, må du først oppdatere til en versjon uten de gamle integrasjonsprefabene. De beholder GUID-ene sine. Sjekk eksisterende forekomster og referanser etter overføringen før du legger til flere.",
+    "9095f135d1ee6945": "1. Sikkerhetskopier hele Unity-prosjektet og arbeid i en kopi.\n2. Hvis du la til verktøyet direkte via det gamle oppsettsvinduet, fjerner du de gamle innstillingene fra avataren og lagrer scenen. La en eksisterende integrasjonsprefab stå der den er.\n3. Hvis du bruker Kawaii Posing, oppdaterer du det først til 3.2.1 eller nyere i ALCOM eller VCC.\n4. Importer installasjonsprogrammet som beskrevet nedenfor. Hvis det finner den gamle versjonen, kontrollerer du mappen `Assets/UniSakiStudio/KawaiiSitting` og filen `KawaiiSitting.meta` ved siden av den. Egne eller endrede filer stopper flyttingen.\n5. Bare med ditt samtykke flytter programmet `UserGeneratedData`, hvis mappen finnes, til `Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData` for å ta vare på dataene. Deretter flyttes den gamle mappen og .meta-filen til papirkurven før den nye versjonen legges til. Avbryter du, beholdes de gamle dataene uendret.",
+    "5eca4cad00ccf3ce": "Den gamle integrasjonsprefaben og den nye har samme GUID. Referanser kan midlertidig slutte å fungere. Ikke overskriv scener eller prefaber før installasjonen er fullført og opprinnelige plasseringer og referanser er gjenopprettet. Ikke legg til en allerede plassert prefab på nytt.",
     "e365c0379b008026": "## Installasjon",
     "afd5a99391c0794f": "1. Pakk ut ZIP-filen du kjøpte, og importer `可愛い座りツール.unitypackage` i Unity. Følg veiledningen for å sette opp lisensen og pakkene.\n2. Høyreklikk på avataren i Hierarchy og velg “Legg til Kawaii Sitting (kvinnelig)” eller “Legg til Kawaii Sitting (mannlig)” under “Unisaki Studio”. Forhåndsvis positurene i Inspector før du laster opp avataren.",
     "3d4d118d42fa5344": "Oppdater dette produktet og Unisaki Posing System sammen i ALCOM eller VCC.",

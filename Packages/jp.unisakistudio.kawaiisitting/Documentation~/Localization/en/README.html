@@ -18,8 +18,14 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <li><a href="CHANGELOG.html">Changelog</a></li>
 </ul>
 <h2>Updating from an earlier version</h2>
-<p>Back up the whole project and work on a copy. Remove the old setup from the avatar. Move the old <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> folder and its .meta file outside the project, keeping any custom work.</p>
-<p><strong>Kawaii Posing ≥ 3.2.1</strong> — If you use Kawaii Posing, update it first to a version without the old integration prefabs. The prefabs retain their GUIDs. After migration, check existing instances and their references before adding another copy.</p>
+<ol>
+<li>Back up your entire Unity project and work on a copy.</li>
+<li>If you added the tool directly through the old setup window, remove the old settings from the avatar and save the scene. If you used the integration prefab, leave it in place.</li>
+<li>If you use Kawaii Posing, update it to 3.2.1 or later in ALCOM or VCC first.</li>
+<li>Import the installer as described below. If it detects the old version, check the folder <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting</code> and the adjacent file <code dir="ltr">KawaiiSitting.meta</code>. If the installer finds custom or modified files, it stops the move.</li>
+<li>Only with your approval does the installer move <code dir="ltr">UserGeneratedData</code>, if present, to <code dir="ltr">Assets/UniSakiStudio/KawaiiSitting_UserGeneratedData</code> for safekeeping. It then moves the old folder and its .meta file to the Recycle Bin before adding the new version. Cancel to leave the old data in place.</li>
+</ol>
+<p>The old integration prefab and its replacement share a GUID. References may temporarily break during migration. Do not overwrite scenes or prefabs until installation is complete and the original placement and references are restored. Skip adding any prefab already in place.</p>
 <h2>Installation</h2>
 <ol>
 <li>Extract your purchase ZIP and import <code dir="ltr">可愛い座りツール.unitypackage</code> into Unity. Follow the prompts to set up the license and packages.</li>
